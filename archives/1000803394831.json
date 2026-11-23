@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "Laurent Gerra",
+      "id": "1000803394831",
+      "name": "L'INTÉGRALE - Le Best of de Laurent Gerra du 22 novembre 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/39/8f/83398fdf-8ddc-b5ed-38f5-a984a5a1b3c2/mza_3977774882044773550.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-de-laurent-gerra-du-22-novembre-2026/id290152576?i=1000803394831"
+    }
+  ]
+}
