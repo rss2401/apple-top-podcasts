@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 44,
+      "artistName": "The Pioneer",
+      "id": "1000804772206",
+      "name": "Schwellenländer auf der Überholspur",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/c3/64/2ec3647b-7c63-5698-5dbd-8e153c03e914/mza_613580089471518632.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/schwellenl%C3%A4nder-auf-der-%C3%BCberholspur/id6789546684?i=1000804772206"
+    }
+  ]
+}

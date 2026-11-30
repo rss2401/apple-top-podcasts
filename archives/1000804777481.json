@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Persephonica",
+      "id": "1000804777481",
+      "name": "Q&A: Proposals in Public, Baby Name Beef and A Real Life Calendar Girl",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bf/ac/c5/bfacc50f-ca77-3248-c8d5-aea047555edd/mza_7843453292931449459.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Personal Journals"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/q-a-proposals-in-public-baby-name-beef-and-a/id1825368127?i=1000804777481"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000802761558",
+      "name": "Masquerade",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/61/57/e1615748-a63e-5db5-7444-fdab6312236f/mza_2812090689269856337.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/masquerade/id809264944?i=1000802761558"
+    }
+  ]
+}

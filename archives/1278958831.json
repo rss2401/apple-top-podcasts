@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 88,
+      "artistName": "L'Equipe",
+      "id": "1278958831",
+      "name": "Crunch, le podcast rugby de L'Équipe",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ed/82/7a/ed827a7d-5793-6e7c-45e4-4cfd0dda2cfc/mza_220385443178670733.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/fr/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/crunch-le-podcast-rugby-de-l%C3%A9quipe/id1278958831"
+    }
+  ]
+}

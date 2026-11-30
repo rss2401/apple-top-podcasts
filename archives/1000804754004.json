@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "WELT",
+      "id": "1000804754004",
+      "name": "Kann man jemanden lieben, den man nicht riechen kann?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/4d/42/7f4d42c6-69e6-e881-1964-c5b17561b9e5/mza_1613172372712350416.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/kann-man-jemanden-lieben-den-man-nicht-riechen-kann/id1637836095?i=1000804754004"
+    }
+  ]
+}

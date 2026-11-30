@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "Table.Briefings",
+      "id": "1000804771406",
+      "name": "Was wird aus der Rente nach 45 Jahren, Herr Reddig?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/24/db/de24db24-cfba-709b-7478-44c0e4e6fb6d/mza_2544285933506098031.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/was-wird-aus-der-rente-nach-45-jahren-herr-reddig/id1725152123?i=1000804771406"
+    }
+  ]
+}

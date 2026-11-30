@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Hala Taha | Entrepreneurship, Sales, Marketing | YAP Media Network",
+      "id": "1000804354896",
+      "name": "Mark Manson: Unfiltered Self-Improvement Advice That Will Change How You Work, Love, and Live | Human Behavior | YAPClassic",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/c1/bd/80c1bd2c-eac4-bdb6-f8cb-ac980b4ad473/mza_16051863235006465622.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneurship"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/mark-manson-unfiltered-self-improvement-advice-that/id1368888880?i=1000804354896"
+    }
+  ]
+}

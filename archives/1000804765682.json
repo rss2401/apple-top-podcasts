@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 40,
+      "artistName": "HBO",
+      "id": "1000804765682",
+      "name": "Ep.5: “Dinner Is Served” with Carrie Coon and Morgan Spector, Jim Gaffigan, and Kasia Walicka-Maimone",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/e7/33/41e733b0-f662-d8f1-25f3-b687cf166e40/mza_6443286447523218994.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "After Shows"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep-5-dinner-is-served-with-carrie-coon-and-morgan/id1605253822?i=1000804765682"
+    }
+  ]
+}

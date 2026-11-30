@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 42,
+      "artistName": "Etienne Gernelle",
+      "id": "1000804806111",
+      "name": "\"Il n'y a plus sur les 27 pays de l'Union européenne que 3 gouvernements officiellement dirigés par la gauche ou le centre-gauche\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/fa/20/07fa2018-afd4-176c-0d83-350d6c839425/mza_2130089973298806722.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politique"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/il-ny-a-plus-sur-les-27-pays-de-lunion-europ%C3%A9enne/id912310521?i=1000804806111"
+    }
+  ]
+}

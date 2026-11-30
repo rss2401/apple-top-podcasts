@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "Audiochuck",
+      "id": "1000802739114",
+      "name": "MURDERED: Toni Tedder",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/82/14/e6/8214e6b1-6bf4-0b9e-19d1-ff5277a499be/mza_16862938585905203184.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/murdered-toni-tedder/id1322200189?i=1000802739114"
+    }
+  ]
+}

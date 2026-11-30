@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "新羅慎二・菅原あゆみ（ネロリハーブ）",
+      "id": "1000804735290",
+      "name": "植物最高Radio #134「植物の力でデトックス？重金属とハーブのお話」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d7/43/13/d7431313-74f0-2df3-aecb-aa65250b8784/mza_16389913638731027293.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "医学"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%A4%8D%E7%89%A9%E6%9C%80%E9%AB%98radio-134-%E6%A4%8D%E7%89%A9%E3%81%AE%E5%8A%9B%E3%81%A7%E3%83%87%E3%83%88%E3%83%83%E3%82%AF%E3%82%B9-%E9%87%8D%E9%87%91%E5%B1%9E%E3%81%A8%E3%83%8F%E3%83%BC%E3%83%96%E3%81%AE%E3%81%8A%E8%A9%B1/id1744241590?i=1000804735290"
+    }
+  ]
+}

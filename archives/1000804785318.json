@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "NFL",
+      "id": "1000804785318",
+      "name": "2026 Week 12 Recap: Darnold Could Be Done, Bengals do it with Defense and AFC Wild Card is Wide Open",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/8a/c1/9b8ac1d6-f500-a018-cccd-c1ff95f47fc8/mza_1556131854829136872.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/2026-week-12-recap-darnold-could-be-done-bengals-do/id680904259?i=1000804785318"
+    }
+  ]
+}

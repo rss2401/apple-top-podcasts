@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "WNYC Studios",
+      "id": "1000804397805",
+      "name": "Bliss",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d8/0a/ac/d80aacca-ecda-e543-2124-96d0051a3925/mza_6653343281020645773.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Natural Sciences"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/bliss/id152249110?i=1000804397805"
+    }
+  ]
+}

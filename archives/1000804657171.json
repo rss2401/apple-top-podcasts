@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "MSW Media",
+      "id": "1000804657171",
+      "name": "In Errata Da Vida",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/b8/4c/c1b84c6b-e49b-accd-ff91-75888aaa41f0/mza_2020064053402617121.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/in-errata-da-vida/id1317481380?i=1000804657171"
+    }
+  ]
+}

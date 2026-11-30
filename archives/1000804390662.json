@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Coach Esume, Björn Werner & Bromance Sports",
+      "id": "1000804390662",
+      "name": "STEELERS DREHEN DURCH, DIE BESTEN THANKSGIVING-SPIELE JEMALS? 😳 - WIR TIPPEN WOCHE 12 | SCOUTING REPORT #12",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/0c/d6/640cd6d2-f329-35ee-a0a3-2bc7da90bf52/mza_8440981476033809044.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/steelers-drehen-durch-die-besten-thanksgiving-spiele/id1477049378?i=1000804390662"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "CBS News",
+      "id": "1000804335360",
+      "name": "Restless Ghosts: One Case, A Century of Doubt",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0a/d8/e9/0ad8e93a-def6-26a8-0c72-2656fc325728/mza_15378403219904382564.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/restless-ghosts-one-case-a-century-of-doubt/id965818306?i=1000804335360"
+    }
+  ]
+}

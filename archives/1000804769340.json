@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "WELT",
+      "id": "1000804769340",
+      "name": "Tech-Fonds ohne Badehose und die Notgroschen-Formel",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/c7/3e/a5c73e21-bcfb-3578-d25b-4bd396d3a0cf/mza_13502473610935533857.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/tech-fonds-ohne-badehose-und-die-notgroschen-formel/id1549709271?i=1000804769340"
+    }
+  ]
+}

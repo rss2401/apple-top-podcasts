@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Shera Kerienski",
+      "id": "1000804690718",
+      "name": "Est-on vraiment prêt un jour à devenir parent ? feat Mosimann",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/c2/50/f5c25025-cd32-1a23-8ea9-2df761e846b5/mza_7061724383589687097.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Relations"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/est-on-vraiment-pr%C3%AAt-un-jour-%C3%A0-devenir-parent-feat-mosimann/id1678743397?i=1000804690718"
+    }
+  ]
+}

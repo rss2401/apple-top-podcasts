@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "The Times",
+      "id": "1000804754844",
+      "name": "Was Jeffrey Epstein murdered?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/9d/c1/a49dc116-1a19-ffbc-05ab-1b7417bd8fe1/mza_11008815706844432589.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/was-jeffrey-epstein-murdered/id1501716010?i=1000804754844"
+    }
+  ]
+}

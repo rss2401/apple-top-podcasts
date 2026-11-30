@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000804754643",
+      "name": "2026年11月21日 ベンチャーキャピタリスト、後藤大亮： JAXAロケットエンジニア（「ロケット開発者と投資のプロが読み解くスペースX」共著）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a3/ad/f4/a3adf4ab-34ec-4313-b191-bb6305f2fee5/mza_3802376270962072509.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B411%E6%9C%8821%E6%97%A5-%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%94%E3%82%BF%E3%83%AA%E3%82%B9%E3%83%88-%E5%BE%8C%E8%97%A4%E5%A4%A7%E4%BA%AE-jaxa%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2-%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E9%96%8B%E7%99%BA%E8%80%85%E3%81%A8%E6%8A%95%E8%B3%87%E3%81%AE%E3%83%97%E3%83%AD%E3%81%8C%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9x/id1525845035?i=1000804754643"
+    }
+  ]
+}

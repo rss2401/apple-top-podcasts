@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "Wildermuth, Volkart",
+      "id": "1000804777984",
+      "name": "CRISPR-Wunder - Rettungsplan für ein Baby",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/b2/29/1fb22991-dfb6-894c-5c99-a7e83db19cd8/mza_8109004365160269731.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/crispr-wunder-rettungsplan-f%C3%BCr-ein-baby/id119435512?i=1000804777984"
+    }
+  ]
+}

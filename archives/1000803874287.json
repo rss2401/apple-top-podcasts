@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "Wellness Loud",
+      "id": "1000803874287",
+      "name": "Canceled Plans",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f3/6f/62/f36f625a-bcc0-28db-0279-6b3516cdb620/mza_4484651951464804083.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "Health & Fitness",
+          "url": "https://itunes.apple.com/us/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/canceled-plans/id1378040733?i=1000803874287"
+    }
+  ]
+}

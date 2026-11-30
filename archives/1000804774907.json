@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Frankfurter Allgemeine Zeitung",
+      "id": "1000804774907",
+      "name": "Spanien rückt nach rechts • Merz beim Papst und bei Meloni • Vier Jahre ChatGPT",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/54/32/e1543263-4b1a-3ac1-94d0-d013fb88dff8/mza_14883703316046166587.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/spanien-r%C3%BCckt-nach-rechts-merz-beim-papst-und-bei-meloni/id1494882653?i=1000804774907"
+    }
+  ]
+}

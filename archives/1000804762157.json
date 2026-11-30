@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 41,
+      "artistName": "Last Word On Spurs",
+      "id": "1000804762157",
+      "name": "'Maddison Double Inspires Spurs! • Sunderland 0-2 Tottenham Hotspur • Post-Match Analysis Podcast'",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/9d/3d/ad9d3d83-da1f-5139-aec9-24a17c0282e6/mza_18096451884400503190.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/maddison-double-inspires-spurs-sunderland-0-2-tottenham/id1281903552?i=1000804762157"
+    }
+  ]
+}

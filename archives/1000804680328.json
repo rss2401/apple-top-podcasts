@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "NBC News",
+      "id": "1000804680328",
+      "name": "Ben Stiller on 'Focker In-Law,' 'Severance,' and the Knicks",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/70/2b/83/702b838b-82f0-f941-2820-d5d88c3a00fa/mza_18087460096741825292.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/us/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ben-stiller-on-focker-in-law-severance-and-the-knicks/id1370507232?i=1000804680328"
+    }
+  ]
+}

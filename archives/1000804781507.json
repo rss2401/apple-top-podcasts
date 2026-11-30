@@ -1,0 +1,95 @@
+{
+  "resultCount": 5,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "BBC World Service",
+      "id": "1000804781507",
+      "name": "Spain's right-wing parties claim election victory",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/db/87/f8db877d-302c-f505-5bed-6ee4b11a731a/mza_12053876753698700035.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507"
+    },
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "BBC World Service",
+      "id": "1000804781507",
+      "name": "Spain's right-wing parties claim election victory",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/db/87/f8db877d-302c-f505-5bed-6ee4b11a731a/mza_12053876753698700035.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507"
+    },
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "BBC World Service",
+      "id": "1000804781507",
+      "name": "Spain's right-wing parties claim election victory",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/db/87/f8db877d-302c-f505-5bed-6ee4b11a731a/mza_12053876753698700035.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507"
+    },
+    {
+      "month": "202611",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "BBC World Service",
+      "id": "1000804781507",
+      "name": "Spain's right-wing parties claim election victory",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/db/87/f8db877d-302c-f505-5bed-6ee4b11a731a/mza_12053876753698700035.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507"
+    },
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "BBC World Service",
+      "id": "1000804781507",
+      "name": "Spain's right-wing parties claim election victory",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/db/87/f8db877d-302c-f505-5bed-6ee4b11a731a/mza_12053876753698700035.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507"
+    }
+  ]
+}

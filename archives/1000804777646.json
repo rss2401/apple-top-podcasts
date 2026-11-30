@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 20,
+      "artistName": "Kevin Ebert, Clemens Verenkotte",
+      "id": "1000804777646",
+      "name": "China, USA, Russland: Kräftemessen um neue Weltordnung",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/cb/07/5bcb07ec-8e26-a4f9-0586-4781828fe4cc/mza_8857103557314628208.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/china-usa-russland-kr%C3%A4ftemessen-um-neue-weltordnung/id1669788598?i=1000804777646"
+    }
+  ]
+}

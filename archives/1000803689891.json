@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "NPR",
+      "id": "1000803689891",
+      "name": "What makes a relationship last?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/28/a6/7628a615-629e-4906-e378-11245d76cdc5/mza_2296538314904255984.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technology",
+          "url": "https://itunes.apple.com/us/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/what-makes-a-relationship-last/id523121474?i=1000803689891"
+    }
+  ]
+}

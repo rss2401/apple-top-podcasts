@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Seen Through Glass",
+      "id": "1000804776986",
+      "name": "[S9, E14] Trying To Buy A New Car In 2026 Sucks!",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/89/57/78/8957783d-8a44-3fac-8e40-15e580dd6cdf/mza_7555875228918853965.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Automotive"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/s9-e14-trying-to-buy-a-new-car-in-2026-sucks/id1258130540?i=1000804776986"
+    }
+  ]
+}

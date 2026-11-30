@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "ARTE Radio",
+      "id": "1000804779275",
+      "name": "Quand quelque chose est bien, y a pas de raison que ça s'arrête - Épisode 561",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/5a/b0/035ab099-6844-3896-ca44-2cc6f44e9f88/mza_13040721071556127636.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/quand-quelque-chose-est-bien-y-a-pas-de-raison-que/id1728636856?i=1000804779275"
+    }
+  ]
+}

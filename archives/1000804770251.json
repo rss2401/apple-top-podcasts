@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "POLITICO",
+      "id": "1000804770251",
+      "name": "Krieg und KI: Was Merz mit dem Papst bespricht",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4b/0f/a7/4b0fa70c-4b35-f8cd-9256-47227170721e/mza_16899655219128504834.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/krieg-und-ki-was-merz-mit-dem-papst-bespricht/id1745363926?i=1000804770251"
+    }
+  ]
+}

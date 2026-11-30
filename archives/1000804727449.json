@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "NPR",
+      "id": "1000804727449",
+      "name": "After nearly dying fighting for ISIS, a Minnesota man starts new life back home",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/b5/ee/66b5ee78-afb6-2760-5991-ed5a0d10e914/mza_3817560568834284186.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/after-nearly-dying-fighting-for-isis-a-minnesota/id1503226625?i=1000804727449"
+    }
+  ]
+}

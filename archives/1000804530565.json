@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "The Joe Budden Network",
+      "id": "1000804530565",
+      "name": "Episode 985 | \"Nothing With A Nation\"",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/99/41/78/99417812-455f-a7ba-1050-4f2206e483b7/mza_11175160202019031336.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-985-nothing-with-a-nation/id1535809341?i=1000804530565"
+    }
+  ]
+}

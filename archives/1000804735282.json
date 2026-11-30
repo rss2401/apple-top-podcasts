@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 18,
+      "artistName": "Heather Cox Richardson",
+      "id": "1000804735282",
+      "name": "Who Has Control",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/4b/40/6a4b402f-2683-265f-bd8e-896b6fc1a53f/mza_5754872347484796888.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/who-has-control/id1730358737?i=1000804735282"
+    }
+  ]
+}

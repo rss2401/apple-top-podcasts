@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 91,
+      "artistName": "Mitteldeutscher Rundfunk",
+      "id": "1613697151",
+      "name": "Was tun, Herr General? - Der Podcast zum Ukraine-Krieg",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/ef/0d/92ef0df3-ad3a-7c0f-f90c-b3fd8833cca7/mza_8683252781173884483.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/was-tun-herr-general-der-podcast-zum-ukraine-krieg/id1613697151"
+    }
+  ]
+}

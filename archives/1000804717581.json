@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "The Athletic",
+      "id": "1000804717581",
+      "name": "Auburn Stuns Alabama, Ohio State Demolishes Michigan 45-0, USC Routs UCLA & Rivalry Week Chaos",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/01/15/35/011535ac-7e1a-b378-5370-2e25204e47d3/mza_14369146882813708994.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/auburn-stuns-alabama-ohio-state-demolishes-michigan/id884362991?i=1000804717581"
+    }
+  ]
+}

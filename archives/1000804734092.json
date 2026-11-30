@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "Gabe Ikard and Teddy Lehman",
+      "id": "1000804734092",
+      "name": "OU Beats Missouri 34-31 + USC Destroys UCLA, Ohio State Embarrasses Michigan in The Game & Auburn Stuns Alabama in Iron Bowl",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d6/6a/44/d66a446d-cfdf-489c-ab3c-f7578b996878/mza_14946399919998708600.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ou-beats-missouri-34-31-usc-destroys-ucla-ohio-state/id1509884894?i=1000804734092"
+    }
+  ]
+}

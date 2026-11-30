@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "Finanzfluss",
+      "id": "1000804771755",
+      "name": "Hund vs. Katze: Wie viel kosten Haustiere + wichtigste ToDos!",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/ad/76/a8ad762f-3f29-52fd-1f53-ebb1c3df3802/mza_15662251542794848501.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/hund-vs-katze-wie-viel-kosten-haustiere-wichtigste-todos/id1489037467?i=1000804771755"
+    }
+  ]
+}

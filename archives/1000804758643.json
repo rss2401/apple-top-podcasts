@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "Studio 1878",
+      "id": "1000804758643",
+      "name": "Almost Rock Bottom",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/56/9f/c7569fcb-d832-3f85-4b98-5cefd7ca3ded/mza_14554283966647317341.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/almost-rock-bottom/id327751771?i=1000804758643"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "The Athletic",
+      "id": "1000804747985",
+      "name": "Did Arsenal get lucky against Manchester City?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/79/56/5779566d-bd34-e11b-8954-0c6c93e19662/mza_5979608971824772584.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/did-arsenal-get-lucky-against-manchester-city/id1488521732?i=1000804747985"
+    }
+  ]
+}

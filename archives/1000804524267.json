@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "The New York Times",
+      "id": "1000804524267",
+      "name": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/94/b3/e8/94b3e8df-169a-52d2-a351-f41e4477a9c2/mza_10400999488881310273.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/pedro-pascals-life-began-with-a-rupture-hes-still/id1200361736?i=1000804524267"
+    }
+  ]
+}

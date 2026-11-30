@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "kicker",
+      "id": "1000804765116",
+      "name": "„Da muss mehr gehen“: Die BVB-Schwächen gegen Bayer – und warum der Titel dennoch drin ist",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/36/80/c836801a-5e73-df28-37c8-420535d0a178/mza_18314747733944511853.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fußball"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/da-muss-mehr-gehen-die-bvb-schw%C3%A4chen-gegen-bayer-und/id1713740803?i=1000804765116"
+    }
+  ]
+}

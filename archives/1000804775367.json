@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "Bienert/Spinrath",
+      "id": "1000804775367",
+      "name": "Razzia gegen Dresdener Dynamo-Ultras / Warum Landwirte Lichterfahrten machen / High-Protein Boom",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/28/37/9e2837d8-8781-d61c-6be5-875fab10be6c/mza_9712131743076765878.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/razzia-gegen-dresdener-dynamo-ultras-warum-landwirte/id1746549121?i=1000804775367"
+    }
+  ]
+}

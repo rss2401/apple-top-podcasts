@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "SKOR North",
+      "id": "1000804739322",
+      "name": "VENT LINE: Minnesota Vikings bounce back for WIN over Atlanta Falcons",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/1b/75/1c1b7546-4cd7-3b6a-dd74-04abe6ec7f88/mza_597845577717849672.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/vent-line-minnesota-vikings-bounce-back-for-win-over/id923544550?i=1000804739322"
+    }
+  ]
+}

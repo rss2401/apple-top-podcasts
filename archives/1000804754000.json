@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "Reporter & The Spy",
+      "id": "1000804754000",
+      "name": "Reporter and the Spy Tear Apart the Jensen Huang Defense",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2b/84/38/2b84381b-04d9-a0e2-ee54-e4effe87b51c/mza_15765089851511759314.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/reporter-and-the-spy-tear-apart-the-jensen-huang-defense/id6831815263?i=1000804754000"
+    }
+  ]
+}

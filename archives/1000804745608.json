@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "繁繁&雪锋",
+      "id": "1000804745608",
+      "name": "Vol.196 上这个班，有意义的工作只有20%，但够我撑下去了",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/96/be/65/96be6519-24e5-39aa-e276-5614c1261a05/mza_1938659051611308028.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "职业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-196-%E4%B8%8A%E8%BF%99%E4%B8%AA%E7%8F%AD-%E6%9C%89%E6%84%8F%E4%B9%89%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%8F%AA%E6%9C%8920-%E4%BD%86%E5%A4%9F%E6%88%91%E6%92%91%E4%B8%8B%E5%8E%BB%E4%BA%86/id1640892410?i=1000804745608"
+    }
+  ]
+}

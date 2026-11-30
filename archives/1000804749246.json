@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "The Square Ball",
+      "id": "1000804749246",
+      "name": "Beren Cross: It's Going Suspiciously Well! | The West Stand",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f6/1d/c2/f61dc230-43c6-1399-f7ea-5f1dca8659f9/mza_2570975846986264945.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/beren-cross-its-going-suspiciously-well-the-west-stand/id349091786?i=1000804749246"
+    }
+  ]
+}

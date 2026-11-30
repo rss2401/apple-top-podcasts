@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "百车全说",
+      "id": "1000804511750",
+      "name": "2026年广州车展，疲了，累了，困了",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/b4/8a/11b48a4b-218d-6af3-0662-d5a2b344d60e/mza_677699524841432679.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "汽车"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/2026%E5%B9%B4%E5%B9%BF%E5%B7%9E%E8%BD%A6%E5%B1%95-%E7%96%B2%E4%BA%86-%E7%B4%AF%E4%BA%86-%E5%9B%B0%E4%BA%86/id1330872827?i=1000804511750"
+    }
+  ]
+}

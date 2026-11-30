@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Grip Tape",
+      "id": "1000804749131",
+      "name": "Episode 346 - Bob Kills People for Fun – What Happened to Morgan Bauer?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/a2/fb/05a2fb4f-659b-2bbe-d6d9-acb8d2e4de14/mza_110413281482931553.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-346-bob-kills-people-for-fun-what-happened/id1191274361?i=1000804749131"
+    }
+  ]
+}

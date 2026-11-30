@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "Mariel @leblogdeneroli",
+      "id": "1000804771507",
+      "name": "#142 : Je suis une dog mom",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4b/30/d0/4b30d09e-e294-c14a-84a7-83903a3c8fd9/mza_11436093770877595694.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/142-je-suis-une-dog-mom/id1703476468?i=1000804771507"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "Armchair Umbrella",
+      "id": "1000804339106",
+      "name": "Armchair Anonymous: Medical Mix Up",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/86/31/758631bc-ca5f-15da-6c4e-309dd0ef569b/mza_6446566674140616572.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/armchair-anonymous-medical-mix-up/id1345682353?i=1000804339106"
+    }
+  ]
+}

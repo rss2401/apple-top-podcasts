@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "Entre Meufs",
+      "id": "1000804770422",
+      "name": "Plomberie, bandit & EVJF",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/34/21/983421e8-96d2-e7b5-a542-6571e65a4b11/mza_2981335079818233656.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/plomberie-bandit-evjf/id1794331899?i=1000804770422"
+    }
+  ]
+}

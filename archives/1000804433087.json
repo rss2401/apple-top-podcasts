@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Patrick Bet David",
+      "id": "1000804433087",
+      "name": "USAID Files Expose Biden-Era Facebook Takedown Push & Steelers Cut Aaron Rodgers | PBD Podcast #896",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/51/f2/c551f296-bffe-6d7a-60f4-91cbbcb9b35b/mza_10172114240897221107.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/usaid-files-expose-biden-era-facebook-takedown-push/id1526697745?i=1000804433087"
+    }
+  ]
+}

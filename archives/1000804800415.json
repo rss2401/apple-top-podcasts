@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "Süddeutsche Zeitung",
+      "id": "1000804800415",
+      "name": "Wahlergebnisse aus Spanien, FDP erneuert Brandmauer-Beschluss",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/04/d7/f404d720-1a1f-d1d1-e601-6332fc5790fd/mza_11353006863300144372.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wahlergebnisse-aus-spanien-fdp-erneuert-brandmauer/id1411449986?i=1000804800415"
+    }
+  ]
+}

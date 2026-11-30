@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "ARTE Radio",
+      "id": "1000804325112",
+      "name": "Comment démonter la broyeuse capitaliste ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/43/66/4243663b-fafd-4e38-4575-1e0b3ac0206d/mza_4176903712853954945.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1304",
+          "name": "Éducation",
+          "url": "https://itunes.apple.com/fr/genre/id1304"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/comment-d%C3%A9monter-la-broyeuse-capitaliste/id1532728722?i=1000804325112"
+    }
+  ]
+}

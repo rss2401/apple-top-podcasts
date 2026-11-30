@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "NPR",
+      "id": "1000804044222",
+      "name": "We give thanks for guests like Brandi Carlile and Leslie Jones",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/df/98/09df9869-ecc9-374d-a008-219d6e475a53/mza_9136666695469217295.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/we-give-thanks-for-guests-like-brandi-carlile-and/id121493804?i=1000804044222"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Alexis Roux - Simon Riaux - Sophie Grech - Arthur Cios - Nicolas Martin",
+      "id": "1000804776154",
+      "name": "📰 BREAKING NEWS - Steven Spielberg, Paul Thomas Anderson & Audrey Fleurot",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/65/b4/f965b413-2776-5288-814f-451fcd5b830e/mza_90221293051900360.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "Télévision et cinéma",
+          "url": "https://itunes.apple.com/fr/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/breaking-news-steven-spielberg-paul-thomas-anderson/id1661556314?i=1000804776154"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000804754501",
+      "name": "Affaire Aurélie Vaquier : l'odeur de la mort au 3 rue Courbezou",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/33/fb/b633fb0a-d3e8-3e05-f5fd-86b4c97a5574/mza_15526988861766405010.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/affaire-aur%C3%A9lie-vaquier-lodeur-de-la-mort-au-3-rue-courbezou/id1593842944?i=1000804754501"
+    }
+  ]
+}

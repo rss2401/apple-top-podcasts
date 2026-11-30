@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "Goalhanger",
+      "id": "1000804750087",
+      "name": "Is it worth investing in... art?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/31/cd/45/31cd45df-2974-14cf-f02f-22caffc95727/mza_2203363883530301712.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/is-it-worth-investing-in-art/id1703785141?i=1000804750087"
+    }
+  ]
+}

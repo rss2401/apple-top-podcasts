@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "The Blue Room",
+      "id": "1000804695633",
+      "name": "Instant Match Reaction - Everton 1-1 Liverpool",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/f5/5c/2ff55c73-0b48-6fd0-60f1-656822af416d/mza_5235483817966428131.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/instant-match-reaction-everton-1-1-liverpool/id1172351002?i=1000804695633"
+    }
+  ]
+}

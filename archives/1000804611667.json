@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "哎哟嚯Radio",
+      "id": "1000804611667",
+      "name": "315 《You Can See Everything》前传，价值90亿美元的一滴血！「哎哟嚯！奇人传【4】」",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/bc/4f/92bc4f34-b320-cb66-4752-1b389b1620aa/mza_17837770254229682901.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "喜剧",
+          "url": "https://itunes.apple.com/cn/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/315-you-can-see-everything-%E5%89%8D%E4%BC%A0-%E4%BB%B7%E5%80%BC90%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84%E4%B8%80%E6%BB%B4%E8%A1%80-%E5%93%8E%E5%93%9F%E5%9A%AF-%E5%A5%87%E4%BA%BA%E4%BC%A0-4/id1543609716?i=1000804611667"
+    }
+  ]
+}

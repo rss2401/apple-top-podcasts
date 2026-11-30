@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "Barstool Sports",
+      "id": "1000804638589",
+      "name": "RIVALRY WEEKEND ENDS WITH A CHAOTIC BANG!!! | Week 13 Recap | The BFW Show 11.28.26",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/98/f2/3798f205-1638-f2bb-b7be-99a4346637a2/mza_16903719543958962168.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/rivalry-weekend-ends-with-a-chaotic-bang-week-13/id1375714621?i=1000804638589"
+    }
+  ]
+}

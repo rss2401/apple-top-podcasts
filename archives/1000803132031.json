@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "Louie Media",
+      "id": "1000803132031",
+      "name": "Comment passer de la rivalité au soin ?｜Les amis, faut qu'on se parle 2/2",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/3c/74/1a3c74b9-9e64-41ac-1f0f-0c4b3988b432/mza_138545223417069366.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Santé mentale"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/comment-passer-de-la-rivalit%C3%A9-au-soin-les-amis-faut/id1447653027?i=1000803132031"
+    }
+  ]
+}

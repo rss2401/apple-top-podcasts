@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "The New York Times",
+      "id": "1000804665539",
+      "name": "‘Modern Love’: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/36/b0/f2/36b0f263-5f1f-596a-e76d-bd6989b350ee/mza_1220361540717479576.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/modern-love-isabel-allende-and-her-mother-told-each/id1200361736?i=1000804665539"
+    }
+  ]
+}

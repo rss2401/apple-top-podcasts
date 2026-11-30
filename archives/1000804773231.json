@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "wave.audio",
+      "id": "1000804773231",
+      "name": "Non, ce n'est pas un homme qui a libéré les femmes du corset",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fc/c3/43/fcc34342-d4bc-eb37-a2ed-5288ecd878e9/mza_4245200934371791061.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/non-ce-nest-pas-un-homme-qui-a-lib%C3%A9r%C3%A9-les-femmes-du-corset/id1523441357?i=1000804773231"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 4,
+      "artistName": "The Pioneer",
+      "id": "1000804775614",
+      "name": "Joschka Fischer: „Abschaffung der Wehrpflicht war ein Fehler” | Die SPD-Erzählung vom Niedergang des Sozialstaats | Frontrunners",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/71/f9/f8/71f9f8e5-1c74-75ad-a38f-ed5ce5b6a792/mza_10245516382538183221.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/joschka-fischer-abschaffung-der-wehrpflicht-war-ein/id1428670057?i=1000804775614"
+    }
+  ]
+}
