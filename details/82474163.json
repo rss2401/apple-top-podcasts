@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 140163751,
+      "collectionId": 82474163,
+      "trackId": 82474163,
+      "artistName": "RMC",
+      "collectionName": "Face à Face",
+      "trackName": "Face à Face",
+      "collectionCensoredName": "Face à Face",
+      "trackCensoredName": "Face à Face",
+      "artistViewUrl": "https://podcasts.apple.com/fr/artist/rmc-info/140163751?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/face-%C3%A0-face/id82474163?uo=4",
+      "feedUrl": "https://feeds.simplecast.com/0H53ly_3",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/face-%C3%A0-face/id82474163?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/5f/df/3c5fdf28-229e-8ccc-6593-3db3ba828fb3/mza_17819452586033601617.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/5f/df/3c5fdf28-229e-8ccc-6593-3db3ba828fb3/mza_17819452586033601617.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/5f/df/3c5fdf28-229e-8ccc-6593-3db3ba828fb3/mza_17819452586033601617.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-30T07:52:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 2000,
+      "trackTimeMillis": 1252,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Actus du jour",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/5f/df/3c5fdf28-229e-8ccc-6593-3db3ba828fb3/mza_17819452586033601617.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1526",
+        "26",
+        "1489",
+        "1527"
+      ],
+      "genres": [
+        "Actus du jour",
+        "Podcasts",
+        "Actualités",
+        "Politique"
+      ]
+    }
+  ]
+}

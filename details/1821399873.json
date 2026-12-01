@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1821399873,
+      "trackId": 1821399873,
+      "artistName": "The Overlap",
+      "collectionName": "Stick to Cricket",
+      "trackName": "Stick to Cricket",
+      "collectionCensoredName": "Stick to Cricket",
+      "trackCensoredName": "Stick to Cricket",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/stick-to-cricket/id1821399873?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6846adca87509b9b807beb20",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/stick-to-cricket/id1821399873?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/ac/f5/bbacf57e-a670-5e5d-aacf-bae124e253f7/mza_2204305903477217598.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/ac/f5/bbacf57e-a670-5e5d-aacf-bae124e253f7/mza_2204305903477217598.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/ac/f5/bbacf57e-a670-5e5d-aacf-bae124e253f7/mza_2204305903477217598.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-25T05:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 79,
+      "trackTimeMillis": 4611,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Cricket",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/ac/f5/bbacf57e-a670-5e5d-aacf-bae124e253f7/mza_2204305903477217598.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1554",
+        "26",
+        "1545",
+        "1303"
+      ],
+      "genres": [
+        "Cricket",
+        "Podcasts",
+        "Sport",
+        "Comedy"
+      ]
+    }
+  ]
+}

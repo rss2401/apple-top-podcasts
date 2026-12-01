@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1686408209,
+      "trackId": 1686408209,
+      "artistName": "First Team",
+      "collectionName": "First Team",
+      "trackName": "First Team",
+      "collectionCensoredName": "First Team",
+      "trackCensoredName": "First Team",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/first-team/id1686408209?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6315f8d430a52e00124aad08",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/first-team/id1686408209?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a8/b0/7ba8b0ba-a1eb-4098-0297-4acea722843a/mza_16638400035027141444.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a8/b0/7ba8b0ba-a1eb-4098-0297-4acea722843a/mza_16638400035027141444.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a8/b0/7ba8b0ba-a1eb-4098-0297-4acea722843a/mza_16638400035027141444.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-01T11:49:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 1023,
+      "trackTimeMillis": 2403,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Sports",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a8/b0/7ba8b0ba-a1eb-4098-0297-4acea722843a/mza_16638400035027141444.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1545",
+        "26"
+      ],
+      "genres": [
+        "Sports",
+        "Podcasts"
+      ]
+    }
+  ]
+}

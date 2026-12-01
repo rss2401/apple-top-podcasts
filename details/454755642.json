@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 454755642,
+      "trackId": 454755642,
+      "artistName": "WORLD Radio",
+      "collectionName": "The World and Everything In It",
+      "trackName": "The World and Everything In It",
+      "collectionCensoredName": "The World and Everything In It",
+      "trackCensoredName": "The World and Everything In It",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/the-world-and-everything-in-it/id454755642?uo=4",
+      "feedUrl": "https://feeds.blubrry.com/feeds/the_world_and_everything_in_it.xml",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-world-and-everything-in-it/id454755642?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/eb/97/f3/eb97f380-8b07-e779-5a68-03a0f52307df/mza_17977818446845002899.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/eb/97/f3/eb97f380-8b07-e779-5a68-03a0f52307df/mza_17977818446845002899.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/eb/97/f3/eb97f380-8b07-e779-5a68-03a0f52307df/mza_17977818446845002899.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-01T08:02:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 51,
+      "trackTimeMillis": 2289,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "News",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/eb/97/f3/eb97f380-8b07-e779-5a68-03a0f52307df/mza_17977818446845002899.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1489",
+        "26"
+      ],
+      "genres": [
+        "News",
+        "Podcasts"
+      ]
+    }
+  ]
+}

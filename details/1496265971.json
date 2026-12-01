@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1496265971,
+      "trackId": 1496265971,
+      "artistName": "7EQUIS & Wave",
+      "collectionName": "Bad Friends",
+      "trackName": "Bad Friends",
+      "collectionCensoredName": "Bad Friends",
+      "trackCensoredName": "Bad Friends",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/bad-friends/id1496265971?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/TPC1602991613",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/bad-friends/id1496265971?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6d/d9/736dd994-139f-1118-85f2-a52003b41d69/mza_4097342999433758946.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6d/d9/736dd994-139f-1118-85f2-a52003b41d69/mza_4097342999433758946.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6d/d9/736dd994-139f-1118-85f2-a52003b41d69/mza_4097342999433758946.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-23T09:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 355,
+      "trackTimeMillis": 4771,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Stand-Up",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6d/d9/736dd994-139f-1118-85f2-a52003b41d69/mza_4097342999433758946.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1497",
+        "26",
+        "1303"
+      ],
+      "genres": [
+        "Stand-Up",
+        "Podcasts",
+        "Comedy"
+      ]
+    }
+  ]
+}

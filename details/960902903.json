@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 1470483378,
+      "collectionId": 960902903,
+      "trackId": 960902903,
+      "artistName": "MeatEater",
+      "collectionName": "The MeatEater Podcast",
+      "trackName": "The MeatEater Podcast",
+      "collectionCensoredName": "The MeatEater Podcast",
+      "trackCensoredName": "The MeatEater Podcast",
+      "artistViewUrl": "https://podcasts.apple.com/us/artist/meateater/1470483378?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/the-meateater-podcast/id960902903?uo=4",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/podcast.rss",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-meateater-podcast/id960902903?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/27/62/ad2762c4-858d-c42b-0b81-cee586ab597d/mza_12778609106669149114.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/27/62/ad2762c4-858d-c42b-0b81-cee586ab597d/mza_12778609106669149114.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/27/62/ad2762c4-858d-c42b-0b81-cee586ab597d/mza_12778609106669149114.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-26T10:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 975,
+      "trackTimeMillis": 5655,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Wilderness",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/27/62/ad2762c4-858d-c42b-0b81-cee586ab597d/mza_12778609106669149114.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1559",
+        "26",
+        "1545"
+      ],
+      "genres": [
+        "Wilderness",
+        "Podcasts",
+        "Sports"
+      ]
+    }
+  ]
+}

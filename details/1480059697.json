@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 1537875713,
+      "collectionId": 1480059697,
+      "trackId": 1480059697,
+      "artistName": "Morning Brew",
+      "collectionName": "Morning Brew Daily",
+      "trackName": "Morning Brew Daily",
+      "collectionCensoredName": "Morning Brew Daily",
+      "trackCensoredName": "Morning Brew Daily",
+      "artistViewUrl": "https://podcasts.apple.com/us/artist/morning-brew/1537875713?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/morning-brew-daily/id1480059697?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/MOBI8777994188",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/morning-brew-daily/id1480059697?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/85/0b/db850bcb-d650-aab2-900f-31897e318d13/mza_1081398170013439534.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/85/0b/db850bcb-d650-aab2-900f-31897e318d13/mza_1081398170013439534.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/85/0b/db850bcb-d650-aab2-900f-31897e318d13/mza_1081398170013439534.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-30T05:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 990,
+      "trackTimeMillis": 1826,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Business",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/85/0b/db850bcb-d650-aab2-900f-31897e318d13/mza_1081398170013439534.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1321",
+        "26",
+        "1489",
+        "1490"
+      ],
+      "genres": [
+        "Business",
+        "Podcasts",
+        "News",
+        "Business News"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 1524874689,
+      "collectionId": 1112425552,
+      "trackId": 1112425552,
+      "artistName": "Barstool Sports",
+      "collectionName": "Spittin Chiclets",
+      "trackName": "Spittin Chiclets",
+      "collectionCensoredName": "Spittin Chiclets",
+      "trackCensoredName": "Spittin Chiclets",
+      "artistViewUrl": "https://podcasts.apple.com/us/artist/barstool-sports/1524874689?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/spittin-chiclets/id1112425552?uo=4",
+      "feedUrl": "https://mcsorleys.barstoolsports.com/feed/spittin-chiclets",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/spittin-chiclets/id1112425552?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-01T10:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 701,
+      "trackTimeMillis": 11174,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Hockey",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1550",
+        "26",
+        "1545"
+      ],
+      "genres": [
+        "Hockey",
+        "Podcasts",
+        "Sports"
+      ]
+    }
+  ]
+}

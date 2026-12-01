@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1496246490,
+      "trackId": 1496246490,
+      "artistName": "Podmasters",
+      "collectionName": "The Bunker – Your daily news Deep Dive",
+      "trackName": "The Bunker – Your daily news Deep Dive",
+      "collectionCensoredName": "The Bunker – Your daily news Deep Dive",
+      "trackCensoredName": "The Bunker – Your daily news Deep Dive",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/the-bunker-your-daily-news-deep-dive/id1496246490?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6a2ad2e9440b9d7bbf6bde6b",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/the-bunker-your-daily-news-deep-dive/id1496246490?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/b5/9f/c7b59fa5-7d1f-06e8-35f8-cb2a5fde32c5/mza_17929013018269268470.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/b5/9f/c7b59fa5-7d1f-06e8-35f8-cb2a5fde32c5/mza_17929013018269268470.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/b5/9f/c7b59fa5-7d1f-06e8-35f8-cb2a5fde32c5/mza_17929013018269268470.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-01T04:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 1990,
+      "trackTimeMillis": 1994,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Politics",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/b5/9f/c7b59fa5-7d1f-06e8-35f8-cb2a5fde32c5/mza_17929013018269268470.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1527",
+        "26",
+        "1489",
+        "1324"
+      ],
+      "genres": [
+        "Politics",
+        "Podcasts",
+        "News",
+        "Society & Culture"
+      ]
+    }
+  ]
+}
