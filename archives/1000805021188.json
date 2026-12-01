@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "恶霸波",
+      "id": "1000805021188",
+      "name": "《南明残局》城里在吃人，朝廷在庆功",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/61/ae/92/61ae9286-a181-2c61-cd48-a7d855995e16/mza_12425421836901232713.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "历史",
+          "url": "https://itunes.apple.com/cn/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%8D%97%E6%98%8E%E6%AE%8B%E5%B1%80-%E5%9F%8E%E9%87%8C%E5%9C%A8%E5%90%83%E4%BA%BA-%E6%9C%9D%E5%BB%B7%E5%9C%A8%E5%BA%86%E5%8A%9F/id877607820?i=1000805021188"
+    }
+  ]
+}

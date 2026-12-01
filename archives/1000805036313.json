@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "The New York Times",
+      "id": "1000805036313",
+      "name": "Millions of Kids Are Losing Food Stamps, and Wall Street’s Bad Month",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/8a/52/fc8a527d-8979-adf2-977b-06304a816969/mza_684749869280596722.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/millions-of-kids-are-losing-food-stamps-and-wall/id1758855019?i=1000805036313"
+    }
+  ]
+}

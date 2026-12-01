@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Le podcast BasketSession",
+      "id": "1000805010138",
+      "name": "CQFR : Match totalement fou pour Sylvain Francisco et les Bleus !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/8f/f4/4d8ff4e7-17e9-ae9a-c623-86bae77eda21/mza_10037389137199303191.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualités sportives"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/cqfr-match-totalement-fou-pour-sylvain-francisco-et/id1574177142?i=1000805010138"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "Patrick Bet David",
+      "id": "1000804903737",
+      "name": "Spain Dumps Sánchez, OpenAI Sues Apple & Canada’s Health Care Crisis | PBD Podcast #897",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/6b/e1/926be1d5-e5bd-bc38-aaf6-27e40afbd166/mza_12556325600335414016.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/spain-dumps-s%C3%A1nchez-openai-sues-apple-canadas-health/id1526697745?i=1000804903737"
+    }
+  ]
+}

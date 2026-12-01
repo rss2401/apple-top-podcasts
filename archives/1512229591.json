@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 97,
+      "artistName": "Toni Kroos, Felix Kroos & Studio Bummens",
+      "id": "1512229591",
+      "name": "Einfach mal Luppen",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/42/39/11/42391104-8106-ddbc-5df9-8b0902cd377a/mza_1109468396621914287.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/de/genre/id1545"
+        },
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/einfach-mal-luppen/id1512229591"
+    }
+  ]
+}

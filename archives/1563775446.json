@@ -1,5 +1,5 @@
 {
-  "resultCount": 6,
+  "resultCount": 8,
   "results": [
     {
       "month": "202607",
@@ -137,6 +137,56 @@
       "name": "British Scandal",
       "kind": "podcasts",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/20/74/ce2074fc-fb9a-c8a0-8b2c-11b82c15a104/mza_9558749597722239232.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id1487"
+        },
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/gb/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/british-scandal/id1563775446"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 84,
+      "artistName": "Audible Original",
+      "id": "1563775446",
+      "name": "British Scandal",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d9/2f/37/d92f3749-d36f-04a3-c224-4fc8fa15b342/mza_15925759579315351884.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id1487"
+        },
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/gb/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/british-scandal/id1563775446"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 29,
+      "artistName": "Audible Original",
+      "id": "1563775446",
+      "name": "British Scandal",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d9/2f/37/d92f3749-d36f-04a3-c224-4fc8fa15b342/mza_15925759579315351884.jpeg/100x100bb.png",
       "genres": [
         {
           "genreId": "1487",

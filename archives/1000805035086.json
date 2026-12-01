@@ -1,0 +1,81 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "The New York Times",
+      "id": "1000805035086",
+      "name": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/9c/2e/3a9c2e8b-eacf-3273-1b92-d81d20d92986/mza_6285101553519694621.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/id1200361736?i=1000805035086"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "The New York Times",
+      "id": "1000805035086",
+      "name": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/9c/2e/3a9c2e8b-eacf-3273-1b92-d81d20d92986/mza_6285101553519694621.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/id1200361736?i=1000805035086"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "The New York Times",
+      "id": "1000805035086",
+      "name": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/9c/2e/3a9c2e8b-eacf-3273-1b92-d81d20d92986/mza_6285101553519694621.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/id1200361736?i=1000805035086"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "The New York Times",
+      "id": "1000805035086",
+      "name": "Abdul El-Sayed on Shaking Up Washington, and His Own Party",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/9c/2e/3a9c2e8b-eacf-3273-1b92-d81d20d92986/mza_6285101553519694621.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/id1200361736?i=1000805035086"
+    }
+  ]
+}

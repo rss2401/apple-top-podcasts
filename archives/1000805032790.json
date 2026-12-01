@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "audiobook.jp",
+      "id": "1000805032790",
+      "name": "#284　ゼロ点！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/9c/f5/46/9cf546c1-765a-1269-8a0e-015e44196e0c/mza_14281818328488056277.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "コメディ・インタビュー"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/284-%E3%82%BC%E3%83%AD%E7%82%B9/id1572597403?i=1000805032790"
+    }
+  ]
+}

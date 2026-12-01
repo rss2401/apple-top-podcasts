@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "The Ringer",
+      "id": "1000804899045",
+      "name": "United's Relegation Reality, Arsenal's VAR Escape & Chelsea's BIG Problem! RELEGATION IS REAL!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0b/0f/21/0b0f2125-91f2-aa73-e045-e5568b6fae47/mza_11411124404488117029.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/gb/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/uniteds-relegation-reality-arsenals-var-escape-chelseas/id1708270160?i=1000804899045"
+    }
+  ]
+}

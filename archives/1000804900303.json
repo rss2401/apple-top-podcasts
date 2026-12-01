@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 29,
+      "artistName": "The Fantasy Footballers",
+      "id": "1000804900303",
+      "name": "Week 12 Studs & Duds + Big Dome, Doc Rocket! - Fantasy Football Podcast for 11/30",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fc/7a/a0/fc7aa090-bcfb-1d77-339d-824921e9b067/mza_124415774503110287.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fantasy Sports"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/week-12-studs-duds-big-dome-doc-rocket-fantasy-football/id917453719?i=1000804900303"
+    }
+  ]
+}

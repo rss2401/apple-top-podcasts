@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "ケビン (Kevin's English Room)",
+      "id": "1000805013252",
+      "name": "「おかわり無料」のお店で無限におかわりするお客さんについて思うこと",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/a6/09/48/a6094829-27bc-40d1-1715-358cf7295b73/mza_2616815330632459089.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "言語学習"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E3%81%8B%E3%82%8F%E3%82%8A%E7%84%A1%E6%96%99-%E3%81%AE%E3%81%8A%E5%BA%97%E3%81%A7%E7%84%A1%E9%99%90%E3%81%AB%E3%81%8A%E3%81%8B%E3%82%8F%E3%82%8A%E3%81%99%E3%82%8B%E3%81%8A%E5%AE%A2%E3%81%95%E3%82%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%80%9D%E3%81%86%E3%81%93%E3%81%A8/id1518322346?i=1000805013252"
+    }
+  ]
+}

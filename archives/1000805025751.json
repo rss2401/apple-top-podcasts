@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "佐伯ポインティ",
+      "id": "1000805025751",
+      "name": "#169 社会的な正しさを盾に、他人に厳しい目を向けてしまいます",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3b/2f/78/3b2f7887-c79b-4f8b-6d48-3ef7ed92fe1c/mza_12299377412862955484.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "恋愛関係"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/169-%E7%A4%BE%E4%BC%9A%E7%9A%84%E3%81%AA%E6%AD%A3%E3%81%97%E3%81%95%E3%82%92%E7%9B%BE%E3%81%AB-%E4%BB%96%E4%BA%BA%E3%81%AB%E5%8E%B3%E3%81%97%E3%81%84%E7%9B%AE%E3%82%92%E5%90%91%E3%81%91%E3%81%A6%E3%81%97%E3%81%BE%E3%81%84%E3%81%BE%E3%81%99/id1756894794?i=1000805025751"
+    }
+  ]
+}

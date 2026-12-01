@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 31,
+      "artistName": "Dominique Seux",
+      "id": "1000805002379",
+      "name": "Une voiture (neuve) sur deux est électrique",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/73/ff/1d73ff88-a010-1ba6-2fc6-212d8ab38715/mza_1666245799414664357.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Affaires",
+          "url": "https://itunes.apple.com/fr/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/une-voiture-neuve-sur-deux-est-%C3%A9lectrique/id115147336?i=1000805002379"
+    }
+  ]
+}

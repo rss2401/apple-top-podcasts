@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 76,
+      "artistName": "Goalhanger",
+      "id": "1000804986201",
+      "name": "A Study in Scarlet - Part Nine",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/77/e8/6e77e8ae-af47-7499-1ae2-4cf6ddf7c493/mza_12517639565876245278.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Drama"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/a-study-in-scarlet-part-nine/id1710121792?i=1000804986201"
+    }
+  ]
+}

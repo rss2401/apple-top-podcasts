@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "Armchair Umbrella",
+      "id": "1000804823238",
+      "name": "Vince Vaughn Returns",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/ed/d2/8aedd24e-9a59-64d4-a420-06bd1cdc64c5/mza_16691602956894758558.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/vince-vaughn-returns/id1345682353?i=1000804823238"
+    }
+  ]
+}

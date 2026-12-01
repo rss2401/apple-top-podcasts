@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "Jule Gölsdorf und Karolin Kandler",
+      "id": "1000804945053",
+      "name": "96 Ein Tropfen Blut und ein Meer aus Lügen - Die Story hinter \"You can see everything\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/93/a0/9393a0db-7130-eb20-6921-1e693bbcfb89/mza_13310234164292515857.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/96-ein-tropfen-blut-und-ein-meer-aus-l%C3%BCgen-die-story/id1797770448?i=1000804945053"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "BFM",
+      "id": "1000805024327",
+      "name": "L'intégrale des Experts du mardi 1er décembre",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/16/ec/89/16ec8904-7686-8d0a-b6ae-50455e01cb67/mza_11961399888197878858.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-des-experts-du-mardi-1er-d%C3%A9cembre/id218848415?i=1000805024327"
+    }
+  ]
+}

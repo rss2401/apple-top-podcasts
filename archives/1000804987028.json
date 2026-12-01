@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Alice & Lola",
+      "id": "1000804987028",
+      "name": "L'amitié qui m'a sauvée",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/72/cf/6f/72cf6f65-957d-6394-ac28-740d32543eb7/mza_15047914618213798822.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Développement personnel"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lamiti%C3%A9-qui-ma-sauv%C3%A9e/id6825255155?i=1000804987028"
+    }
+  ]
+}

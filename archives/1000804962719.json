@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Global",
+      "id": "1000804962719",
+      "name": "182. Blame It On The Spain",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0a/c1/33/0ac133af-989b-9dee-fc5a-30ec3d6beab7/mza_2293297122847503679.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/182-blame-it-on-the-spain/id1307053842?i=1000804962719"
+    }
+  ]
+}

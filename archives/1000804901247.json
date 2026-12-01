@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "JAB LIFE",
+      "id": "1000804901247",
+      "name": "Adesanya : proche de la fin ? + Davy Gallon raconte sa victoire à 100k à Hexagone MMA",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b9/b9/51/b9b95148-b6ce-1b2b-eb41-fd5a036d389c/mza_4018931424684844406.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/fr/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/adesanya-proche-de-la-fin-davy-gallon-raconte-sa/id1814615805?i=1000804901247"
+    }
+  ]
+}

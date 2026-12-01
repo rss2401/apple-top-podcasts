@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "The Wall Street Journal & Spotify Studios",
+      "id": "1000804934680",
+      "name": "Anthropic’s Newly Minted Millionaires",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/59/c9/7f/59c97f41-0572-3dfe-a1ef-db3cb831f88a/mza_7474718366189502408.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/anthropics-newly-minted-millionaires/id1469394914?i=1000804934680"
+    }
+  ]
+}

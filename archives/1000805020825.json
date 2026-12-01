@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000805020825",
+      "name": "Nvidia Is About To Clean House — Is Jensen Huang Safe?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a1/c1/0a/a1c10a84-fec1-7cec-f513-c682373a6eeb/mza_5903674272836481239.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/nvidia-is-about-to-clean-house-is-jensen-huang-safe/id1744631325?i=1000805020825"
+    }
+  ]
+}

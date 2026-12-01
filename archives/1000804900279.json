@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "Elliot Smith, Tim Stillman, Clive Palmer, Paul Cassidy",
+      "id": "1000804900279",
+      "name": "Amid Chaos and Controversy, Arsenal Rescue a Point Against City",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/26/d1/c826d172-cbe8-a0a4-ec29-9d8be2ca1465/mza_268114483940059750.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/amid-chaos-and-controversy-arsenal-rescue-a/id946748561?i=1000804900279"
+    }
+  ]
+}

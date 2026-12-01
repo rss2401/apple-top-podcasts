@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000805009339",
+      "name": "【松尾潔】2026年12月1日　「佐野元春　歌い続ける理由」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6b/7a/65/6b7a659e-c392-97fc-bf37-784ac9c1fb9b/mza_12952388718814367191.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%9D%BE%E5%B0%BE%E6%BD%94-2026%E5%B9%B412%E6%9C%881%E6%97%A5-%E4%BD%90%E9%87%8E%E5%85%83%E6%98%A5-%E6%AD%8C%E3%81%84%E7%B6%9A%E3%81%91%E3%82%8B%E7%90%86%E7%94%B1/id254179829?i=1000805009339"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "iHeartPodcasts and Dan Patrick Podcast Network",
+      "id": "1000804900162",
+      "name": "Hour 1 - What A Week It Was",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/90/b1/9a/90b19a5c-d764-343c-97d8-84f56ae74395/mza_7113890044180766507.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/us/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hour-1-what-a-week-it-was/id279241099?i=1000804900162"
+    }
+  ]
+}

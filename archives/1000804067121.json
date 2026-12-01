@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "Annie Elise",
+      "id": "1000804067121",
+      "name": "463: PART 1: He Thought He Was Going Hunting, Little Did He Know…He Was Being HUNTED | Chong Yang",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3d/c9/32/3dc93288-c3f0-994f-7a75-c0f89b2b84a7/mza_12817764505958055475.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/463-part-1-he-thought-he-was-going-hunting-little-did/id1519456164?i=1000804067121"
+    }
+  ]
+}

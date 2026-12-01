@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Envy Media",
+      "id": "1000805013192",
+      "name": "Rylee and Connor Dating?! Casey Cott, JoJo & Chris Breakup, and RHOSLC",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/a9/46/22a94635-5607-cd66-5e5f-6f2d741b1801/mza_12538356473562979013.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Relationships"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/rylee-and-connor-dating-casey-cott-jojo-chris-breakup/id1448210981?i=1000805013192"
+    }
+  ]
+}

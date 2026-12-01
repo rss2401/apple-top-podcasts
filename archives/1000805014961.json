@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "Sophia Aram",
+      "id": "1000805014961",
+      "name": "Nous toutes, ou presque",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/91/6c/42/916c4200-8b6e-77f0-1422-b8557965a130/mza_13431619069730860075.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/nous-toutes-ou-presque/id402463430?i=1000805014961"
+    }
+  ]
+}

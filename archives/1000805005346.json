@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "Philippe Caverivière",
+      "id": "1000805005346",
+      "name": "\"La fidélité à Nicolas Sarkozy et en politique, c'est comme en club échangiste... pourquoi pas, mais c'est pas vraiment l'endroit\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/31/0a/41/310a41fa-9966-2091-594d-68103631a5de/mza_7762514821675582663.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-fid%C3%A9lit%C3%A9-%C3%A0-nicolas-sarkozy-et-en-politique-cest/id1477882043?i=1000805005346"
+    }
+  ]
+}

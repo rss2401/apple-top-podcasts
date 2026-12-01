@@ -1,0 +1,43 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 36,
+      "artistName": "Pod Save America",
+      "id": "1000804981501",
+      "name": "Is 2028 Vance’s Primary to Lose?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/f3/b0/0cf3b082-19f6-d270-51cf-b1a415413e25/mza_3799643153785613294.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/is-2028-vances-primary-to-lose/id1192761536?i=1000804981501"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 4,
+      "artistName": "Pod Save America",
+      "id": "1000804981501",
+      "name": "Is 2028 Vance’s Primary to Lose?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/f3/b0/0cf3b082-19f6-d270-51cf-b1a415413e25/mza_3799643153785613294.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/is-2028-vances-primary-to-lose/id1192761536?i=1000804981501"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "Punchbowl News",
+      "id": "1000805040523",
+      "name": "Senate Dems decide their future",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/6a/72/14/6a7214bc-42b7-0d0c-71dd-39c574c2dc89/mza_13853538982694759130.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/senate-dems-decide-their-future/id1549272440?i=1000805040523"
+    }
+  ]
+}

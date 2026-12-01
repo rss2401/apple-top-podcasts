@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "TBS RADIO",
+      "id": "1000805013026",
+      "name": "紹介するのは...『ジュインはりんごが嫌い』",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/9e/a9/159ea954-f4c1-139e-c933-aab3d8004c1b/mza_716367910672923267.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "映画レビュー"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF-%E3%82%B8%E3%83%A5%E3%82%A4%E3%83%B3%E3%81%AF%E3%82%8A%E3%82%93%E3%81%94%E3%81%8C%E5%AB%8C%E3%81%84/id1679875407?i=1000805013026"
+    }
+  ]
+}

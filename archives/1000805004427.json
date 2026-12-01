@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Anthony Bondain",
+      "id": "1000805004427",
+      "name": "En Bourse, le rallye de Noël a une drôle de tête cette année",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/f5/f4/c6f5f417-9142-0eb8-a36d-8325a8ed5cbe/mza_2407474753071975381.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/en-bourse-le-rallye-de-no%C3%ABl-a-une-dr%C3%B4le-de-t%C3%AAte-cette-ann%C3%A9e/id1543928755?i=1000805004427"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 99,
+      "artistName": "First Team",
+      "id": "1686408209",
+      "name": "First Team",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a8/b0/7ba8b0ba-a1eb-4098-0297-4acea722843a/mza_16638400035027141444.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/fr/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/first-team/id1686408209"
+    }
+  ]
+}

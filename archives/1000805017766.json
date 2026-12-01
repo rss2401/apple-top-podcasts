@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "MBSラジオ",
+      "id": "1000805017766",
+      "name": "#35 M-1準決の大トリ抜擢に不安",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/9c/d0/6e9cd0a7-998f-fdc3-e228-f7dbf4af8884/mza_4815061513436907425.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/35-m-1%E6%BA%96%E6%B1%BA%E3%81%AE%E5%A4%A7%E3%83%88%E3%83%AA%E6%8A%9C%E6%93%A2%E3%81%AB%E4%B8%8D%E5%AE%89/id1890995671?i=1000805017766"
+    }
+  ]
+}

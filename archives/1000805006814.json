@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "ラジオNIKKEI",
+      "id": "1000805006814",
+      "name": "企業の不正アクセス、原因はほとんど「技術以前、ガバナンスの問題」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/c0/ed/9e/c0ed9ec7-bb66-0fef-82f8-791a72ce719b/mza_8643987724522896169.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ビジネスニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9-%E5%8E%9F%E5%9B%A0%E3%81%AF%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9-%E6%8A%80%E8%A1%93%E4%BB%A5%E5%89%8D-%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AE%E5%95%8F%E9%A1%8C/id1692134587?i=1000805006814"
+    }
+  ]
+}

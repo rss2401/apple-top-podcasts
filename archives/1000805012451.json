@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "Cumulus Podcast Network",
+      "id": "1000805012451",
+      "name": "Triple H: WWE Creative, Vince McMahon, Fan Criticism, Retirement, Torn Quad, Iconic Matches",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/0e/af/8b0eafb0-2419-f3a8-089c-33aa2c940a1d/mza_5588227485769157576.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Wrestling"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/triple-h-wwe-creative-vince-mcmahon-fan-criticism-retirement/id1468939064?i=1000805012451"
+    }
+  ]
+}

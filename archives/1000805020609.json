@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "ラジオNIKKEI",
+      "id": "1000805020609",
+      "name": "日経平均4日続伸も上値限定的～イベント控え様子見ムード（2026.12.1）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/cc/04/9dcc04b6-d256-9fea-1138-0c8a4ae50220/mza_15713820797115389564.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投資"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%97%A5%E7%B5%8C%E5%B9%B3%E5%9D%874%E6%97%A5%E7%B6%9A%E4%BC%B8%E3%82%82%E4%B8%8A%E5%80%A4%E9%99%90%E5%AE%9A%E7%9A%84-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%8E%A7%E3%81%88%E6%A7%98%E5%AD%90%E8%A6%8B%E3%83%A0%E3%83%BC%E3%83%89-2026-12-1/id1889094662?i=1000805020609"
+    }
+  ]
+}

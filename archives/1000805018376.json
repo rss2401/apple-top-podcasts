@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "ナスとカイ",
+      "id": "1000805018376",
+      "name": "#740【ナイチンゲール】看護を善意の仕事から専門職へ！現代医療の礎を築いた90年の生涯",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/82/10/a48210cf-bd75-d2cc-efce-dbcf9ae0672a/mza_2752374026876073439.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/740-%E3%83%8A%E3%82%A4%E3%83%81%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%AB-%E7%9C%8B%E8%AD%B7%E3%82%92%E5%96%84%E6%84%8F%E3%81%AE%E4%BB%95%E4%BA%8B%E3%81%8B%E3%82%89%E5%B0%82%E9%96%80%E8%81%B7%E3%81%B8-%E7%8F%BE%E4%BB%A3%E5%8C%BB%E7%99%82%E3%81%AE%E7%A4%8E%E3%82%92%E7%AF%89%E3%81%84%E3%81%9F90%E5%B9%B4%E3%81%AE%E7%94%9F%E6%B6%AF/id1623824742?i=1000805018376"
+    }
+  ]
+}

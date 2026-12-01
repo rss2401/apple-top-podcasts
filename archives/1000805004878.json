@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "Benjamin Duhamel, Siméon Brand del Pozo",
+      "id": "1000805004878",
+      "name": "Financement libyen : \"Dénier toute preuve dans ce dossier frôle la caricature\", estime le commandant Frédéric Vidal",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/af/32/17af32d1-1acf-08b4-ed5b-4c71c5168942/mza_10355611696348765824.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/financement-libyen-d%C3%A9nier-toute-preuve-dans-ce-dossier/id413088869?i=1000805004878"
+    }
+  ]
+}

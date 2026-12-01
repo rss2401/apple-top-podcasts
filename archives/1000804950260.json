@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "ESPN, Tony Kornheiser, Michael Wilbon",
+      "id": "1000804950260",
+      "name": "Should the Seahawks bench Sam Darnold?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/85/b4/cb85b4e4-b2b6-797f-2dea-a98a8fbb92f3/mza_565572731107284168.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/us/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/should-the-seahawks-bench-sam-darnold/id147232181?i=1000804950260"
+    }
+  ]
+}

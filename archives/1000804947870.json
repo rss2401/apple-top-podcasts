@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 41,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000804947870",
+      "name": "Trump's Billionaire Allies Under FIRE as National Security Scandals EXPLODE",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/87/f6/8c87f67f-c484-556d-948e-fa1ad66f42f8/mza_9162108197706624909.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trumps-billionaire-allies-under-fire-as-national-security/id1774505095?i=1000804947870"
+    }
+  ]
+}

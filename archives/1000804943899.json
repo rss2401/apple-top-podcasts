@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "Bettina Böttinger, Early Studios",
+      "id": "1000804943899",
+      "name": "Felix Banaszak: Wir müssen über Gewalt gegen Frauen sprechen | 81",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/50/be/4a50bed4-c876-17e6-a305-5b623a3ed784/mza_9493688561851695005.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Beziehungen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/felix-banaszak-wir-m%C3%BCssen-%C3%BCber-gewalt-gegen-frauen/id1815315168?i=1000804943899"
+    }
+  ]
+}

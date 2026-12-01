@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Patrick Cohen",
+      "id": "1000805002161",
+      "name": "Tondelier offre les Écologistes à Mélenchon",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/11/b0/0011b0fd-9d48-cdcf-81d7-4b80abe0353e/mza_16308340726854506662.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politique"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/tondelier-offre-les-%C3%A9cologistes-%C3%A0-m%C3%A9lenchon/id306757988?i=1000805002161"
+    }
+  ]
+}

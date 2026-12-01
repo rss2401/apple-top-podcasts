@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "11FREUNDE",
+      "id": "1000805040349",
+      "name": "Themenfrühstück: Wolfsburg schiebt Frust, Kiel atmet auf, Razzia in Dresden: Die Lage in Liga 2",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/13/dc/4213dc57-4014-4ae8-1969-23105378c8e5/mza_12551524966660496190.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fußball"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/themenfr%C3%BChst%C3%BCck-wolfsburg-schiebt-frust-kiel-atmet/id1654521600?i=1000805040349"
+    }
+  ]
+}

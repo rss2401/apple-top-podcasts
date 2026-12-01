@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "SWR",
+      "id": "1000805010934",
+      "name": "Was von digitalen Daten bleibt – Archivieren und Vergessen im Netz",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/4c/f9/6c4cf983-48ad-b5de-4254-ec3a906497f4/mza_13334401748251111347.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/was-von-digitalen-daten-bleibt-archivieren-und-vergessen/id104913043?i=1000805010934"
+    }
+  ]
+}

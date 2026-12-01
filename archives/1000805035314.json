@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "Apple News",
+      "id": "1000805035314",
+      "name": "Jensen Huang faces a hostile Congress. Here’s what’s at stake.",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a8/6e/0c/a86e0c77-816c-c40a-98be-425fed592f5f/mza_11655763637818843105.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/jensen-huang-faces-a-hostile-congress-heres-whats-at-stake/id1473872585?i=1000805035314"
+    }
+  ]
+}

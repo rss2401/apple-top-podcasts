@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 95,
+      "artistName": "Markus Koch",
+      "id": "1522455553",
+      "name": "Wall Street mit Markus Koch - featured by Handelsblatt",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/03/fc/c903fc1c-da5f-3bfd-0101-518ec6b926ca/mza_4375227488975315845.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        },
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wall-street-mit-markus-koch-featured-by-handelsblatt/id1522455553"
+    }
+  ]
+}

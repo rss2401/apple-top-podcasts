@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Ramsey Network",
+      "id": "1000804844881",
+      "name": "You Can't Afford to Ignore Your Financial Reality",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f7/24/1f/f7241f0b-8dd4-af13-20e2-e7dd84f4cc04/mza_11580113950437406029.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/you-cant-afford-to-ignore-your-financial-reality/id77001367?i=1000804844881"
+    }
+  ]
+}

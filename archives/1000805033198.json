@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "iHeartPodcasts",
+      "id": "1000805033198",
+      "name": "1168: 15 Transactions for Week 13",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c4/35/53/c43553a0-6a19-e1bd-ddef-0a2e9836bfa0/mza_7879800188565497064.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fantasy Sports"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/1168-15-transactions-for-week-13/id1224965828?i=1000805033198"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "Morning Brew",
+      "id": "1000805046878",
+      "name": "Jensen Huang in the Hot Seat Before Congress & Americans Turn to Trains Instead of Planes",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5a/9c/81/5a9c81ba-5cec-c44f-7b4d-37c11a7f0893/mza_9874543251263392305.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/jensen-huang-in-the-hot-seat-before-congress/id1480059697?i=1000805046878"
+    }
+  ]
+}

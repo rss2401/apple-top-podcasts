@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "ABC News",
+      "id": "1000798405671",
+      "name": "True Crime Vault: Cult Next Door: The Mystery and Madness of Heaven's Gate",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c1/aa/93/c1aa9339-c318-286f-8eb9-35b1b57ab084/mza_7307080719016850635.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/true-crime-vault-cult-next-door-the-mystery-and/id987967575?i=1000798405671"
+    }
+  ]
+}

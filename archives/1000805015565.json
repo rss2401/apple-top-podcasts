@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Radio Classique",
+      "id": "1000805015565",
+      "name": "Achille Muller, le dernier SAS français livre ses mémoires",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e5/b3/78/e5b37896-556d-5d36-9bea-2ebf7a1bc9e4/mza_13214627067917293749.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/achille-muller-le-dernier-sas-fran%C3%A7ais-livre-ses-m%C3%A9moires/id1434297164?i=1000805015565"
+    }
+  ]
+}

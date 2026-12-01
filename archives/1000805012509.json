@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "Olivier Dauvers",
+      "id": "1000805012509",
+      "name": "LES SECRETS DE LA CONSO - C'est parti pour la saison du kiwi français",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/de/c6/fbdec66f-c701-2201-1619-5116b07fd6d6/mza_17830834772006497589.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité économique"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/les-secrets-de-la-conso-cest-parti-pour-la-saison-du/id694058201?i=1000805012509"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 18,
+      "artistName": "Tucker Carlson Network",
+      "id": "1000804920795",
+      "name": "Our Most Compelling Interview of 2026: Dylan Ratigan on How to Save America",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f7/95/16/f7951692-a124-8b0e-559d-fcb6e637302c/mza_9676235102460344390.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/our-most-compelling-interview-of-2026-dylan-ratigan/id1719657632?i=1000804920795"
+    }
+  ]
+}

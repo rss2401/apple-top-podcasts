@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "Anna @disruptivebeauté",
+      "id": "1000804999387",
+      "name": "Episode 2 : Enceinte et pré éclampsie",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/e1/5d/07e15d2d-3140-3258-9032-3801e768c7ea/mza_11792267290024598364.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/episode-2-enceinte-et-pr%C3%A9-%C3%A9clampsie/id6837365119?i=1000804999387"
+    }
+  ]
+}

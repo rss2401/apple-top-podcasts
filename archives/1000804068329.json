@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "Annie Elise",
+      "id": "1000804068329",
+      "name": "464: PART 2: Two Friends Texted Joking About Being ‘We’re Cold-Blooded Killers’... Then His DNA Was Found at the Scene | Chong Yang",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/3b/f7/a53bf7cb-08bb-17f0-5d14-4f97153afdba/mza_5174816963165891419.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/464-part-2-two-friends-texted-joking-about-being-were/id1519456164?i=1000804068329"
+    }
+  ]
+}

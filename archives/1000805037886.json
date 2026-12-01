@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "Coach Esume, Björn Werner & Bromance Sports",
+      "id": "1000805037886",
+      "name": "FALCONS VERPFLICHTEN QB JONES UND ENTLASSEN TAGOVAILOA 😳 - WIR REAGIEREN AUF WOCHE 12 DER NFL | HANGOVER #12",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/0c/d6/640cd6d2-f329-35ee-a0a3-2bc7da90bf52/mza_8440981476033809044.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/falcons-verpflichten-qb-jones-und-entlassen-tagovailoa/id1477049378?i=1000805037886"
+    }
+  ]
+}

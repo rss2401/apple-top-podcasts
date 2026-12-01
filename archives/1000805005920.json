@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "Finanztip",
+      "id": "1000805005920",
+      "name": "Eure Fragen zum Altersvorsorgedepot (#327)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/87/e3/df87e3ca-cb1a-3862-de0e-47eb05bc6b37/mza_2512234563658804143.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/eure-fragen-zum-altersvorsorgedepot-327/id1528011463?i=1000805005920"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 33,
+      "artistName": "Laurent Gerra",
+      "id": "1000805016975",
+      "name": "L'INTÉGRALE - Sarbozy, Drucker, Sabatier... La chronique du 1er décembre 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/41/ed/db/41eddbfb-10cb-a291-5934-a2cb135160f8/mza_13608319875099858437.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-sarbozy-drucker-sabatier-la-chronique-du/id290152576?i=1000805016975"
+    }
+  ]
+}

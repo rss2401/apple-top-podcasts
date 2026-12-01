@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "DEATHSQUAD.TV & Kill Tony, LLC",
+      "id": "1000804965133",
+      "name": "KT #796 - MIKE FEENEY + TIM BUTTERLY",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/d7/20/8ad7206b-5d11-e7ff-1169-ea09c8269116/mza_15555803723273736564.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/kt-796-mike-feeney-tim-butterly/id1042361179?i=1000804965133"
+    }
+  ]
+}

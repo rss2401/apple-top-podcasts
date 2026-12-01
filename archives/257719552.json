@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202607",
@@ -47,6 +47,26 @@
       "mediaType": "podcasts",
       "feed": "top-podcasts",
       "rank": 60,
+      "artistName": "Bayerischer Rundfunk",
+      "id": "257719552",
+      "name": "Radiowissen",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/52/88/a05288f3-ef8c-aea9-eace-9d8b0aab99ac/mza_5642421412307281348.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/radiowissen/id257719552"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 46,
       "artistName": "Bayerischer Rundfunk",
       "id": "257719552",
       "name": "Radiowissen",

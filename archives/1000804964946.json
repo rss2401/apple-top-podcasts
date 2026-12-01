@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "The Ringer",
+      "id": "1000804964946",
+      "name": "A Rewatchables Holiday Mailbag!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/99/63/f5/9963f58d-1bc5-9bed-b1bb-254711ab4d6b/mza_11356609841155522187.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV & Film",
+          "url": "https://itunes.apple.com/gb/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/a-rewatchables-holiday-mailbag/id1268527882?i=1000804964946"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "The Ringer",
+      "id": "1000804964946",
+      "name": "A Rewatchables Holiday Mailbag!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/99/63/f5/9963f58d-1bc5-9bed-b1bb-254711ab4d6b/mza_11356609841155522187.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV & Film",
+          "url": "https://itunes.apple.com/us/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/a-rewatchables-holiday-mailbag/id1268527882?i=1000804964946"
+    }
+  ]
+}

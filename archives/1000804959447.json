@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Bauer Media",
+      "id": "1000804959447",
+      "name": "ShxtsNGigs: Dodgy Massages, Katherine’s Biggest Ick & Our WILDEST Reaction Yet!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4d/d8/08/4dd808ee-fe5f-0ac8-d8bd-d4f5afaf85aa/mza_17688476648961308586.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/gb/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/shxtsngigs-dodgy-massages-katherines-biggest-ick-our/id1806655079?i=1000804959447"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "NPR",
+      "id": "1000804918622",
+      "name": "Dems prepare to investigate Trump & his allies",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/eb/56/f5eb5680-23b9-daef-3ef1-70b1f29f9da6/mza_9227421217896310128.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/dems-prepare-to-investigate-trump-his-allies/id1057255460?i=1000804918622"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 57,
+      "artistName": "BFM",
+      "id": "1000804883320",
+      "name": "La dernière danse : les derniers réglages avant le grand jour !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/96/11/e1/9611e129-063c-cbd1-7316-e675d50ca2b4/mza_3507054217142148025.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Course à pied"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-derni%C3%A8re-danse-les-derniers-r%C3%A9glages-avant-le-grand-jour/id1479168719?i=1000804883320"
+    }
+  ]
+}

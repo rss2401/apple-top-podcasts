@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "Pat McAfee, ESPN",
+      "id": "1000804933018",
+      "name": "PMS 2.0 1675 - OVERREACTION MONDAY, NFL Week 12 Recap, MNF Preview/Picks, Adam Schefter, Dan Orlovsky, Darius Butler, & AJ Hawk",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/1e/fd/d41efd6c-1286-3647-be02-e53a3f349d6e/mza_14569431522144413673.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/pms-2-0-1675-overreaction-monday-nfl-week-12-recap/id1435183458?i=1000804933018"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Steenbuck, Torben",
+      "id": "1000804988746",
+      "name": "Munch und der gestohlene Schrei (5/5)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/6b/f5/9b6bf5e8-b020-d2f6-f02a-45cd448fa1ec/mza_7046943104480980937.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/munch-und-der-gestohlene-schrei-5-5/id1645857019?i=1000804988746"
+    }
+  ]
+}

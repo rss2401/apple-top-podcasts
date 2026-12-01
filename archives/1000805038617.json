@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "The First TV",
+      "id": "1000805038617",
+      "name": "December 1st, 2026: Trump Just Said No to Another Israeli Attack on Iran & Ukraine Hits Russian Air Base",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/4d/8a/144d8a77-75b3-88d1-efe2-bf204b2caf94/mza_13885993264261791387.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/december-1st-2026-trump-just-said-no-to-another-israeli/id1617887885?i=1000805038617"
+    }
+  ]
+}

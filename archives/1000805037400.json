@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Ramsey Network",
+      "id": "1000805037400",
+      "name": "One Goal At A Time Changes Everything",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/ca/ed/76caed2e-e748-2c8f-df85-0b92da3e4eb3/mza_371220943067670514.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/one-goal-at-a-time-changes-everything/id77001367?i=1000805037400"
+    }
+  ]
+}

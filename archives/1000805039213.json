@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "TBS RADIO",
+      "id": "1000805039213",
+      "name": "となりの雑談　EP.203「次のフェーズの船に乗る」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/b5/2c/2bb52c4f-93bf-c1ed-40f2-ec00cec11be2/mza_359700605229109175.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%AE%E9%9B%91%E8%AB%87-ep-203-%E6%AC%A1%E3%81%AE%E3%83%95%E3%82%A7%E3%83%BC%E3%82%BA%E3%81%AE%E8%88%B9%E3%81%AB%E4%B9%97%E3%82%8B/id1669681273?i=1000805039213"
+    }
+  ]
+}

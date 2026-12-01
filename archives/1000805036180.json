@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "Yuru Gengogaku Radio",
+      "id": "1000805036180",
+      "name": "オスとメスの2匹ではなく、3匹セットで売られるのはなぜ？#487",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/34/15/df341560-1c8a-fe98-252b-44a120483d87/mza_14791669705973054507.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "コース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%82%AA%E3%82%B9%E3%81%A8%E3%83%A1%E3%82%B9%E3%81%AE2%E5%8C%B9%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F-3%E5%8C%B9%E3%82%BB%E3%83%83%E3%83%88%E3%81%A7%E5%A3%B2%E3%82%89%E3%82%8C%E3%82%8B%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%9C-487/id1550243290?i=1000805036180"
+    }
+  ]
+}

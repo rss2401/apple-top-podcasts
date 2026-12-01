@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "Andy Frisella",
+      "id": "1000805030924",
+      "name": "1079. Andy & DJ CTI: Dave Chappelle Defends Charlie Kirk Joke, USAID's New Money Trail Exposed & Spain's Right Wing Ends the Sánchez Era",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/55/21/67/55216775-731a-1a0b-6c2a-81923902f058/mza_11706571282358600140.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneurship"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/1079-andy-dj-cti-dave-chappelle-defends-charlie-kirk/id1012570406?i=1000805030924"
+    }
+  ]
+}

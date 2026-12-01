@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "SiriusXM",
+      "id": "1000805034355",
+      "name": "Jensen Huang's High Stakes DC Trip, Pregnant Escaped Inmate Captured, MLB Lockout: AM Update 12/1",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/57/aa/bc57aa65-a1bd-8f9a-bd4a-910eaa098d1a/mza_16136174314325622631.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/jensen-huangs-high-stakes-dc-trip-pregnant-escaped/id1532976305?i=1000805034355"
+    }
+  ]
+}

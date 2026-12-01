@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "ニッポン放送",
+      "id": "1000805027207",
+      "name": "2026年11月30日(月) ナイツ ザ・ラジオショー(パートナー平野ノラ)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/ff/c7/e8ffc798-822c-fd6d-56e4-4a31081e2970/mza_10807623682091806235.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B411%E6%9C%8830%E6%97%A5-%E6%9C%88-%E3%83%8A%E3%82%A4%E3%83%84-%E3%82%B6-%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%B7%E3%83%A7%E3%83%BC-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%B9%B3%E9%87%8E%E3%83%8E%E3%83%A9/id1571410795?i=1000805027207"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "跟宇宙结婚",
+      "id": "1000804954209",
+      "name": "vol.537 哟，三位老哥，会坐火车④买火车票的狼狈与舒爽",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/b3/a0/72/b3a07270-bef6-9070-90da-c04b599cc3ec/mza_4637084371875018816.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "旅行与地方文化"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-537-%E5%93%9F-%E4%B8%89%E4%BD%8D%E8%80%81%E5%93%A5-%E4%BC%9A%E5%9D%90%E7%81%AB%E8%BD%A6-%E4%B9%B0%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%9A%84%E7%8B%BC%E7%8B%88%E4%B8%8E%E8%88%92%E7%88%BD/id1111896980?i=1000804954209"
+    }
+  ]
+}

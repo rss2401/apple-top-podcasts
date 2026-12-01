@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 76,
+      "artistName": "François Lenglet",
+      "id": "1000805002506",
+      "name": "Tous en Suisse !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/7e/e3/a47ee364-8446-67a7-c973-bc3d107d4056/mza_10732878113820316508.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité économique"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/tous-en-suisse/id694058201?i=1000805002506"
+    }
+  ]
+}

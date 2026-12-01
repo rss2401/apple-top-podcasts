@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "BBC Radio",
+      "id": "1000805022760",
+      "name": "Give someone a break",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/2f/0e/d72f0e25-47fd-3d93-96bd-7afe7851fcc6/mza_5053000866210418497.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "言語学習"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/give-someone-a-break/id262026989?i=1000805022760"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "佐々木亮",
+      "id": "1000804940185",
+      "name": "2027. 【復活】久しぶりです、ごめんね！！ 3ヶ月休んだ宇宙ばなしはシーズン2へ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/23/9d/ad/239dad46-1440-1a87-8bf9-e2604a1c1d03/mza_3562057204129689708.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "自然科学"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2027-%E5%BE%A9%E6%B4%BB-%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%A7%E3%81%99-%E3%81%94%E3%82%81%E3%82%93%E3%81%AD-3%E3%83%B6%E6%9C%88%E4%BC%91%E3%82%93%E3%81%A0%E5%AE%87%E5%AE%99%E3%81%B0%E3%81%AA%E3%81%97%E3%81%AF%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B32%E3%81%B8/id1530818711?i=1000804940185"
+    }
+  ]
+}

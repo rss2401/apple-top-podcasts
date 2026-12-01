@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Annie Elise",
+      "id": "1000804055844",
+      "name": "64: Hired to Kill His Friend's Love Rival... Insane Murder Plot Gone Wrong | Janice Zengotita-Torres",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/2f/6c/9a2f6cfe-df97-695e-7838-122719968455/mza_8942682897539846761.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/64-hired-to-kill-his-friends-love-rival-insane-murder/id1841942565?i=1000804055844"
+    }
+  ]
+}

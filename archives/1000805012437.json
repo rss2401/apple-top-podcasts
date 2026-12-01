@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "Radio Classique",
+      "id": "1000805012437",
+      "name": "Divisions à droite : Édouard Philippe, David Lisnard et la guerre des sondages avec Cécile Cornudet et Jean-François Colosimo",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/33/4c/7f334c3c-25ae-3c92-87c8-1c467c6e83cc/mza_17597812409930060736.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/divisions-%C3%A0-droite-%C3%A9douard-philippe-david-lisnard-et/id1434284249?i=1000805012437"
+    }
+  ]
+}

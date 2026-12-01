@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 57,
+      "artistName": "Marketplace",
+      "id": "1000804950555",
+      "name": "Bitcoin plunges to four-year low",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/37/38/de/3738de63-0449-77b8-f0bb-3a7648bf677a/mza_1681204472393874721.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/bitcoin-plunges-to-four-year-low/id201853034?i=1000804950555"
+    }
+  ]
+}

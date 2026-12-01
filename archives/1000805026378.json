@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "Josh Holmes, Comfortably Smug, Michael Duncan and John Ashbrook",
+      "id": "1000805026378",
+      "name": "Is This the Worst Thing a Journalist Has Ever Done?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/4b/5d/284b5d6b-91f7-1d31-01ce-43fb49c57630/mza_7602083115097454613.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/is-this-the-worst-thing-a-journalist-has-ever-done/id1535384390?i=1000805026378"
+    }
+  ]
+}

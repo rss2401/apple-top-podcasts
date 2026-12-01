@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "ニッポン放送",
+      "id": "1000805017923",
+      "name": "#114 救いかけのハイラル",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f7/19/0f/f7190ff1-8a8a-6319-5122-6e73e70377a9/mza_2605361047089035145.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/114-%E6%95%91%E3%81%84%E3%81%8B%E3%81%91%E3%81%AE%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%AB/id1771604903?i=1000805017923"
+    }
+  ]
+}

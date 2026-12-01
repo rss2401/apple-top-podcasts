@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "Poneeey Club - Aymeric Milan",
+      "id": "1000804957584",
+      "name": "XV de FRANCE : L'équipe qui a REFUSÉ la DÉFAITE !🏉S06E14 (rugby)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/6e/fd/c56efdc7-5892-4e57-5950-ca654dca7138/mza_1794729458547078238.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Rugby"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/xv-de-france-l%C3%A9quipe-qui-a-refus%C3%A9-la-d%C3%A9faite-s06e14-rugby/id1643166616?i=1000804957584"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 62,
+      "artistName": "Hélène Fily",
+      "id": "1000805006891",
+      "name": "Le journal de 08h00 du mardi 01 décembre 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/84/67/46/846746c9-d9fe-8219-d307-bbb9921b1c5e/mza_18359013375546420228.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-journal-de-08h00-du-mardi-01-d%C3%A9cembre-2026/id541446017?i=1000805006891"
+    }
+  ]
+}

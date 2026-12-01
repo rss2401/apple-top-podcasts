@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "True Crime Obsessed",
+      "id": "1000805031255",
+      "name": "Funny Money: The Dane Cook Story",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/54/32/69543251-63c2-b450-fd1d-4932b6f0238f/mza_10028551918162705040.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/funny-money-the-dane-cook-story/id1232009882?i=1000805031255"
+    }
+  ]
+}

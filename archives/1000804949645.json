@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "drei90",
+      "id": "1000804949645",
+      "name": "Nr.400: Vierhundert!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/bb/9b/da/bb9bda66-d2f6-5f14-8f34-3e9606b436a3/mza_9754868435769348356.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fußball"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/nr-400-vierhundert/id1118477960?i=1000804949645"
+    }
+  ]
+}

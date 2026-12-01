@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 67,
+      "artistName": "N-Joy",
+      "id": "1000804986869",
+      "name": "#133 Ich, ich, ich: Ab wann wird Selfcare zum Egotrip?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/87/c5/ac87c536-410a-e67d-d7fe-35ee607ab949/mza_6241478773343955536.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1304",
+          "name": "Bildung",
+          "url": "https://itunes.apple.com/de/genre/id1304"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/133-ich-ich-ich-ab-wann-wird-selfcare-zum-egotrip/id1591801003?i=1000804986869"
+    }
+  ]
+}

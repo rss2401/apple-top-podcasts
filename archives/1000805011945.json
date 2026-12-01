@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "Heather McDonald",
+      "id": "1000805011945",
+      "name": "Why the Golden Bachelor Romance Fell Apart, plus Hunting Wives Is WILD",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/e7/e3/f5e7e368-6fc9-0432-503e-058d6ccd62e3/mza_3931092581589691588.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comedy Interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/why-the-golden-bachelor-romance-fell-apart-plus/id1135332109?i=1000805011945"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Ramit Sethi",
+      "id": "1000805037071",
+      "name": "289. \"We have $1.8M in assets but live month to month. Are we screwed?\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/e8/32/14e8324f-fa49-894b-ea9a-e6c7caf241b4/mza_11012089900512866427.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/289-we-have-%241-8m-in-assets-but-live-month-to-month/id1577864998?i=1000805037071"
+    }
+  ]
+}
