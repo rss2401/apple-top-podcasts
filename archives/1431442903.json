@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 98,
+      "artistName": "Sky Sport",
+      "id": "1431442903",
+      "name": "Sky90 – die Fußballdebatte | Sky Sport Podcast",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/04/54/43/045443dc-b12a-0216-4f5e-de3d8c1f3ea2/mza_17614275445162651036.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/de/genre/id1545"
+        },
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/sky90-die-fu%C3%9Fballdebatte-sky-sport-podcast/id1431442903"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Nancy Miller",
+      "id": "1000805971870",
+      "name": "Mystery of the Vanishing Violinist",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/8d/2b/73/8d2b7399-be42-33cc-3a4a-6c6acf1dc88b/30e29a56-482b-400b-8c71-0e5d2982b05f.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/mystery-of-the-vanishing-violinist/id1587064706?i=1000805971870"
+    }
+  ]
+}

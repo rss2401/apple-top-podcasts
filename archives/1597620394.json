@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 96,
+      "artistName": "Koala Moon Kids Bedtime Stories",
+      "id": "1597620394",
+      "name": "Bedtime Stories by Koala Moon",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/7d/12/ac7d1207-49c9-9b0c-6d75-e26a06ca8227/mza_7931299131845779958.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1305",
+          "name": "Kids & Family",
+          "url": "https://itunes.apple.com/us/genre/id1305"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/bedtime-stories-by-koala-moon/id1597620394"
+    }
+  ]
+}

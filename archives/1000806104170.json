@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "Bliss Studio",
+      "id": "1000806104170",
+      "name": "#360 - JULIETTE - LUTTER POUR DEUX PETITES VIES",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/4b/84/fd4b8454-9455-be06-fd9e-c82ebea743a3/mza_2207485179432905205.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Parentalité"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/360-juliette-lutter-pour-deux-petites-vies/id1365837531?i=1000806104170"
+    }
+  ]
+}

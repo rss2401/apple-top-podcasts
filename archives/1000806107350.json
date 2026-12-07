@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Mayadorable & Jules Pedretti",
+      "id": "1000806107350",
+      "name": "Vos pires cadeaux de Noël #AlloLesPachas",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/51/f5/8051f549-64ea-36e9-40a3-e8a8df4ab9f9/mza_5327389804877301856.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Relations"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/vos-pires-cadeaux-de-no%C3%ABl-allolespachas/id1663671687?i=1000806107350"
+    }
+  ]
+}

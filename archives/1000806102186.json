@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "Europe 1",
+      "id": "1000806102186",
+      "name": "La princesse Margaret et Peter Townsend, un amour interdit ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/6a/19/d06a193e-3bd2-4e3a-7864-0355f3a7f5bf/mza_16140134412705963701.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-princesse-margaret-et-peter-townsend-un-amour-interdit/id423534806?i=1000806102186"
+    }
+  ]
+}

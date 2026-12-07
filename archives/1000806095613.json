@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "The Guardian",
+      "id": "1000806095613",
+      "name": "French out, AI in? What to teach kids in 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/e5/6d/18e56dd2-8130-0607-0145-f83a80726ae3/mza_923578883142932245.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/french-out-ai-in-what-to-teach-kids-in-2026/id1440133626?i=1000806095613"
+    }
+  ]
+}

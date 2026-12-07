@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000806114472",
+      "name": "小野寺拓也（『右派と対話する――ドイツ発、もう少しましに〈争う〉ための試み』著者）withマライファミリー（マライさん・パパ神島・ベビ）2026年12月7日放送分）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/b6/57/c9b6570c-1edb-20bd-7a92-50eb30685ebc/mza_119677633772936439.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E5%B0%8F%E9%87%8E%E5%AF%BA%E6%8B%93%E4%B9%9F-%E5%8F%B3%E6%B4%BE%E3%81%A8%E5%AF%BE%E8%A9%B1%E3%81%99%E3%82%8B-%E3%83%89%E3%82%A4%E3%83%84%E7%99%BA-%E3%82%82%E3%81%86%E5%B0%91%E3%81%97%E3%81%BE%E3%81%97%E3%81%AB-%E4%BA%89%E3%81%86-%E3%81%9F%E3%82%81%E3%81%AE%E8%A9%A6%E3%81%BF-%E8%91%97%E8%80%85-with%E3%83%9E%E3%83%A9%E3%82%A4%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC/id6797380839?i=1000806114472"
+    }
+  ]
+}

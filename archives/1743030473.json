@@ -1,5 +1,5 @@
 {
-  "resultCount": 9,
+  "resultCount": 8,
   "results": [
     {
       "month": "202607",
@@ -156,7 +156,7 @@
       "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 3,
+      "rank": 13,
       "artistName": "Goalhanger",
       "id": "1743030473",
       "name": "The Rest Is Politics: US",
@@ -181,7 +181,7 @@
       "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 3,
+      "rank": 7,
       "artistName": "Goalhanger",
       "id": "1743030473",
       "name": "The Rest Is Politics: US",
@@ -200,31 +200,6 @@
         }
       ],
       "url": "https://podcasts.apple.com/gb/podcast/the-rest-is-politics-us/id1743030473"
-    },
-    {
-      "month": "202612",
-      "country": "us",
-      "mediaType": "podcasts",
-      "feed": "top-subscriber-podcasts",
-      "rank": 93,
-      "artistName": "Goalhanger",
-      "id": "1743030473",
-      "name": "The Rest Is Politics: US",
-      "kind": "podcasts",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9d/85/db/9d85db44-9306-6f5b-38b1-04a0c58a1b6c/mza_7487309417513137934.jpg/100x100bb.png",
-      "genres": [
-        {
-          "genreId": "1489",
-          "name": "News",
-          "url": "https://itunes.apple.com/us/genre/id1489"
-        },
-        {
-          "genreId": "1511",
-          "name": "Government",
-          "url": "https://itunes.apple.com/us/genre/id1511"
-        }
-      ],
-      "url": "https://podcasts.apple.com/us/podcast/the-rest-is-politics-us/id1743030473"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "Sunday Night Média",
+      "id": "1000805953254",
+      "name": "Glycémie, jeûne, inflammation : on nous raconte n'importe quoi sur la nutrition sportive  ? - Dr Thibault Fiolet",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/da/1a/54da1a3d-b829-d44f-3f62-56825214389b/mza_10650402701129723009.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Course à pied"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/glyc%C3%A9mie-je%C3%BBne-inflammation-on-nous-raconte-nimporte/id1444365160?i=1000805953254"
+    }
+  ]
+}

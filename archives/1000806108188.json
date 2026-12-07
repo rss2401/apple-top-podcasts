@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "Friederike Hofmann, Sven Prange und die Handelsblatt Redaktion, Handelsblatt",
+      "id": "1000806108188",
+      "name": "Das Ende der 35-Stunden-Woche ist erst der Anfang der Zumutungen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/bb/15/bbbb1508-1586-2eab-a6df-2e1087b2645b/mza_16582388684453278601.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/das-ende-der-35-stunden-woche-ist-erst-der-anfang-der/id1352434240?i=1000806108188"
+    }
+  ]
+}

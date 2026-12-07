@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -27,26 +27,6 @@
       "mediaType": "podcasts",
       "feed": "top-podcast-episodes",
       "rank": 1,
-      "artistName": "This American Life",
-      "id": "1000424997694",
-      "name": "Little War on the Prairie",
-      "kind": "podcast-episodes",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/bf/95/6fbf959a-8867-770c-68f8-c0269951455a/mza_2717022451730054282.jpg/100x100bb.png",
-      "genres": [
-        {
-          "genreId": "1324",
-          "name": "Society & Culture",
-          "url": "https://itunes.apple.com/us/genre/id1324"
-        }
-      ],
-      "url": "https://podcasts.apple.com/us/podcast/little-war-on-the-prairie/id201671138?i=1000424997694"
-    },
-    {
-      "month": "202612",
-      "country": "us",
-      "mediaType": "podcasts",
-      "feed": "top-podcast-episodes",
-      "rank": 37,
       "artistName": "This American Life",
       "id": "1000424997694",
       "name": "Little War on the Prairie",

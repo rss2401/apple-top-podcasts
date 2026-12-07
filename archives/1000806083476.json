@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Velvet",
+      "id": "1000806083476",
+      "name": "How Medieval Peasants Survived the Coldest Nights ❄️🏡 | Winter Life in the Middle Ages | Boring History for Sleep",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d4/fa/bb/d4fabbd7-8269-97ee-904d-301c628d746b/mza_7243875381717461451.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Social Sciences"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/how-medieval-peasants-survived-the-coldest-nights/id1820703126?i=1000806083476"
+    }
+  ]
+}

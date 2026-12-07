@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 62,
+      "artistName": "High Performance",
+      "id": "1000806088378",
+      "name": "The Reason Amateur Runners Rarely Get Better | Adam Clarke & Charlotte Purdue",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/cc/db/6dccdb77-7080-28e3-db6e-58269150fc1e/mza_38247606761858733.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fitness"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-reason-amateur-runners-rarely-get-better-adam/id1788474884?i=1000806088378"
+    }
+  ]
+}

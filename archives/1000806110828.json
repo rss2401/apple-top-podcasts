@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "Kevin Ebert, Lissy Kaufmann",
+      "id": "1000806110828",
+      "name": "Jüdisches Leben in Deutschland: Zwischen Sichtbarkeit und Rückzug",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/20/8a/dc/208adc93-3c4a-a9be-e2ea-b430b34f0508/mza_11134995307544271564.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/j%C3%BCdisches-leben-in-deutschland-zwischen-sichtbarkeit/id1669788598?i=1000806110828"
+    }
+  ]
+}

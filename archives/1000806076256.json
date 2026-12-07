@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "Sleepiest: Hypnosis for Sleep Podcast",
+      "id": "1000806076256",
+      "name": "Rain & Thunder Sleep Hypnosis  | Sleep Magic Classics",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/4b/e3/1d4be37c-9b91-2a62-ecc6-315cb4e660b3/mza_11787877129404604786.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Alternative Health"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/rain-thunder-sleep-hypnosis-sleep-magic-classics/id1650407051?i=1000806076256"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "POLITICO",
+      "id": "1000806102048",
+      "name": "Steinmeier auf Abschiedstour. Aber die Gedanken sind in Sachsen-Anhalt",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/96/31/239631e5-10bf-5aa2-4c09-f8219d051dfe/mza_3345302586280731093.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/steinmeier-auf-abschiedstour-aber-die-gedanken-sind/id1745363926?i=1000806102048"
+    }
+  ]
+}

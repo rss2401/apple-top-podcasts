@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 20,
+      "artistName": "Sky News",
+      "id": "1000806118514",
+      "name": "Is Benjamin Netanyahu facing his final days as Israeli PM?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/0a/7d/610a7dcf-e9dd-af34-1b91-bf6419926377/mza_6364816219427813335.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/is-benjamin-netanyahu-facing-his-final-days-as-israeli-pm/id1201909139?i=1000806118514"
+    }
+  ]
+}

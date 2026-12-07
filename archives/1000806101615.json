@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 42,
+      "artistName": "Finanzfluss",
+      "id": "1000806101615",
+      "name": "So machst du bessere Geschenke!",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/8f/5c/7b8f5c22-e294-82c6-79fb-c1f6b74f99cd/mza_161780593410373387.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/so-machst-du-bessere-geschenke/id1489037467?i=1000806101615"
+    }
+  ]
+}

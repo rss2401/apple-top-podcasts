@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000806083249",
+      "name": "2026年11月28日 上村幸平（「始祖の大地　北洋の先住民ハイダと生きる」著者）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/22/0a/ae220a64-da6d-6036-864a-b84364fbb78b/mza_15853247051159206920.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B411%E6%9C%8828%E6%97%A5-%E4%B8%8A%E6%9D%91%E5%B9%B8%E5%B9%B3-%E5%A7%8B%E7%A5%96%E3%81%AE%E5%A4%A7%E5%9C%B0-%E5%8C%97%E6%B4%8B%E3%81%AE%E5%85%88%E4%BD%8F%E6%B0%91%E3%83%8F%E3%82%A4%E3%83%80%E3%81%A8%E7%94%9F%E3%81%8D%E3%82%8B-%E8%91%97%E8%80%85/id1525845035?i=1000806083249"
+    }
+  ]
+}

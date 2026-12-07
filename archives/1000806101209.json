@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "Entre Meufs",
+      "id": "1000806101209",
+      "name": "Les hommes sont des pleutres - LES EXS DE LA MUERTE #19",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/4a/f3/8c4af34e-a4d7-cc12-8706-5e4ba030b74e/mza_6261119241706406341.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/les-hommes-sont-des-pleutres-les-exs-de-la-muerte-19/id1794331899?i=1000806101209"
+    }
+  ]
+}

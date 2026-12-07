@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "The Tottenham Way",
+      "id": "1000806081781",
+      "name": "The Spurs 1-1 Arsenal Podcast! Kudus stunner, more Williams-Barnett magic, tenacious Tonali and De Zerbi's exciting project",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/dd/4c/51dd4cb9-667d-ece4-ea4b-1548b558c6f6/mza_3449768136009763540.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-spurs-1-1-arsenal-podcast-kudus-stunner-more/id1038064178?i=1000806081781"
+    }
+  ]
+}

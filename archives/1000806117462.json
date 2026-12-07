@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "Persephonica",
+      "id": "1000806117462",
+      "name": "Listen Bitch! The Winter of This Content",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/5d/27/c65d2734-478b-6d36-4f9f-d48d9c789187/mza_3524986389106771610.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Personal Journals"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/listen-bitch-the-winter-of-this-content/id1735016800?i=1000806117462"
+    }
+  ]
+}

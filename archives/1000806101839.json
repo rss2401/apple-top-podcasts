@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "David Jokerst & Victor Söll",
+      "id": "1000806101839",
+      "name": "His2Go#254 - Gilgamesch: Die älteste Geschichte der Welt",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/1c/2d/ac1c2d62-6af5-93e6-9cb7-c61e10d04960/mza_1513663719189920242.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/his2go-254-gilgamesch-die-%C3%A4lteste-geschichte-der-welt/id1494393694?i=1000806101839"
+    }
+  ]
+}

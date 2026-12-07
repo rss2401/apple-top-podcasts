@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "冬石不语",
+      "id": "1000806097784",
+      "name": "黄仁勋听证会，有点麦卡锡内味儿了｜26W50",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/06/c6/09/06c609b2-49a6-547b-b9ce-7f53b68fade7/mza_17209107453686065829.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "新闻",
+          "url": "https://itunes.apple.com/cn/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A-%E6%9C%89%E7%82%B9%E9%BA%A6%E5%8D%A1%E9%94%A1%E5%86%85%E5%91%B3%E5%84%BF%E4%BA%86-26w50/id1791081576?i=1000806097784"
+    }
+  ]
+}

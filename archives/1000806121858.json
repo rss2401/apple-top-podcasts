@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "Guillaume Erner",
+      "id": "1000806121858",
+      "name": "Justice : Vincent Bolloré face à son passé africain",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/f5/92/85f59219-2395-230b-d4e5-68cf939c3a26/mza_1473618821581945941.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/justice-vincent-bollor%C3%A9-face-%C3%A0-son-pass%C3%A9-africain/id390165181?i=1000806121858"
+    }
+  ]
+}

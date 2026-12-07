@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "Mehdi Maïzi",
+      "id": "1000806110486",
+      "name": "MouseCast Wrapped",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/c7/87/6ec7875c-c70f-d076-d563-2a4e5c96d6c4/mza_16726211654256125282.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/mousecast-wrapped/id1769194185?i=1000806110486"
+    }
+  ]
+}

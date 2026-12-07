@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "Europe 1",
+      "id": "1000806100617",
+      "name": "Rose : le succès, l’alcool, la cocaïne - Le récit [1/2]",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/60/32/91603274-b6bc-8c0c-236d-6e521bb573a6/mza_2090551576315723294.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rose-le-succ%C3%A8s-lalcool-la-coca%C3%AFne-le-r%C3%A9cit-1-2/id1146402624?i=1000806100617"
+    }
+  ]
+}

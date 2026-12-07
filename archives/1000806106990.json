@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "Stéphane Genêt",
+      "id": "1000806106990",
+      "name": "145. La Shoah : le génocide des Juifs",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/47/81/70/47817081-37a9-fdec-f206-16f2dcfe290f/mza_16580739187116806316.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Cours"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/145-la-shoah-le-g%C3%A9nocide-des-juifs/id1561967744?i=1000806106990"
+    }
+  ]
+}

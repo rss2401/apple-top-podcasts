@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "Christoph Tiemann",
+      "id": "1000806111771",
+      "name": "Pearl Harbor: Der Tag, der die USA in den Weltkrieg zog",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/31/73/6c/31736c59-b3d4-398e-a640-2872ec6cc6c9/mza_4547774146698460709.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/pearl-harbor-der-tag-der-die-usa-in-den-weltkrieg-zog/id206817194?i=1000806111771"
+    }
+  ]
+}

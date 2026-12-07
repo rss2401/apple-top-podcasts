@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "Daniel Morin",
+      "id": "1000806117667",
+      "name": "Le 5/7 au banquet du Canon français",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/3a/51/b13a5121-4962-292b-f907-c4c6cb1bdb95/mza_1528662109954371128.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-5-7-au-banquet-du-canon-fran%C3%A7ais/id1150038952?i=1000806117667"
+    }
+  ]
+}

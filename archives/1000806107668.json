@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Laurent Gerra",
+      "id": "1000806107668",
+      "name": "MOMENTS CULTES - Coffe, Tazieff, Ruquier... Le meilleur de Laurent Ruquier",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/57/fb/1a57fbe6-9a32-a7cb-217d-e7ea4e21fe7c/mza_14380356766096918687.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/moments-cultes-coffe-tazieff-ruquier-le-meilleur-de/id290152576?i=1000806107668"
+    }
+  ]
+}

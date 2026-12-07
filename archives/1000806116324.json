@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "DOAC",
+      "id": "1000806116324",
+      "name": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Love Life! | Dr Tina Seelig",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bc/7e/95/bc7e95eb-0757-919f-5e57-e038acb751f0/mza_2858406036207464865.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/gb/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/neuroscientist-who-studies-luck-these-small-habits/id1291423644?i=1000806116324"
+    }
+  ]
+}

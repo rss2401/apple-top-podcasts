@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Süddeutsche Zeitung",
+      "id": "1000806115372",
+      "name": "CDU-Gegenkandidatin für Sachsen-Anhalt, Minderheitsregierung für Israel",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/48/25/53/48255322-3296-b8b3-57d6-9632af925e0c/mza_453882130627213202.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/cdu-gegenkandidatin-f%C3%BCr-sachsen-anhalt-minderheitsregierung/id1411449986?i=1000806115372"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Niklas van Lipzig & David Martin",
+      "id": "1000806069729",
+      "name": "EUSTRESS",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/73/76/50737697-2550-81a1-c4e8-9525116c577c/mza_14364759525787568084.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/eustress/id1463211577?i=1000806069729"
+    }
+  ]
+}

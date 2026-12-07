@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "Frankfurter Allgemeine Zeitung",
+      "id": "1000806107529",
+      "name": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt • Urteil im \"White Tiger\"-Prozess • Golden Globe Nominierungen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/a4/6d/7ba46d47-2c84-0d1d-6d1e-0dc1f230a3c2/mza_2959994975978682195.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/vor-der-ministerpr%C3%A4sidentenwahl-in-sachsen-anhalt-urteil/id1494882653?i=1000806107529"
+    }
+  ]
+}

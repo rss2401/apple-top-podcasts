@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Anthony Bourbon",
+      "id": "1000805982109",
+      "name": "Comment vivre 100 ans sans être riche ?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/81/55/7a81554d-ed1b-25d8-3db6-1c7a72cea3b4/mza_1737171265266550973.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Affaires",
+          "url": "https://itunes.apple.com/fr/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/comment-vivre-100-ans-sans-%C3%AAtre-riche/id1896928866?i=1000805982109"
+    }
+  ]
+}

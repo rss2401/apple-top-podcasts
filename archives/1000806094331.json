@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "HBO",
+      "id": "1000806094331",
+      "name": "Ep.6: “The Talk of the Town” with Cynthia Nixon, Ben Ahlers, and Bob Shaw",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/14/2f/1b142ffd-afa4-b54a-467e-c8af0d19c653/mza_4861254965295735198.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "After Shows"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep-6-the-talk-of-the-town-with-cynthia-nixon/id1605253822?i=1000806094331"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Hugo Décrypte",
+      "id": "1000805754639",
+      "name": "L’alerte sur l’IA qui fait chuter le Bitcoin (04/12)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/0e/16/e10e16b7-f379-0f7b-c053-9763e5c77a55/mza_12826234063948349187.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lalerte-sur-lia-qui-fait-chuter-le-bitcoin-04-12/id1552365367?i=1000805754639"
+    }
+  ]
+}

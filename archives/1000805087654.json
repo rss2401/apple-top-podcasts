@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "The New Yorker",
+      "id": "1000805087654",
+      "name": "Hala Alyan Reads \"The Tourist\"",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/7a/93/577a9372-0456-2d06-c8a0-dd9ab28eb3db/mza_17878883761545478920.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1301",
+          "name": "Arts",
+          "url": "https://itunes.apple.com/us/genre/id1301"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hala-alyan-reads-the-tourist/id1093570212?i=1000805087654"
+    }
+  ]
+}

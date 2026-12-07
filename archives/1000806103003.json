@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 2,
+      "artistName": "Micky Beisenherz & Studio Bummens",
+      "id": "1000806103003",
+      "name": "Highway to Halle (mit Nikki Hassan-Nia)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/10/87/6a108779-95e1-ffcd-ee38-457c5168ebf9/mza_3001113702563925527.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/highway-to-halle-mit-nikki-hassan-nia/id1505993848?i=1000806103003"
+    }
+  ]
+}

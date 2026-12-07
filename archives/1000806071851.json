@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Dax Werner und Moritz Hürtgen",
+      "id": "1000806071851",
+      "name": "Wetten, Dax …? #269",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/02/94/de0294c5-88e9-0e44-d614-b0a74f0ff415/mza_7398980992779894221.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Neues aus der Unterhaltung"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wetten-dax-269/id1729751482?i=1000806071851"
+    }
+  ]
+}

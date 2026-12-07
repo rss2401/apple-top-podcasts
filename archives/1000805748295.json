@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "Carlos Diaz",
+      "id": "1000805748295",
+      "name": "L’AFTER : Jensen Huang acculé, OpenAI dévisse, Musk sous pression !",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bd/d5/1c/bdd51c94-01e6-a73f-1a45-67605167cd6b/mza_5795087971656426372.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technologies",
+          "url": "https://itunes.apple.com/fr/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lafter-jensen-huang-accul%C3%A9-openai-d%C3%A9visse-musk-sous/id1485527777?i=1000805748295"
+    }
+  ]
+}

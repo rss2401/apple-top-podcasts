@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "kicker",
+      "id": "1000806094412",
+      "name": "\"Der typische BVB\": Wie sich Dortmund zum Derbysieg gezittert hat",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0a/f6/0a/0af60add-1354-5376-784d-0e28f2f7c83b/mza_16164896251034365888.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Fußball"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/der-typische-bvb-wie-sich-dortmund-zum-derbysieg-gezittert/id1713740803?i=1000806094412"
+    }
+  ]
+}

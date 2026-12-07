@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Hugo Clément",
+      "id": "1000806116729",
+      "name": "Triathlon longue distance : comment préparer un Ironman ? Avec Marjolaine Pierré et Yves Cordier",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/16/a9/11/16a911f5-2c6d-2dfc-df6b-b50bc1200a2f/mza_5999855499426255830.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Course à pied"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/triathlon-longue-distance-comment-pr%C3%A9parer-un/id1813423407?i=1000806116729"
+    }
+  ]
+}

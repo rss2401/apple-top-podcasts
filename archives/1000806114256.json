@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "Guillaume Pley",
+      "id": "1000806114256",
+      "name": "[CLIPS] RAYANE BENSETTI : EN LARMES, IL RACONTE LA MORT DE SON PÈRE, ATTEINT DE LA MALADIE DE CHARCOT",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a1/74/9d/a1749d1e-8e2c-579a-60d9-2cb752685946/mza_17422091163173105289.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/clips-rayane-bensetti-en-larmes-il-raconte-la-mort/id1691740320?i=1000806114256"
+    }
+  ]
+}

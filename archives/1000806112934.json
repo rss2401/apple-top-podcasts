@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "0630",
+      "id": "1000806112934",
+      "name": "Wetten dass? mit Bill und Tom Kaulitz | Nahostkrieg: So blickt die GenZ auf Israel | Sachsen-Anhalt: CDU schickt Kandidatin ins Rennen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/d8/38/74d8388f-04e9-a4b7-d5f1-960061f1739d/mza_15924923452220109148.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wetten-dass-mit-bill-und-tom-kaulitz-nahostkrieg-so/id1530957169?i=1000806112934"
+    }
+  ]
+}

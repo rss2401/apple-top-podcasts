@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 8,
   "results": [
     {
       "month": "202604",
@@ -133,26 +133,52 @@
     },
     {
       "month": "202612",
-      "country": "us",
+      "country": "gb",
       "mediaType": "podcasts",
-      "feed": "top-podcasts",
-      "rank": 99,
+      "feed": "top-subscriber-podcasts",
+      "rank": 57,
       "artistName": "Sony Music Entertainment",
       "id": "1525807626",
       "name": "The Binge Cases: The Truth About Nancy",
       "kind": "podcasts",
       "contentAdvisoryRating": "Explict",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/18/33/55183337-704b-7589-657d-b5ab72767e21/mza_6036003443584074074.png/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/91/53/619153b9-0188-4562-32ed-cdce736e9fa0/mza_8097840183500009880.png/100x100bb.png",
       "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/gb/genre/id1488"
+        },
         {
           "genreId": "1324",
           "name": "Society & Culture",
-          "url": "https://itunes.apple.com/us/genre/id1324"
-        },
+          "url": "https://itunes.apple.com/gb/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-binge-cases-the-truth-about-nancy/id1525807626"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 54,
+      "artistName": "Sony Music Entertainment",
+      "id": "1525807626",
+      "name": "The Binge Cases: The Truth About Nancy",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/91/53/619153b9-0188-4562-32ed-cdce736e9fa0/mza_8097840183500009880.png/100x100bb.png",
+      "genres": [
         {
           "genreId": "1488",
           "name": "True Crime",
           "url": "https://itunes.apple.com/us/genre/id1488"
+        },
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
         }
       ],
       "url": "https://podcasts.apple.com/us/podcast/the-binge-cases-the-truth-about-nancy/id1525807626"
@@ -162,23 +188,23 @@
       "country": "us",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 50,
+      "rank": 12,
       "artistName": "Sony Music Entertainment",
       "id": "1525807626",
       "name": "The Binge Cases: The Truth About Nancy",
       "kind": "podcasts",
       "contentAdvisoryRating": "Explict",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/18/33/55183337-704b-7589-657d-b5ab72767e21/mza_6036003443584074074.png/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/91/53/619153b9-0188-4562-32ed-cdce736e9fa0/mza_8097840183500009880.png/100x100bb.png",
       "genres": [
-        {
-          "genreId": "1324",
-          "name": "Society & Culture",
-          "url": "https://itunes.apple.com/us/genre/id1324"
-        },
         {
           "genreId": "1488",
           "name": "True Crime",
           "url": "https://itunes.apple.com/us/genre/id1488"
+        },
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
         }
       ],
       "url": "https://podcasts.apple.com/us/podcast/the-binge-cases-the-truth-about-nancy/id1525807626"

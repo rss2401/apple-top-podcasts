@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "Bienert / Spinrath",
+      "id": "1000806106586",
+      "name": "Mercedes will Werke erhalten / Bahntickets einfacher buchen / Weihnachtsmärkte kosten Eintritt",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/10/13/87/10138749-0846-d15a-9518-eeee5bb43cbd/mza_4717077675102443071.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/mercedes-will-werke-erhalten-bahntickets-einfacher/id1746549121?i=1000806106586"
+    }
+  ]
+}

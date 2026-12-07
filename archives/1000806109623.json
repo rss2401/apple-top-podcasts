@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "McSkyz",
+      "id": "1000806109623",
+      "name": "la NUIT qui a plongé LAS VEGAS dans l'HORREUR : Le cas Stephen Paddock",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/bb/10/09bb1099-58a4-6a66-1d84-63ef3c7b2e9b/mza_3504327112074899046.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-nuit-qui-a-plong%C3%A9-las-vegas-dans-lhorreur-le-cas/id1647619123?i=1000806109623"
+    }
+  ]
+}

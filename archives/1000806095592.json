@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Ben Gilbert and David Rosenthal",
+      "id": "1000806095592",
+      "name": "LEGO",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6e/ee/39/6eee3940-7631-478f-e9b7-bd331d6861bd/mza_9579831693312905843.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technology",
+          "url": "https://itunes.apple.com/us/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/lego/id1050462261?i=1000806095592"
+    }
+  ]
+}

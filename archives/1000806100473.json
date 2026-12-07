@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "Europe1",
+      "id": "1000806100473",
+      "name": "Serge Sauvion Raconte... Meurtre ou amour",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b0/22/3f/b0223f3f-00c4-2cc0-de5f-e20cc67b45a5/mza_17077181303980193800.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/serge-sauvion-raconte-meurtre-ou-amour/id1773924080?i=1000806100473"
+    }
+  ]
+}

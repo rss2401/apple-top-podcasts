@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000806044353",
+      "name": "（TMT #4）AIに直してもらった文章は、まだ私の言葉？　標準化するAI、それに抗いたい人間",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c3/20/a8/c320a839-3847-871f-9bf7-9925e64a877c/mza_6525567157000444009.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ニュース解説"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/tmt-4-ai%E3%81%AB%E7%9B%B4%E3%81%97%E3%81%A6%E3%82%82%E3%82%89%E3%81%A3%E3%81%9F%E6%96%87%E7%AB%A0%E3%81%AF-%E3%81%BE%E3%81%A0%E7%A7%81%E3%81%AE%E8%A8%80%E8%91%89-%E6%A8%99%E6%BA%96%E5%8C%96%E3%81%99%E3%82%8Bai-%E3%81%9D%E3%82%8C%E3%81%AB%E6%8A%97%E3%81%84%E3%81%9F%E3%81%84%E4%BA%BA%E9%96%93/id1527037575?i=1000806044353"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "鲶鱼夜话",
+      "id": "1000806077295",
+      "name": "Ep320.“车祸与避谶，睚眦必报的泰国本地诡异”“一家五口的超诡异溺亡事件”",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/18/98/4d/18984d11-31fc-8d4c-3d7b-58630ba5ede8/mza_18124726160908731226.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/ep320-%E8%BD%A6%E7%A5%B8%E4%B8%8E%E9%81%BF%E8%B0%B6-%E7%9D%9A%E7%9C%A6%E5%BF%85%E6%8A%A5%E7%9A%84%E6%B3%B0%E5%9B%BD%E6%9C%AC%E5%9C%B0%E8%AF%A1%E5%BC%82-%E4%B8%80%E5%AE%B6%E4%BA%94%E5%8F%A3%E7%9A%84%E8%B6%85%E8%AF%A1%E5%BC%82%E6%BA%BA%E4%BA%A1%E4%BA%8B%E4%BB%B6/id1714394532?i=1000806077295"
+    }
+  ]
+}

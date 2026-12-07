@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "Philippe Caverivière",
+      "id": "1000806120304",
+      "name": "\"C'est magnifique Lausanne, c'est beau, c'est propre, c'est impeccable, c'est gentiment chiant : c'est David Lisnard en ville\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/8c/70/e08c70e6-97ce-7083-6b16-7ce9ae494894/mza_8692272329220769761.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/cest-magnifique-lausanne-cest-beau-cest-propre-cest/id1477882043?i=1000806120304"
+    }
+  ]
+}

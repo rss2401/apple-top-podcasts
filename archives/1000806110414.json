@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "Micode",
+      "id": "1000806110414",
+      "name": "Pourquoi les devs réécrivent tout avec ce langage ? — Sylvestre Ledru (Mozilla) (rediff)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/72/c7/4a72c7e3-df22-4e9d-e0e1-fe34abfd9597/mza_10606156546238620564.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technologies",
+          "url": "https://itunes.apple.com/fr/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/pourquoi-les-devs-r%C3%A9%C3%A9crivent-tout-avec-ce-langage-sylvestre/id1556250107?i=1000806110414"
+    }
+  ]
+}

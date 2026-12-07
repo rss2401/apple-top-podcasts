@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "The Pioneer",
+      "id": "1000806102060",
+      "name": "Cyberattacken sorgen für Nervosität",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/ee/e7/12eee77b-d225-2c3e-06ea-40c1baffb38b/mza_7968873601232589659.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/cyberattacken-sorgen-f%C3%BCr-nervosit%C3%A4t/id6789546684?i=1000806102060"
+    }
+  ]
+}

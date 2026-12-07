@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 42,
+      "artistName": "iHeartPodcasts and The Volume",
+      "id": "1000806096378",
+      "name": "Reaction to Jags-Bears, 49ers-Giants, Bengals-Browns, College Football Playoff | Colin Cowherd NFL",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a9/a8/ec/a9a8ec7c-8509-cd27-576d-ab74e4d37dd6/mza_8136355437897505122.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/reaction-to-jags-bears-49ers-giants-bengals-browns/id1551365571?i=1000806096378"
+    }
+  ]
+}

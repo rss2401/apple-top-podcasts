@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Laura Malina Seiler",
+      "id": "1000806110787",
+      "name": "Türchen 7: Schau voller Dankbarkeit auf dein Jahr | hhc Adventskalender",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/5e/a4/3b5ea49e-2bde-ef56-bda0-3b526ae147c8/mza_16848883053808732370.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "Gesundheit und Fitness",
+          "url": "https://itunes.apple.com/de/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/t%C3%BCrchen-7-schau-voller-dankbarkeit-auf-dein-jahr-hhc/id1091677215?i=1000806110787"
+    }
+  ]
+}

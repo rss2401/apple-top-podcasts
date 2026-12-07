@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 76,
+      "artistName": "Jemma Forte & Marina Purkiss",
+      "id": "1000806076782",
+      "name": "Most Hated, Least Present: Would Farage Survive His New Sacking Policy?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ff/ce/af/ffceaf53-a3fa-cf90-e0b1-fa4241221466/mza_4743676127741792933.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/most-hated-least-present-would-farage-survive-his-new/id1634883984?i=1000806076782"
+    }
+  ]
+}

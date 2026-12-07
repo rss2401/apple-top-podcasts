@@ -1,5 +1,5 @@
 {
-  "resultCount": 24,
+  "resultCount": 25,
   "results": [
     {
       "month": "202604",
@@ -383,10 +383,30 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 91,
+      "artistName": "BBC World Service",
+      "id": "135067274",
+      "name": "Global News Podcast",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/4f/d1/f14fd1cf-7b5c-0bb7-683d-325c83bb089e/mza_17540730169954302156.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/global-news-podcast/id135067274"
+    },
+    {
+      "month": "202612",
       "country": "fr",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 84,
+      "rank": 65,
       "artistName": "BBC World Service",
       "id": "135067274",
       "name": "Global News Podcast",
@@ -406,7 +426,7 @@
       "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 52,
+      "rank": 38,
       "artistName": "BBC World Service",
       "id": "135067274",
       "name": "Global News Podcast",
@@ -446,7 +466,7 @@
       "country": "us",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 65,
+      "rank": 47,
       "artistName": "BBC World Service",
       "id": "135067274",
       "name": "Global News Podcast",
@@ -466,7 +486,7 @@
       "country": "us",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 39,
+      "rank": 42,
       "artistName": "BBC World Service",
       "id": "135067274",
       "name": "Global News Podcast",

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "wave.audio",
+      "id": "1000806105726",
+      "name": "Non, d'Artagnan n'était pas un jeune rebelle un peu foufou",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/87/5a/37/875a37ce-b835-d3c5-bd64-8580efd0833f/mza_7589640753135967712.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/non-dartagnan-n%C3%A9tait-pas-un-jeune-rebelle-un-peu-foufou/id1523441357?i=1000806105726"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "NFL",
+      "id": "1000806121254",
+      "name": "2026 Week 13 Recap: AFC Anarchy as Top Teams Toppled",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/1c/19/231c1988-c09d-7c3e-42d3-2bde572f2cde/mza_8239592293118735678.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/2026-week-13-recap-afc-anarchy-as-top-teams-toppled/id680904259?i=1000806121254"
+    }
+  ]
+}

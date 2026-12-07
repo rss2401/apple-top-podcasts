@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "The Pioneer",
+      "id": "1000806107900",
+      "name": "Roboter statt Einwanderer: Frank Sieren über Chinas Weg | Die CDU und Sachsen-Anhalt | Warren Buffetts Weisheiten",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/3a/c1/c23ac1ae-2fde-b697-d2c4-f7d6e8689a43/mza_12599880575592343810.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/roboter-statt-einwanderer-frank-sieren-%C3%BCber-chinas/id1428670057?i=1000806107900"
+    }
+  ]
+}

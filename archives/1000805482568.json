@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "__无菇",
+      "id": "1000805482568",
+      "name": "45·那群人的规则怪谈｜湖南隆回县宗族离奇血案",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/13/6b/1a136b1f-c19b-a0e3-81c8-d48c2201478b/mza_16584950230065894258.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/45-%E9%82%A3%E7%BE%A4%E4%BA%BA%E7%9A%84%E8%A7%84%E5%88%99%E6%80%AA%E8%B0%88-%E6%B9%96%E5%8D%97%E9%9A%86%E5%9B%9E%E5%8E%BF%E5%AE%97%E6%97%8F%E7%A6%BB%E5%A5%87%E8%A1%80%E6%A1%88/id1866492424?i=1000805482568"
+    }
+  ]
+}

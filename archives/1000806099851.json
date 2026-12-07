@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 20,
+      "artistName": "Table.Briefings",
+      "id": "1000806099851",
+      "name": "Was passiert bei der Wahl in Sachsen-Anhalt?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/90/83/ba9083b6-8aa6-19a7-8270-d76e92c2cb03/mza_10597625689929975732.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/was-passiert-bei-der-wahl-in-sachsen-anhalt/id1725152123?i=1000806099851"
+    }
+  ]
+}
