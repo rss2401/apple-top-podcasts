@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 160421963,
+      "collectionId": 1501132609,
+      "trackId": 1501132609,
+      "artistName": "SWR Kultur",
+      "collectionName": "Sprechen wir über Mord?! Der SWR Kultur True Crime Podcast",
+      "trackName": "Sprechen wir über Mord?! Der SWR Kultur True Crime Podcast",
+      "collectionCensoredName": "Sprechen wir über Mord?! Der SWR Kultur True Crime Podcast",
+      "trackCensoredName": "Sprechen wir über Mord?! Der SWR Kultur True Crime Podcast",
+      "artistViewUrl": "https://podcasts.apple.com/de/artist/swr/160421963?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/sprechen-wir-%C3%BCber-mord-der-swr-kultur-true-crime-podcast/id1501132609?uo=4",
+      "feedUrl": "https://www.swr.de/~podcast/swrkultur/leben-und-gesellschaft/podcast-sprechen-wir-ueber-mord-100.xml",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/sprechen-wir-%C3%BCber-mord-der-swr-kultur-true-crime-podcast/id1501132609?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/51/f6/9b51f6f4-ce63-48c3-1fb6-b9be16ccf8f8/mza_13360061041056857923.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/51/f6/9b51f6f4-ce63-48c3-1fb6-b9be16ccf8f8/mza_13360061041056857923.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/51/f6/9b51f6f4-ce63-48c3-1fb6-b9be16ccf8f8/mza_13360061041056857923.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-11-23T03:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 166,
+      "trackTimeMillis": 2094,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Wahre Kriminalfälle",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/51/f6/9b51f6f4-ce63-48c3-1fb6-b9be16ccf8f8/mza_13360061041056857923.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1488",
+        "26"
+      ],
+      "genres": [
+        "Wahre Kriminalfälle",
+        "Podcasts"
+      ]
+    }
+  ]
+}

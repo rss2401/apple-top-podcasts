@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1645244877,
+      "trackId": 1645244877,
+      "artistName": "Kugel und Niere",
+      "collectionName": "Darwin gefällt das",
+      "trackName": "Darwin gefällt das",
+      "collectionCensoredName": "Darwin gefällt das",
+      "trackCensoredName": "Darwin gefällt das",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/darwin-gef%C3%A4llt-das/id1645244877?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/KUN7929406817",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/darwin-gef%C3%A4llt-das/id1645244877?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/45/b4/6b45b425-60a3-5d1c-e852-6e0eb4cf4018/mza_16897818749207311914.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/45/b4/6b45b425-60a3-5d1c-e852-6e0eb4cf4018/mza_16897818749207311914.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/45/b4/6b45b425-60a3-5d1c-e852-6e0eb4cf4018/mza_16897818749207311914.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-06T23:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 254,
+      "trackTimeMillis": 4274,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Geschichte",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/45/b4/6b45b425-60a3-5d1c-e852-6e0eb4cf4018/mza_16897818749207311914.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1487",
+        "26",
+        "1303"
+      ],
+      "genres": [
+        "Geschichte",
+        "Podcasts",
+        "Comedy"
+      ]
+    }
+  ]
+}

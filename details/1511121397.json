@@ -20,11 +20,11 @@
       "collectionPrice": 0,
       "trackPrice": 0,
       "collectionHdPrice": 0,
-      "releaseDate": "2026-10-16T15:37:00Z",
+      "releaseDate": "2026-12-06T06:00:00Z",
       "collectionExplicitness": "notExplicit",
       "trackExplicitness": "cleaned",
-      "trackCount": 1130,
-      "trackTimeMillis": 3552,
+      "trackCount": 1150,
+      "trackTimeMillis": 4114,
       "country": "GBR",
       "currency": "GBP",
       "primaryGenreName": "Social Sciences",
@@ -34,13 +34,15 @@
         "1535",
         "26",
         "1533",
-        "1314"
+        "1314",
+        "1444"
       ],
       "genres": [
         "Social Sciences",
         "Podcasts",
         "Science",
-        "Religion & Spirituality"
+        "Religion & Spirituality",
+        "Spirituality"
       ]
     }
   ]
