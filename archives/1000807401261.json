@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "MeatEater",
+      "id": "1000807401261",
+      "name": "Ep. 973: The Sex Lives of Big Bucks",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/fc/1e/1afc1ebf-5f42-1337-0dbc-63ff963eb5e6/mza_15512116199872426215.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Wilderness"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep-973-the-sex-lives-of-big-bucks/id960902903?i=1000807401261"
+    }
+  ]
+}

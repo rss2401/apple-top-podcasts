@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 23,
+      "artistName": "Edeltalk",
+      "id": "1000807279814",
+      "name": "In dubio pro amore (#433)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3b/0b/e2/3b0be224-b15f-a966-068d-f3592064311a/mza_15878091693074366956.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/in-dubio-pro-amore-433/id1444619566?i=1000807279814"
+    }
+  ]
+}

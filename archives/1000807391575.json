@@ -1,0 +1,43 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Dan Hanzus & Marc Sessler",
+      "id": "1000807391575",
+      "name": "NFL Week 14 Sunday Recap of EVERY Game!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d8/3d/18/d83d18fd-6a90-0de1-a3e1-265a7bb5c323/mza_3493414999830475391.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/nfl-week-14-sunday-recap-of-every-game/id1761190671?i=1000807391575"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Dan Hanzus & Marc Sessler",
+      "id": "1000807391575",
+      "name": "NFL Week 14 Sunday Recap of EVERY Game!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d8/3d/18/d83d18fd-6a90-0de1-a3e1-265a7bb5c323/mza_3493414999830475391.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/nfl-week-14-sunday-recap-of-every-game/id1761190671?i=1000807391575"
+    }
+  ]
+}

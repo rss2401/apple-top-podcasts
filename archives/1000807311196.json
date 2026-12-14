@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "矢野 哲平",
+      "id": "1000807311196",
+      "name": "#152 AI各社のニュース🗞️GPT-6.3 Astra、Googleの画像生成Nano Banana 3、ClaudeのExploreとプロジェクトコーディネーター、Cohere Transcribe 2",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/c7/46/35c74636-e546-b2de-f7ef-ffaa2636360b/mza_16592543042756427324.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "テクノロジー",
+          "url": "https://itunes.apple.com/jp/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/152-ai%E5%90%84%E7%A4%BE%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-gpt-6-3-astra-google%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90nano-banana/id1724630947?i=1000807311196"
+    }
+  ]
+}

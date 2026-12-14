@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "MBSラジオ",
+      "id": "1000807399572",
+      "name": "#91【ダウ蓮見×ヤッホイ 泉】「外も笑ってるか」の葛藤",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/6f/d1/be6fd1c4-75a2-7394-7ada-7d2df8b2915a/mza_5687403616354593999.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/91-%E3%83%80%E3%82%A6%E8%93%AE%E8%A6%8B-%E3%83%A4%E3%83%83%E3%83%9B%E3%82%A4-%E6%B3%89-%E5%A4%96%E3%82%82%E7%AC%91%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%8B-%E3%81%AE%E8%91%9B%E8%97%A4/id1805089540?i=1000807399572"
+    }
+  ]
+}

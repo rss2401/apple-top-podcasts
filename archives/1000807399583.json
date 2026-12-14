@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "Greg Sargent",
+      "id": "1000807399583",
+      "name": "Trump Humiliated by Fresh Hegseth Fiasco as Damning New Leaks Hit",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/33/68/153368d3-f069-3ee2-e7b7-19f63ce5cbb6/mza_14148120892209222282.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trump-humiliated-by-fresh-hegseth-fiasco-as-damning/id1728152109?i=1000807399583"
+    }
+  ]
+}

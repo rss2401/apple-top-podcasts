@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "Goalhanger",
+      "id": "1000805488299",
+      "name": "Watergate: The Most Disastrous Burglary In History (Part 2)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/24/f5/d724f53c-6b36-0235-b536-6f1d2b1d5e12/mza_17824660818249636266.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/watergate-the-most-disastrous-burglary-in-history-part-2/id1537788786?i=1000805488299"
+    }
+  ]
+}

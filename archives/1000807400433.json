@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "LUNASHARK®⁠",
+      "id": "1000807400433",
+      "name": "Weldon Boyd's Polygraph & the Court of Public Opinion",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/b3/93/e5b3933b-fff4-117d-ebc3-7a95e59a2273/mza_3982850579709797340.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/weldon-boyds-polygraph-the-court-of-public-opinion/id1573560247?i=1000807400433"
+    }
+  ]
+}

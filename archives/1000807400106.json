@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "TBS RADIO",
+      "id": "1000807400106",
+      "name": "#208【この目標、可愛いよな？】",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/b3/cd/dbb3cd4e-f37e-055a-33cc-5fa248769b1a/mza_12414496720236041596.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "レジャー",
+          "url": "https://itunes.apple.com/jp/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/208-%E3%81%93%E3%81%AE%E7%9B%AE%E6%A8%99-%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%88%E3%81%AA/id1772183232?i=1000807400106"
+    }
+  ]
+}

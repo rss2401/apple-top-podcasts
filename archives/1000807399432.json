@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Sportsnet",
+      "id": "1000807399432",
+      "name": "The Hughes Dilemma",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/c2/f4/5dc2f429-ec92-9d5b-fd79-4914a7ec8b13/mza_2796253123363471907.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Hockey"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-hughes-dilemma/id1332150124?i=1000807399432"
+    }
+  ]
+}

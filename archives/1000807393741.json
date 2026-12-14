@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000807393741",
+      "name": "【玉城デニー】2026年12月14日　前沖縄県知事 在日米軍や子どもの貧困などいま沖縄が抱える問題について",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ce/78/72/ce78726a-8f05-71c9-ae52-b76007425feb/mza_12899512046922943459.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%8E%89%E5%9F%8E%E3%83%87%E3%83%8B%E3%83%BC-2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E5%89%8D%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%A5%E4%BA%8B-%E5%9C%A8%E6%97%A5%E7%B1%B3%E8%BB%8D%E3%82%84%E5%AD%90%E3%81%A9%E3%82%82%E3%81%AE%E8%B2%A7%E5%9B%B0%E3%81%AA%E3%81%A9%E3%81%84%E3%81%BE%E6%B2%96%E7%B8%84%E3%81%8C%E6%8A%B1%E3%81%88%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/id254179829?i=1000807393741"
+    }
+  ]
+}

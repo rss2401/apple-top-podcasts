@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "The Necessary Conversation",
+      "id": "1000807323907",
+      "name": "TikTok Thief",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/fd/20/59fd20b8-3eb5-dbd0-fa30-5fe75d7d4b0c/mza_14526653217350232567.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/tiktok-thief/id1640311112?i=1000807323907"
+    }
+  ]
+}

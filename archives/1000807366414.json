@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "Dear Media",
+      "id": "1000807366414",
+      "name": "Sex in 2026: The Best, Hottest, Worst, and Weirdest",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/66/a1/2c/66a12c85-414b-b646-4839-3f154c369ce9/mza_7567252250146147615.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/sex-in-2026-the-best-hottest-worst-and-weirdest/id1348777092?i=1000807366414"
+    }
+  ]
+}

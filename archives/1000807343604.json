@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "The Drew Lane Show",
+      "id": "1000807343604",
+      "name": "Hilton’s Hospitality – December 13, 2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/0c/10/2d0c10bb-c5bb-1ec3-b5da-7ea795303b1f/mza_14941625787011262625.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/hiltons-hospitality-december-13-2026/id1110860681?i=1000807343604"
+    }
+  ]
+}

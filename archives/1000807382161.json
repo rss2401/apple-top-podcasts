@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "The Pour Over",
+      "id": "1000807382161",
+      "name": "Shutdown Averted, Mosque Shooting, Explosion in Serbia, & More",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2d/f5/47/2df5475c-1b1e-0aba-e6a7-1d88a0fdf361/mza_5983547750894908296.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/shutdown-averted-mosque-shooting-explosion-in-serbia-more/id1583657464?i=1000807382161"
+    }
+  ]
+}

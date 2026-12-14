@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "Holly Madison & Bridget Marquardt",
+      "id": "1000807345558",
+      "name": "To Shave Or Not To Shave? \"Third Times The Charming\" Part 2!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/22/34/c62234c9-e23d-b42d-2a69-62a84e8f3626/mza_13400756344166786034.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/to-shave-or-not-to-shave-third-times-the-charming-part-2/id1637803173?i=1000807345558"
+    }
+  ]
+}

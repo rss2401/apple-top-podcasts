@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "Hank Smith & John Bytheway",
+      "id": "1000806572663",
+      "name": "Malachi • Dr. Gaye Strathearn • Dec 14–20 • Come, Follow Me 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/01/31/f80131a6-8425-253f-f72e-496df3b96cfd/mza_12128751070183813579.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Christianity"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/malachi-dr-gaye-strathearn-dec-14-20-come-follow-me-2026/id1545433056?i=1000806572663"
+    }
+  ]
+}

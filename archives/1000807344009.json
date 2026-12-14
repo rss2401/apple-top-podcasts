@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Allison Gill, Dana Goldberg, Ezra Levin",
+      "id": "1000807344009",
+      "name": "Remain Mobilized (feat. Ezra Levin)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/e2/3c/0ee23c73-948f-644a-1b47-aa25b44f5b26/mza_13869271708769862724.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/remain-mobilized-feat-ezra-levin/id1473747182?i=1000807344009"
+    }
+  ]
+}

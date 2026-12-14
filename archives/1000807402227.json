@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "FOX Sports",
+      "id": "1000807402227",
+      "name": "Michigan Hires Dickert & Wake Fallout, Why Calendar Is Broken & Jeremiah Smith’s Ohio State Legacy",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/98/86/8e/98868e78-e5e9-6afb-93d4-a0b66472d7d3/mza_1729367095673049351.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/michigan-hires-dickert-wake-fallout-why-calendar-is/id1037085984?i=1000807402227"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Nicolle Wallace, Michael Lewis",
+      "id": "1000807035378",
+      "name": "Michael Lewis Found the Secret Rebels in the Deep State",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/7c/28/237c28fd-5c65-4146-7b74-c9b2f074d6d5/mza_17510091494602770126.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/michael-lewis-found-the-secret-rebels-in-the-deep-state/id1817225413?i=1000807035378"
+    }
+  ]
+}

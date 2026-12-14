@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Bill Maher",
+      "id": "1000807388264",
+      "name": "Kid Rock Returns | Club Random with Bill Maher",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/43/f6/9e43f6f6-244d-b4b5-9602-52a2e185609d/mza_12776491051223010612.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/kid-rock-returns-club-random-with-bill-maher/id1613459129?i=1000807388264"
+    }
+  ]
+}

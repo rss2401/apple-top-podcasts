@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000807395978",
+      "name": "Mental Health, Money and Relationships 101 + How to Recover From Getting Fired",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/0e/06/fe0e0697-b482-503e-06c4-2ad3e81acb49/mza_1291531747108337154.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneurship"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/mental-health-money-and-relationships-101-how-to/id1498802610?i=1000807395978"
+    }
+  ]
+}
