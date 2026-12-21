@@ -14,26 +14,290 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "us",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 14 Dec 2026 19:40:57 +0000",
+    "updated": "Mon, 21 Dec 2026 10:53:21 +0000",
     "results": [
       {
-        "artistName": "Barstool Sports",
-        "id": "1000807388292",
-        "name": "NFL Week 14, Fastest 2 Minutes, Niners Keep Rolling, Bengals Huge Win + Bills Packers Shootout And Who's Back Of The Week",
+        "artistName": "The New York Times",
+        "id": "1000808506851",
+        "name": "This List Will Make Your Life Better in 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/4b/bf/084bbf5d-6db5-eb3c-81ba-153875f6a20c/mza_16481226938412367018.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Daily News"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851"
+      },
+      {
+        "artistName": "Pod Save America",
+        "id": "1000808326091",
+        "name": "The 2026 Pundies: Whatever Suits Your Vancy",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/42/13/0c4213ec-6217-de4e-57e2-4f31226fd7c2/mza_6866201026494456023.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/d6/ab/08d6ab0b-3947-8d03-a1bc-f116b4775ed4/mza_3363500866990660385.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-2026-pundies-whatever-suits-your-vancy/id1192761536?i=1000808326091"
+      },
+      {
+        "artistName": "ABC News",
+        "id": "1000808417410",
+        "name": "Don't Come Looking for Me",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/da/74/74/da747439-62d0-25d3-0544-b31ab4f80b9b/mza_13000777922090100457.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/dont-come-looking-for-me/id987967575?i=1000808417410"
+      },
+      {
+        "artistName": "Morgan Absher",
+        "id": "1000808034201",
+        "name": "300: 10 Hours of Reddit - ALL Updates",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/ad/b9/c7adb9a5-926b-6180-29ba-4f10d8a172af/mza_5101528632102505594.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/300-10-hours-of-reddit-all-updates/id1553199104?i=1000808034201"
+      },
+      {
+        "artistName": "NPR",
+        "id": "1000808325540",
+        "name": "We celebrate UnaccustomedDunesDay with Freida Pinto",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/16/02/441602d7-eabd-5a40-dc26-9cde7f7d557c/mza_17322024073337206375.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/we-celebrate-unaccustomeddunesday-with-freida-pinto/id121493804?i=1000808325540"
+      },
+      {
+        "artistName": "The Joe Budden Network",
+        "id": "1000808380829",
+        "name": "Episode 991 | \"The No Matter What Club\"",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cc/8b/22/cc8b22a1-6fbb-6c4d-352f-55096af238f3/mza_2118631492497803629.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1310",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id1310"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/episode-991-the-no-matter-what-club/id1535809341?i=1000808380829"
+      },
+      {
+        "artistName": "Joe Rogan",
+        "id": "1000808259266",
+        "name": "#2599 - Lucy Biggers",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/c2/50/22c250ba-1ce4-bfbc-2f31-2b9092d674d0/mza_4619174870643157316.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/2599-lucy-biggers/id360084272?i=1000808259266"
+      },
+      {
+        "artistName": "The Tim Dillon Show",
+        "id": "1000808417189",
+        "name": "Trump, Epstein, and a QAnon Christmas",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ee/1a/89/ee1a89c1-d0f6-b8c0-2e12-9ad55d8d45ce/mza_1772565410416947565.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/trump-epstein-and-a-qanon-christmas/id1135137367?i=1000808417189"
+      },
+      {
+        "artistName": "All-In Podcast, LLC",
+        "id": "1000808330823",
+        "name": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/98/82/bb9882ce-bda7-b692-6e74-0fb5624afa05/mza_6056511204508128564.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "Technology",
+            "url": "https://itunes.apple.com/us/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/lutnick-testifies-market-rallies-rsi-potential-buffetts/id1502871393?i=1000808330823"
+      },
+      {
+        "artistName": "NPR",
+        "id": "1000808294859",
+        "name": "Trump’s billion-dollar National Guard deployments",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/f2/27/24f2279f-ac8b-5f84-1ae9-5097ae009ccc/mza_17479242651402403075.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Daily News"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/trumps-billion-dollar-national-guard-deployments/id1222114325?i=1000808294859"
+      },
+      {
+        "artistName": "Theo Von",
+        "id": "1000808324166",
+        "name": "Thomas Massie",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/36/7a/8b/367a8b1f-16ab-65a8-6faf-bc33df2b7a3c/mza_5380808605202824099.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comedy Interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/thomas-massie/id1190981360?i=1000808324166"
+      },
+      {
+        "artistName": "Oxygen",
+        "id": "1000808475113",
+        "name": "Sierra Jane Inscoe",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/sierra-jane-inscoe/id1145089790?i=1000808475113"
+      },
+      {
+        "artistName": "The Bulwark",
+        "id": "1000808514696",
+        "name": "Tim Miller Threatened With Arrest at Texas Detention Center",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/4f/85/934f8542-7a14-cf77-7d0e-63604579de3c/mza_4576536635025194283.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/tim-miller-threatened-with-arrest-at-texas-detention/id1447684472?i=1000808514696"
+      },
+      {
+        "artistName": "SiriusXM",
+        "id": "1000808244800",
+        "name": "Giggling about fedoras, female pilots, and Italian stallions",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4f/5d/14/4f5d1470-104c-250e-7ddf-964cc1f38575/mza_7240939824401274612.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/giggling-about-fedoras-female-pilots-and-italian/id1536352412?i=1000808244800"
+      },
+      {
+        "artistName": "WNYC Studios",
+        "id": "1000808235545",
+        "name": "Don't Open the Box",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4d/72/75/4d727571-b86c-8670-e855-6ca5a57875e3/mza_16741872426784322170.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Natural Sciences"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/dont-open-the-box/id152249110?i=1000808235545"
+      },
+      {
+        "artistName": "Barstool Sports",
+        "id": "1000808161210",
+        "name": "NFL Week 15 Picks And Preview, Brandon Walker Talking CFB Playoffs + Fyre Fest Of The Week",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/5a/cd/905acdfe-e380-188d-a059-31faeb975f18/mza_9362683908888877926.jpg/100x100bb.png",
         "genres": [
           {
             "name": "Football"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/nfl-week-14-fastest-2-minutes-niners-keep-rolling-bengals/id1089022756?i=1000807388292"
+        "url": "https://podcasts.apple.com/us/podcast/nfl-week-15-picks-and-preview-brandon-walker-talking/id1089022756?i=1000808161210"
       },
       {
         "artistName": "The Ringer",
-        "id": "1000807389942",
-        "name": "Superhero Josh, Super-Creaky Pat, Heart Attack Bo, Zombie Herbert, Week 14 Takeaways, and Guess the Lines With Cousin Sal",
+        "id": "1000808152413",
+        "name": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Are Here. It’s Dune3Day with Griffin Newman, David Sims, and Denis Villeneuve!",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/81/33/1d813395-fa0e-b76a-4bb9-e04730707f3f/mza_12669351877858891723.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1309",
+            "name": "TV & Film",
+            "url": "https://itunes.apple.com/us/genre/id1309"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/avengers-doomsday-and-dune-part-three-are-here-its/id1439252196?i=1000808152413"
+      },
+      {
+        "artistName": "SiriusXM Podcasts",
+        "id": "1000808252067",
+        "name": "8 Small Habits That Make a Huge Difference in Your Life",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Self-Improvement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/8-small-habits-that-make-a-huge-difference-in-your-life/id1646101002?i=1000808252067"
+      },
+      {
+        "artistName": "The Necessary Conversation",
+        "id": "1000808562171",
+        "name": "Vetoed",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/56/2b/1b/562b1beb-3f53-1447-fd5c-b4898a5c77b9/mza_16128577869232266051.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/vetoed/id1640311112?i=1000808562171"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000808152161",
+        "name": "A Nuggets Life Raft, AD’s Future, a Mega-Mailbag, and Week 15 NFL Picks With Joe House and Tom Pelissero",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/100x100bb.png",
@@ -44,7 +308,51 @@
             "url": "https://itunes.apple.com/us/genre/id1545"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/superhero-josh-super-creaky-pat-heart-attack-bo-zombie/id1043699613?i=1000807389942"
+        "url": "https://podcasts.apple.com/us/podcast/a-nuggets-life-raft-ads-future-a-mega-mailbag-and/id1043699613?i=1000808152161"
+      },
+      {
+        "artistName": "Vox",
+        "id": "1000808516242",
+        "name": "The newest AI panic",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/17/17/7e/17177e9d-4e2a-1f11-141b-cbd2471cd59f/mza_16849812223625050202.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Daily News"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-newest-ai-panic/id1346207297?i=1000808516242"
+      },
+      {
+        "artistName": "Casefile Presents",
+        "id": "1000807106710",
+        "name": "Case 361: Gisèle Pelicot",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/8a/f1/248af18f-e9de-8057-01e4-46212cd08ba0/mza_11448568100249225041.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/case-361-gis%C3%A8le-pelicot/id998568017?i=1000807106710"
+      },
+      {
+        "artistName": "CNN Podcasts",
+        "id": "1000808549783",
+        "name": "The State of US Foreign Policy, Israel’s Next Steps, China’s View on Chips",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/6d/ec/7b6deca2-e1ef-bd33-6f8b-f9af9fbfe439/mza_3617658654711387260.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-state-of-us-foreign-policy-israels-next-steps/id377785090?i=1000808549783"
       },
       {
         "artistName": "Audiochuck",
@@ -62,1223 +370,9 @@
         "url": "https://podcasts.apple.com/us/podcast/murdered-albert-joan-musalo/id1322200189?i=1000806822685"
       },
       {
-        "artistName": "SiriusXM | SmartLess LLC",
-        "id": "1000805733694",
-        "name": "\"Justin Timberlake\"",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/93/5f/b1935f9f-35be-9144-e813-626bd8dabfb4/mza_4132654708551836825.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/justin-timberlake/id1521578868?i=1000805733694"
-      },
-      {
-        "artistName": "This American Life",
-        "id": "1000807140993",
-        "name": "The Big Blob of Compute",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/41/47/13/41471361-fb52-5162-81cf-0083bf85dde8/mza_15220654870590717759.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-big-blob-of-compute/id201671138?i=1000807140993"
-      },
-      {
-        "artistName": "NBC News",
-        "id": "1000805732666",
-        "name": "The Gathering Storm",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/40/fb/e240fbba-06f9-0203-bb7a-eced0aea5c4e/mza_16072294333759836244.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-gathering-storm/id6843000375?i=1000805732666"
-      },
-      {
-        "artistName": "Pod Save America",
-        "id": "1000807042921",
-        "name": "The Super Unintelligence of Trump’s AI Policy",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3d/e0/fa/3de0fab9-e1e2-56e5-264d-1fea5fd5a14d/mza_4728224147676154070.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-super-unintelligence-of-trumps-ai-policy/id1192761536?i=1000807042921"
-      },
-      {
-        "artistName": "The Daily Wire",
-        "id": "1000807397466",
-        "name": "Trump’s G20 Guest List & Luigi Mangione Faces Sentencing Friday | 12.14.26",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/d1/84/c1d184f0-ee90-a43c-f5f7-88f21e8eeccf/mza_14163782799458392314.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/trumps-g20-guest-list-luigi-mangione-faces-sentencing/id1576594336?i=1000807397466"
-      },
-      {
-        "artistName": "ABC News",
-        "id": "1000807145799",
-        "name": "Murder in Music City",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/6d/bc/cc6dbcb7-fce1-fc78-0db4-cb032524c2fa/mza_18307726229448128894.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/murder-in-music-city/id987967575?i=1000807145799"
-      },
-      {
-        "artistName": "The New York Times",
-        "id": "1000807250158",
-        "name": "2026 Was the Year of …",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3d/d1/b9/3dd1b9b9-8783-f021-4905-00fc0ae0aa71/mza_2618635012910786371.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/2026-was-the-year-of/id1200361736?i=1000807250158"
-      },
-      {
-        "artistName": "CBS News",
-        "id": "1000807054092",
-        "name": "The Missing Fiancée",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/4f/8f/c84f8fa2-074d-6023-7f31-9c781b80dedc/mza_7616553513239265555.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-missing-fianc%C3%A9e/id965818306?i=1000807054092"
-      },
-      {
-        "artistName": "Team Coco & Earwolf",
-        "id": "1000805755541",
-        "name": "Andy Richter (2026)",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/02/8a/c6028ab7-bffd-db83-53e4-34a4ea9bef21/mza_16944101310108746053.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/andy-richter-2026/id1438054347?i=1000805755541"
-      },
-      {
-        "artistName": "Ascension",
-        "id": "1000807390968",
-        "name": "Day 348: Rules for the New Life (2026)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Christianity"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/day-348-rules-for-the-new-life-2026/id1539568321?i=1000807390968"
-      },
-      {
-        "artistName": "Hank Smith & John Bytheway",
-        "id": "1000806572663",
-        "name": "Malachi • Dr. Gaye Strathearn • Dec 14–20 • Come, Follow Me 2026",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/01/31/f80131a6-8425-253f-f72e-496df3b96cfd/mza_12128751070183813579.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Christianity"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/malachi-dr-gaye-strathearn-dec-14-20-come-follow-me-2026/id1545433056?i=1000806572663"
-      },
-      {
-        "artistName": "Annie Elise",
-        "id": "1000806817591",
-        "name": "458: Serial Killer in Michigan Who Also Created An Online Persona to Live Out Rape Fantasies? | Duane Reynolds",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/71/e6/6871e6d5-e2d1-7820-2c26-06e697705488/mza_2550151806718502106.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/458-serial-killer-in-michigan-who-also-created-an/id1519456164?i=1000806817591"
-      },
-      {
-        "artistName": "Vox Media Podcast Network",
-        "id": "1000807396071",
-        "name": "Why OpenAI’s Valuation Could Get Cut In Half",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f7/4a/3b/f74a3bbb-885d-3f5b-3fba-879c3c7508f4/mza_11995816278914436531.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Investing"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/why-openais-valuation-could-get-cut-in-half/id1744631325?i=1000807396071"
-      },
-      {
-        "artistName": "7EQUIS & Wave",
-        "id": "1000807393783",
-        "name": "Disney Friends",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6d/d9/736dd994-139f-1118-85f2-a52003b41d69/mza_4097342999433758946.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Stand-Up"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/disney-friends/id1496265971?i=1000807393783"
-      },
-      {
-        "artistName": "ABC News",
-        "id": "1000807406433",
-        "name": "High Crimes: Hemp Industry Upended",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f6/24/cd/f624cd80-8c0d-be3c-5245-8ef5c0d0aa4d/mza_16468775905112220079.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/high-crimes-hemp-industry-upended/id1355180130?i=1000807406433"
-      },
-      {
-        "artistName": "Exactly Right and iHeartPodcasts",
-        "id": "1000807389780",
-        "name": "MFM Minisode 518 - The Holiday Minisode",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c7/6a/f6/c76af613-fbe3-c414-5ff0-a1c55cf3a2df/mza_16646045174498271349.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/mfm-minisode-518-the-holiday-minisode/id1074507850?i=1000807389780"
-      },
-      {
-        "artistName": "Scicomm Media",
-        "id": "1000807393588",
-        "name": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/b2/32/08b232f0-3452-0ece-6fa4-0518912d6fc7/mza_7768079311397498242.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1512",
-            "name": "Health & Fitness",
-            "url": "https://itunes.apple.com/us/genre/id1512"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/maximize-whole-body-health-vigor-with-science-dr/id1545953110?i=1000807393588"
-      },
-      {
-        "artistName": "SiriusXM Podcasts",
-        "id": "1000807054480",
-        "name": "The Best Expert Advice You’ll Ever Hear: 7 Lessons to Feel Better, Look Better, and Live Better",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/66/a5/ab66a5f5-b52b-c70a-227b-0721bd9dc660/mza_13546984924981879479.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Self-Improvement"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-best-expert-advice-youll-ever-hear-7-lessons-to/id1646101002?i=1000807054480"
-      },
-      {
-        "artistName": "All-In Podcast, LLC",
-        "id": "1000807069725",
-        "name": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5e/c6/71/5ec6714a-3c28-5ead-287a-35d55e40cf2f/mza_3846685499322314688.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1318",
-            "name": "Technology",
-            "url": "https://itunes.apple.com/us/genre/id1318"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/anthropic-captures-washington-regulatory-panic-open/id1502871393?i=1000807069725"
-      },
-      {
-        "artistName": "R. Albert Mohler, Jr.",
-        "id": "1000807398592",
-        "name": "Monday, December 14, 2026",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/9f/09/f3/9f09f3b9-f706-8860-4a44-522c2e6d4d3d/mza_7469384477692994300.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Christianity"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/monday-december-14-2026/id390278738?i=1000807398592"
-      },
-      {
-        "artistName": "The Joe Budden Network",
-        "id": "1000807117735",
-        "name": "Episode 989 | \"The Sniffer\"",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/e7/59/2ee759a1-46a2-4905-f235-8cfbdefa3e8e/mza_11463374753465723894.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1310",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id1310"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/episode-989-the-sniffer/id1535809341?i=1000807117735"
-      },
-      {
-        "artistName": "WORLD Radio",
-        "id": "1000807388857",
-        "name": "12.14 | The Hunger Games hypothetical",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/eb/97/f3/eb97f380-8b07-e779-5a68-03a0f52307df/mza_17977818446845002899.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1489",
-            "name": "News",
-            "url": "https://itunes.apple.com/us/genre/id1489"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/12-14-the-hunger-games-hypothetical/id454755642?i=1000807388857"
-      },
-      {
-        "artistName": "Goalhanger",
-        "id": "1000805495548",
-        "name": "Watergate: The Cover-Up Unravels (Part 3)",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/29/06/e029060b-d4fe-de49-3cc4-30fa35dee2c1/mza_13341890100317691752.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1487",
-            "name": "History",
-            "url": "https://itunes.apple.com/us/genre/id1487"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/watergate-the-cover-up-unravels-part-3/id1537788786?i=1000805495548"
-      },
-      {
-        "artistName": "The Tim Dillon Show",
-        "id": "1000807157093",
-        "name": "NYC Subway Summit, Israel's New Leadership, & AI Toys",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/24/20/ec24205e-2c76-75ac-4d6a-282c401239ab/mza_7567608091766552213.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/nyc-subway-summit-israels-new-leadership-ai-toys/id1135137367?i=1000807157093"
-      },
-      {
-        "artistName": "Tara-Leigh Cobble",
-        "id": "1000807383070",
-        "name": "Day 348 (Acts 27-28) - Year 8",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a9/39/6e/a9396eee-5799-ca86-3338-c425ac92d5f8/mza_4094078393490984677.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Christianity"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/day-348-acts-27-28-year-8/id1440833267?i=1000807383070"
-      },
-      {
-        "artistName": "PodcastOne / Carolla Digital",
-        "id": "1000807388121",
-        "name": "WTF Is Wrong with Society?! w/ Michael Malice",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/83/42/028342dc-0471-f698-83c8-369bae7401b7/mza_16605990669344553550.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/wtf-is-wrong-with-society-w-michael-malice/id306390087?i=1000807388121"
-      },
-      {
-        "artistName": "Blank Check Productions",
-        "id": "1000807221233",
-        "name": "The Departed with Mike Mitchell & Nick Wiger",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/e2/bb/bbe2bb44-c48a-f60c-1704-1715ac220b47/mza_6699759459714654369.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Film Reviews"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-departed-with-mike-mitchell-nick-wiger/id981330533?i=1000807221233"
-      },
-      {
-        "artistName": "Strict Scrutiny",
-        "id": "1000807388397",
-        "name": "Why Is the Supreme Court Talking About Child Sacrifice?",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/3f/62/683f6228-b15b-e0de-8c2c-e8c20860ca98/mza_763663699315012405.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1511",
-            "name": "Government",
-            "url": "https://itunes.apple.com/us/genre/id1511"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/why-is-the-supreme-court-talking-about-child-sacrifice/id1469168641?i=1000807388397"
-      },
-      {
-        "artistName": "OH NO MEDIA",
-        "id": "1000807054833",
-        "name": "351. The Coroner’s Secret - The Murder of Greg Rice",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/74/2d/a0742db8-ab70-4a79-f128-3c85c59e39b0/mza_11510565273326219203.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/351-the-coroners-secret-the-murder-of-greg-rice/id1508098400?i=1000807054833"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000806860377",
-        "name": "Jonathan Rowles: From Submarine Patrols to Veteran Advocacy",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/32/bf/9532bf2e-862b-5014-7199-0684fabb76d9/mza_3443155291464534097.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Documentary"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/jonathan-rowles-from-submarine-patrols-to-veteran-advocacy/id6832576880?i=1000806860377"
-      },
-      {
-        "artistName": "CBS Sports, Fantasy Football, FFT, NFL, Fantasy Sports, Rookies, Rankings, Waiver Wire",
-        "id": "1000807347809",
-        "name": "Week 14 Fantasy Football Recap + Winners & Losers (12/13 Fantasy Football Podcast)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/01/af/6f01afca-c922-c3e3-1c6a-f992c9628769/mza_2762370248094837037.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Fantasy Sports"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/week-14-fantasy-football-recap-winners-losers-12-13/id261735167?i=1000807347809"
-      },
-      {
-        "artistName": "DOAC",
-        "id": "1000807373301",
-        "name": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/44/aa/cc44aa8d-6520-b0eb-4b39-f6e1ac8ae151/mza_8931633683128086843.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1321",
-            "name": "Business",
-            "url": "https://itunes.apple.com/us/genre/id1321"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/no-1-christianity-expert-theyre-lying-about-jesus-i/id1291423644?i=1000807373301"
-      },
-      {
-        "artistName": "NBC News",
-        "id": "1000805732967",
-        "name": "A Strange and Tragic Day",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/40/fb/e240fbba-06f9-0203-bb7a-eced0aea5c4e/mza_16072294333759836244.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/a-strange-and-tragic-day/id6843000375?i=1000805732967"
-      },
-      {
-        "artistName": "Vox Media",
-        "id": "1000807399775",
-        "name": "From Quiet Luxury to MAGA Style, What Clothes Say About Power",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/19/31/db/1931db86-ed0a-e638-ced5-87c64f6e0959/mza_9202206376827126130.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/from-quiet-luxury-to-maga-style-what-clothes-say-about-power/id1643307527?i=1000807399775"
-      },
-      {
-        "artistName": "NPR",
-        "id": "1000807011122",
-        "name": "2026 Pop Culture Favorites",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/6d/56/4e6d5668-2b37-3b1d-d027-58fc4ec2bb9b/mza_5574040490103419789.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Film Reviews"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/2026-pop-culture-favorites/id278974813?i=1000807011122"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807366553",
-        "name": "Rick Wilson & Rebecca Traister",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/fa/ad/7ffaad06-512e-6ce7-c636-6f81a2312368/mza_11493862159505710824.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/rick-wilson-rebecca-traister/id1645614328?i=1000807366553"
-      },
-      {
-        "artistName": "Sword and Scale",
-        "id": "1000806450370",
-        "name": "Episode 380",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/48/2b/68/482b6811-203f-750a-b053-11fcd8664052/mza_4319755221894514069.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/episode-380/id790487079?i=1000806450370"
-      },
-      {
-        "artistName": "Ash Kelley & Alaina Urquhart",
-        "id": "1000806438624",
-        "name": "The Harundale Hell House",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-harundale-hell-house/id1379959217?i=1000806438624"
-      },
-      {
-        "artistName": "Armchair Umbrella",
-        "id": "1000807391894",
-        "name": "Freida Pinto",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/c8/e4/56c8e41e-db85-f82d-eb49-24caad8ee4eb/mza_1973223371940662867.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/freida-pinto/id1345682353?i=1000807391894"
-      },
-      {
-        "artistName": "NPR",
-        "id": "1000807077906",
-        "name": "We invite Helena Foulkes to Disappointment Island",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/83/68/8c/83688c55-e87e-2f24-956c-56871990ab89/mza_1395134273186098062.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/we-invite-helena-foulkes-to-disappointment-island/id121493804?i=1000807077906"
-      },
-      {
-        "artistName": "ESPN, Omaha Productions, Brian Windhorst",
-        "id": "1000807399618",
-        "name": "Drama Brewing With Pelicans? + Celtics Expose Spurs’ Flaws & Concern For Cavs | Hoop Collective",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/4d/59/774d5976-9b7c-5944-7788-87602f854d03/mza_16658679466634936608.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Basketball"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/drama-brewing-with-pelicans-celtics-expose-spurs-flaws/id293376147?i=1000807399618"
-      },
-      {
-        "artistName": "MeatEater",
-        "id": "1000807401261",
-        "name": "Ep. 973: The Sex Lives of Big Bucks",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/fc/1e/1afc1ebf-5f42-1337-0dbc-63ff963eb5e6/mza_15512116199872426215.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Wilderness"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/ep-973-the-sex-lives-of-big-bucks/id960902903?i=1000807401261"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807365707",
-        "name": "TRUMP MUST TELL PUTIN: GET OUT OF UKRAINE OR WE WILL KILL YOU - 12.14.26",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/c5/15/9bc515cf-92f2-3256-aaec-ef613e294890/mza_16477913074238895853.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/trump-must-tell-putin-get-out-of-ukraine-or-we-will/id1633301179?i=1000807365707"
-      },
-      {
-        "artistName": "Sportsnet",
-        "id": "1000807399432",
-        "name": "The Hughes Dilemma",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/c2/f4/5dc2f429-ec92-9d5b-fd79-4914a7ec8b13/mza_2796253123363471907.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Hockey"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-hughes-dilemma/id1332150124?i=1000807399432"
-      },
-      {
-        "artistName": "Oxygen",
-        "id": "1000807220707",
-        "name": "Amy Reese",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d4/ef/ff/d4efff91-8a69-ba8a-b5a8-634c029af6ff/mza_14265882527940743554.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/amy-reese/id1145089790?i=1000807220707"
-      },
-      {
-        "artistName": "Ark Media",
-        "id": "1000807352630",
-        "name": "Prime Minister Eisenkot’s First 100 Days - with Michael Oren and Michael Koplow",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/0c/ef/9b0cef71-10fa-8124-d3bf-88608497b6f2/mza_5198538839552284162.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "News Commentary"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/prime-minister-eisenkots-first-100-days-with-michael/id1539292794?i=1000807352630"
-      },
-      {
-        "artistName": "MrBallen",
-        "id": "1000806107116",
-        "name": "The Front Desk (PODCAST EXCLUSIVE EPISODE)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/9c/8a/a59c8a0a-0cb2-9862-e0d6-7b5ee4e9e157/mza_12554888833857337425.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-front-desk-podcast-exclusive-episode/id1608813794?i=1000806107116"
-      },
-      {
-        "artistName": "BBC World Service",
-        "id": "1000807371347",
-        "name": "World leaders gathering in Florida ahead of G20 summit",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ff/ba/26/ffba2647-2ec9-3e51-98c5-24faa9f819bb/mza_12808150590932752933.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/world-leaders-gathering-in-florida-ahead-of-g20-summit/id135067274?i=1000807371347"
-      },
-      {
-        "artistName": "NoLayingUp.com",
-        "id": "1000807342457",
-        "name": "1242: Will the Tour Lose Riviera and Colonial? + Top 100 Reaction",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8f/35/9a/8f359a69-a7e6-c2f5-ebc7-7901a104f612/mza_12083110713357722735.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Golf"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/1242-will-the-tour-lose-riviera-and-colonial-top/id880837011?i=1000807342457"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807346699",
-        "name": "CFP Prediction Special + LSU Trouble & Brian Kelly Returns",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/f3/37/68f33725-17e4-5f4c-ec28-8dad696159f0/mza_530497687300345612.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/cfp-prediction-special-lsu-trouble-brian-kelly-returns/id1485905502?i=1000807346699"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807392663",
-        "name": "Kroger Caught Abusing H-1B Visas, Forcing American Workers to Train Foreign Replacements, plus Capitalism vs Crony Capitalism",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3f/77/bb/3f77bb2b-cd34-f269-1fd7-367f5587a694/mza_9872315385936632398.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/kroger-caught-abusing-h-1b-visas-forcing-american-workers/id1495601614?i=1000807392663"
-      },
-      {
-        "artistName": "iHeartPodcasts and The Volume",
-        "id": "1000807354610",
-        "name": "Reaction to Chiefs-Bengals, Rams-49ers, Giants-Seahawks, Broncos-Jets, Shedeur | Colin Cowherd NFL",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/06/2f/b5062fd0-c827-dfd2-1a6c-340f2eb5b9a2/mza_11899786507659639329.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/reaction-to-chiefs-bengals-rams-49ers-giants-seahawks/id1551365571?i=1000807354610"
-      },
-      {
-        "artistName": "Shawn Ryan",
-        "id": "1000806757490",
-        "name": "#364 Alex White - NSA Engineer's Account of Snowden and the Biggest Leak in US History",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d0/b3/2d/d0b32d7f-ab2d-5791-83b0-854f698a9184/mza_13561258173056659752.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Philosophy"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/364-alex-white-nsa-engineers-account-of-snowden/id1492492083?i=1000806757490"
-      },
-      {
-        "artistName": "@mosheh / tentwentytwo",
-        "id": "1000807395312",
-        "name": "Milwaukee Mosque Attack; Netanyahu Tries To Regain Power; Jimmy Kimmel Future In Question; Timberlake Documentary Backlash",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/53/36/85/5336855e-a4e8-bbed-2bd9-b8ab80cd0820/mza_2110755832297171964.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/milwaukee-mosque-attack-netanyahu-tries-to-regain-power/id1629167542?i=1000807395312"
-      },
-      {
-        "artistName": "The Athletic",
-        "id": "1000807388984",
-        "name": "Week 14 recap: Bills survive Packers, 49ers & Seahawks look Super Bowl-ready, Panthers explode",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/63/c8/ea63c86c-3dbe-d92a-ce16-b602d4abf094/mza_10236654564714042422.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/week-14-recap-bills-survive-packers-49ers-seahawks/id1528622068?i=1000807388984"
-      },
-      {
-        "artistName": "Joe Rogan",
-        "id": "1000806610398",
-        "name": "#2594 - Luke Reagan",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/41/d7/f941d796-110b-1f2e-2f8d-7c298030fc4e/mza_16379617268270301382.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/2594-luke-reagan/id360084272?i=1000806610398"
-      },
-      {
-        "artistName": "ESPN, Andscape, Domonique Foxworth",
-        "id": "1000807399904",
-        "name": "NFL Week 14 Reaction with Bill Barnwell",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/11/61/e6/1161e696-b1da-f4ab-7737-7ab80b3d8ad3/mza_13833979567839076763.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/nfl-week-14-reaction-with-bill-barnwell/id1642566714?i=1000807399904"
-      },
-      {
-        "artistName": "Joe Rogan",
-        "id": "1000807006937",
-        "name": "JRE MMA Show #190 with Arman Tsarukyan",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3d/77/5d/3d775de5-2920-3f88-e386-d301dfa92cc1/mza_7070958718471026221.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/jre-mma-show-190-with-arman-tsarukyan/id360084272?i=1000807006937"
-      },
-      {
-        "artistName": "Barstool Sports",
-        "id": "1000806911850",
-        "name": "NFL Week 14 Picks And Preview, Notre Dame HC Marcus Freeman, Patriots Lose An Ugly One To The Vikings + Fyre Fest Of The Week",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/71/bd/0371bd68-e5f0-d7ec-3df7-f2bdf61531cc/mza_1079736511512340889.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/nfl-week-14-picks-and-preview-notre-dame-hc-marcus/id1089022756?i=1000806911850"
-      },
-      {
-        "artistName": "Dear Media",
-        "id": "1000807002335",
-        "name": "Female Founder Friday: Friday, December 11th, 2026",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/female-founder-friday-friday-december-11th-2026/id1368081567?i=1000807002335"
-      },
-      {
-        "artistName": "Tucker Carlson Network",
-        "id": "1000807024487",
-        "name": "Israeli Journalist Exposes the Jewish Terrorist Network That Infiltrated American Politics",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b9/9d/94/b99d94c1-e0df-3a11-7e96-bb1996b95b2d/mza_11767456518723581890.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "News Commentary"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/israeli-journalist-exposes-the-jewish-terrorist/id1719657632?i=1000807024487"
-      },
-      {
-        "artistName": "Sam Morril and Mark Normand",
-        "id": "1000807344940",
-        "name": "Tony Hawk w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/2b/1d/e12b1dd7-4316-8336-49a1-c91f5c05b64d/mza_11777513484654496970.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/tony-hawk-w-mark-normand-sam-morril-we-might-be-drunk-podcast/id1548251094?i=1000807344940"
-      },
-      {
-        "artistName": "FOX Sports",
-        "id": "1000807402227",
-        "name": "Michigan Hires Dickert & Wake Fallout, Why Calendar Is Broken & Jeremiah Smith’s Ohio State Legacy",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/98/86/8e/98868e78-e5e9-6afb-93d4-a0b66472d7d3/mza_1729367095673049351.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/michigan-hires-dickert-wake-fallout-why-calendar-is/id1037085984?i=1000807402227"
-      },
-      {
-        "artistName": "MGoBlog",
-        "id": "1000807367839",
-        "name": "MGoPodcast 18.15: The Ballers Know the Score",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/b8/9d/1a/b89d1a34-2c0f-a42f-303a-295d64ae2b21/mza_15460381703978062957.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/mgopodcast-18-15-the-ballers-know-the-score/id331191165?i=1000807367839"
-      },
-      {
-        "artistName": "The Drew Lane Show",
-        "id": "1000807343604",
-        "name": "Hilton’s Hospitality – December 13, 2026",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/0c/10/2d0c10bb-c5bb-1ec3-b5da-7ea795303b1f/mza_14941625787011262625.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/hiltons-hospitality-december-13-2026/id1110860681?i=1000807343604"
-      },
-      {
-        "artistName": "The Ringer",
-        "id": "1000806363999",
-        "name": "Jimmy Kimmel",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/jimmy-kimmel/id1795483480?i=1000806363999"
-      },
-      {
-        "artistName": "Barstool Sports",
-        "id": "1000806888672",
-        "name": "Spittin' Chiclets Episode 691: Featuring Zenon Konopka",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Hockey"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/spittin-chiclets-episode-691-featuring-zenon-konopka/id1112425552?i=1000806888672"
-      },
-      {
-        "artistName": "HBO",
-        "id": "1000807351977",
-        "name": "Ep 7: “Vive La Révolution” with Kelley Curran and Blake Ritson, Taissa Farmiga, and Manuel Billete",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/bf/26/37bf2686-3fc0-8ae3-42bb-0243046e78b9/mza_17890039760269460431.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "After Shows"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/ep-7-vive-la-r%C3%A9volution-with-kelley-curran-and/id1605253822?i=1000807351977"
-      },
-      {
-        "artistName": "Holly Madison & Bridget Marquardt",
-        "id": "1000807345558",
-        "name": "To Shave Or Not To Shave? \"Third Times The Charming\" Part 2!",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/22/34/c62234c9-e23d-b42d-2a69-62a84e8f3626/mza_13400756344166786034.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/to-shave-or-not-to-shave-third-times-the-charming-part-2/id1637803173?i=1000807345558"
-      },
-      {
-        "artistName": "Joby Martin & Kyle Thompson",
-        "id": "1000807395013",
-        "name": "#510 - Joby Martin // Stand Firm In The Lord",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/9b/34/d89b34c2-5eff-fc21-6d3e-df01acdf3f83/mza_13519291778126962911.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Christianity"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/510-joby-martin-stand-firm-in-the-lord/id1786417647?i=1000807395013"
-      },
-      {
-        "artistName": "Allison Gill, Dana Goldberg, Ezra Levin",
-        "id": "1000807344009",
-        "name": "Remain Mobilized (feat. Ezra Levin)",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0e/e2/3c/0ee23c73-948f-644a-1b47-aa25b44f5b26/mza_13869271708769862724.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/remain-mobilized-feat-ezra-levin/id1473747182?i=1000807344009"
-      },
-      {
-        "artistName": "Dan Hanzus & Marc Sessler",
-        "id": "1000807391575",
-        "name": "NFL Week 14 Sunday Recap of EVERY Game!",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d8/3d/18/d83d18fd-6a90-0de1-a3e1-265a7bb5c323/mza_3493414999830475391.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/nfl-week-14-sunday-recap-of-every-game/id1761190671?i=1000807391575"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807396978",
-        "name": "Mistaken Identity - Joel Osteen",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/f8/5a/68f85a00-06d4-fd90-7626-5161abbe0790/mza_11350406751783730444.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1314",
-            "name": "Religion & Spirituality",
-            "url": "https://itunes.apple.com/us/genre/id1314"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/mistaken-identity-joel-osteen/id137254859?i=1000807396978"
-      },
-      {
-        "artistName": "The Pour Over",
-        "id": "1000807382161",
-        "name": "Shutdown Averted, Mosque Shooting, Explosion in Serbia, & More",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2d/f5/47/2df5475c-1b1e-0aba-e6a7-1d88a0fdf361/mza_5983547750894908296.png/100x100bb.png",
-        "genres": [
-          {
-            "name": "Daily News"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/shutdown-averted-mosque-shooting-explosion-in-serbia-more/id1583657464?i=1000807382161"
-      },
-      {
-        "artistName": "iHeartPodcasts and The Volume",
-        "id": "1000807354413",
-        "name": "Reaction to Chiefs-Bengals, Rams-49ers, Giants-Seahawks, Broncos-Jets, Shedeur | Colin Cowherd NFL",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9f/75/3f/9f753fb6-9f36-5825-6ac5-2d282321f459/mza_2147498411038015596.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Football"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/reaction-to-chiefs-bengals-rams-49ers-giants-seahawks/id1042368254?i=1000807354413"
-      },
-      {
-        "artistName": "iHeartPodcasts",
-        "id": "1000807113869",
-        "name": "Selects: How the Voyager Golden Records Work",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/selects-how-the-voyager-golden-records-work/id278981407?i=1000807113869"
-      },
-      {
-        "artistName": "Greg Sargent",
-        "id": "1000807399583",
-        "name": "Trump Humiliated by Fresh Hegseth Fiasco as Damning New Leaks Hit",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/33/68/153368d3-f069-3ee2-e7b7-19f63ce5cbb6/mza_14148120892209222282.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/trump-humiliated-by-fresh-hegseth-fiasco-as-damning/id1728152109?i=1000807399583"
-      },
-      {
-        "artistName": "Audible Original",
-        "id": "1000807291796",
-        "name": "The Death of Pravin Varughese",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/1c/a5/391ca518-c5e3-8d7d-82d0-bd81e7797991/mza_18277870937113959359.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/the-death-of-pravin-varughese/id541481026?i=1000807291796"
-      },
-      {
-        "artistName": "Casefile Presents",
-        "id": "1000805841779",
-        "name": "Case 360: Lieth Von Stein",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f8/26/fa/f826fa3a-d2b2-905c-3974-4cf6116ac719/mza_17303969989650425888.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/case-360-lieth-von-stein/id998568017?i=1000805841779"
-      },
-      {
-        "artistName": "Esther Perel Global Media",
-        "id": "1000806587148",
-        "name": "Is It Okay To Ghost My Family?",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b1/61/e3/b161e3cc-b5d5-5192-cd68-f75606c72b0c/mza_9370779506800887009.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/is-it-okay-to-ghost-my-family/id1237931798?i=1000806587148"
-      },
-      {
-        "artistName": "Heather Cox Richardson",
-        "id": "1000807324893",
-        "name": "Veto Corleone",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/b3/22/42b32298-6258-b75c-a50b-4a561ea4ec05/mza_11644988035614298754.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "Politics"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/veto-corleone/id1730358737?i=1000807324893"
-      },
-      {
-        "artistName": "Nicolle Wallace, Michael Lewis",
-        "id": "1000807035378",
-        "name": "Michael Lewis Found the Secret Rebels in the Deep State",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/7c/28/237c28fd-5c65-4146-7b74-c9b2f074d6d5/mza_17510091494602770126.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/michael-lewis-found-the-secret-rebels-in-the-deep-state/id1817225413?i=1000807035378"
-      },
-      {
-        "artistName": "LUNASHARK®⁠",
-        "id": "1000807400433",
-        "name": "Weldon Boyd's Polygraph & the Court of Public Opinion",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/b3/93/e5b3933b-fff4-117d-ebc3-7a95e59a2273/mza_3982850579709797340.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1488",
-            "name": "True Crime",
-            "url": "https://itunes.apple.com/us/genre/id1488"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/weldon-boyds-polygraph-the-court-of-public-opinion/id1573560247?i=1000807400433"
-      },
-      {
-        "artistName": "Dear Media",
-        "id": "1000807366414",
-        "name": "Sex in 2026: The Best, Hottest, Worst, and Weirdest",
-        "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/66/a1/2c/66a12c85-414b-b646-4839-3f154c369ce9/mza_7567252250146147615.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "Comedy",
-            "url": "https://itunes.apple.com/us/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/sex-in-2026-the-best-hottest-worst-and-weirdest/id1348777092?i=1000807366414"
-      },
-      {
         "artistName": "Stephanie Soo",
-        "id": "1000807282067",
-        "name": "Woman Had “Tonsil Activity” With Bachelor Clayton Echard, Then Miraculously Pregnant With Twins",
+        "id": "1000808539515",
+        "name": "“Date Me or I WON’T Terminate”: Multiple Men, Same Twin-Pregnancy Story",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/8f/fa/138ffad5-1aee-a955-b73b-6aea47b55197/mza_13457757566766616901.jpg/100x100bb.png",
@@ -1289,59 +383,42 @@
             "url": "https://itunes.apple.com/us/genre/id1488"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/woman-had-tonsil-activity-with-bachelor-clayton-echard/id1517954480?i=1000807282067"
+        "url": "https://podcasts.apple.com/us/podcast/date-me-or-i-wont-terminate-multiple-men-same-twin/id1517954480?i=1000808539515"
       },
       {
-        "artistName": "New York Times Opinion",
-        "id": "1000806534924",
-        "name": "Barack Obama’s Advice to the Incoming Democrats",
+        "artistName": "NBC News",
+        "id": "1000808528228",
+        "name": "Dec. 20 – Sen. Tim Scott, Sen. Tina Smith and Rep. Thomas Massie",
         "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/ca/35/9dca35d8-e7d2-7e4f-63b5-c2ff4973a3f5/mza_16891544429738729361.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/d7/30/e5d73024-45ae-7def-dca3-a2ab28a35a70/mza_8536430571826965078.jpg/100x100bb.png",
         "genres": [
           {
-            "genreId": "1324",
-            "name": "Society & Culture",
-            "url": "https://itunes.apple.com/us/genre/id1324"
+            "name": "News Commentary"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/barack-obamas-advice-to-the-incoming-democrats/id1548604447?i=1000806534924"
+        "url": "https://podcasts.apple.com/us/podcast/dec-20-sen-tim-scott-sen-tina-smith-and-rep-thomas-massie/id74840240?i=1000808528228"
       },
       {
         "artistName": "Pod Save America",
-        "id": "1000806893909",
-        "name": "Ossoff or OssON?",
+        "id": "1000808152750",
+        "name": "Trump on an (Epstein) Island",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/53/c5/a3/53c5a3d5-de17-59da-7853-76beec62449b/mza_5373599213495880417.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/12/68/ef1268c8-fd69-52ed-2334-63e197bbca52/mza_7607043433578098761.jpg/100x100bb.png",
         "genres": [
           {
             "name": "Politics"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/ossoff-or-osson/id1192761536?i=1000806893909"
+        "url": "https://podcasts.apple.com/us/podcast/trump-on-an-epstein-island/id1192761536?i=1000808152750"
       },
       {
-        "artistName": "NPR",
-        "id": "1000807015657",
-        "name": "Does it cost more to be buried next to grandma?",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e7/a7/ae/e7a7aeb4-ac9a-a2d3-af22-56668ad52f20/mza_582603303046231587.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1321",
-            "name": "Business",
-            "url": "https://itunes.apple.com/us/genre/id1321"
-          }
-        ],
-        "url": "https://podcasts.apple.com/us/podcast/does-it-cost-more-to-be-buried-next-to-grandma/id1320118593?i=1000807015657"
-      },
-      {
-        "artistName": "Bill Maher",
-        "id": "1000807388264",
-        "name": "Kid Rock Returns | Club Random with Bill Maher",
+        "artistName": "Joe Rogan",
+        "id": "1000808080299",
+        "name": "#2598 - Dave Smith",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/43/f6/9e43f6f6-244d-b4b5-9602-52a2e185609d/mza_12776491051223010612.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/08/76/620876df-a73b-33f2-9b55-73a7aa3edf83/mza_10810202089329760846.jpg/100x100bb.png",
         "genres": [
           {
             "genreId": "1303",
@@ -1349,26 +426,452 @@
             "url": "https://itunes.apple.com/us/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/kid-rock-returns-club-random-with-bill-maher/id1613459129?i=1000807388264"
+        "url": "https://podcasts.apple.com/us/podcast/2598-dave-smith/id360084272?i=1000808080299"
       },
       {
-        "artistName": "Vox",
-        "id": "1000807261601",
-        "name": "Broke but still buying stuff",
+        "artistName": "NPR",
+        "id": "1000808332992",
+        "name": "Beware: the skincare sales trap",
         "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/d5/04/cdd5045d-8ea6-82cb-bf77-667057ecd001/mza_299353143934074532.png/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/7b/3c/047b3c21-0345-217c-a030-d137a65b01be/mza_6127373772895486708.jpg/100x100bb.png",
         "genres": [
           {
-            "name": "Daily News"
+            "genreId": "1321",
+            "name": "Business",
+            "url": "https://itunes.apple.com/us/genre/id1321"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/broke-but-still-buying-stuff/id1346207297?i=1000807261601"
+        "url": "https://podcasts.apple.com/us/podcast/beware-the-skincare-sales-trap/id290783428?i=1000808332992"
+      },
+      {
+        "artistName": "Blank Check Productions",
+        "id": "1000808475583",
+        "name": "Ray Gunn",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/f6/05/3ef6051c-ecc1-7231-b082-8d72592709eb/mza_6653236868738659194.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Film Reviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/ray-gunn/id981330533?i=1000808475583"
+      },
+      {
+        "artistName": "MSW Media",
+        "id": "1000808499608",
+        "name": "EFTA2",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/d5/22/3ed522b6-cbf4-1152-bd00-5040181be584/mza_1700756629205123162.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/efta2/id1317481380?i=1000808499608"
+      },
+      {
+        "artistName": "Matt McCusker & Shane Gillis",
+        "id": "1000808222253",
+        "name": "Ep 650 - Kitty Flip",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fa/b5/66/fab56692-7e81-cc26-c781-75b47c8d92d3/mza_7469845485865207311.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comedy Interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/ep-650-kitty-flip/id1177068388?i=1000808222253"
+      },
+      {
+        "artistName": "The Lonely Island & Seth Meyers",
+        "id": "1000808407671",
+        "name": "Listener Q&A Episode 16",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/9a/19/a49a1945-d52b-4f28-9ced-f9447b3f3ac0/mza_10728121607275949694.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/listener-q-a-episode-16/id1738121304?i=1000808407671"
+      },
+      {
+        "artistName": "CBS Sports, College Football, Football, CFB, College Football Picks",
+        "id": "1000808484406",
+        "name": "CFP INSTANT REACTION: Texas Tech-Miami | Iowa-Tennessee | Boise State-Texas | Quarterfinal Previews!",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/25/b3/23/25b323ba-11ba-2aef-4621-81b73d19d395/mza_13090261746720691826.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/cfp-instant-reaction-texas-tech-miami-iowa-tennessee/id1257913963?i=1000808484406"
+      },
+      {
+        "artistName": "The Bulwark",
+        "id": "1000808539259",
+        "name": "The Epstein Cover-Up Runs Deeper Than We Imagined (w/ Lauren Hersh) | Bulwark on Sunday",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/45/d3/3c45d370-be2e-2324-9c77-ffab1b7d6a8c/mza_5731835704910824301.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-epstein-cover-up-runs-deeper-than-we-imagined-w/id1794450472?i=1000808539259"
+      },
+      {
+        "artistName": "Audible Original",
+        "id": "1000808542487",
+        "name": "The Devil Made Me Do It",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/1c/a5/391ca518-c5e3-8d7d-82d0-bd81e7797991/mza_18277870937113959359.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-devil-made-me-do-it/id541481026?i=1000808542487"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000808149132",
+        "name": "‘Avengers: Doomsday’ Instant Reactions! | The Midnight Boys",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/10/49/c7/1049c7d8-c5ec-d571-bd5b-00cf8775e507/mza_6389917686569273271.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1309",
+            "name": "TV & Film",
+            "url": "https://itunes.apple.com/us/genre/id1309"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/avengers-doomsday-instant-reactions-the-midnight-boys/id1558211702?i=1000808149132"
+      },
+      {
+        "artistName": "Tucker Carlson Network",
+        "id": "1000808265129",
+        "name": "John McEntee on 2028, the Moment He Knew Trump Was Captured, and the Radicalization of Gen Z",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/89/36/ad89361b-22a0-b93a-ba42-8a494a531310/mza_1552471929345630894.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "News Commentary"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/john-mcentee-on-2028-the-moment-he-knew-trump-was/id1719657632?i=1000808265129"
+      },
+      {
+        "artistName": "Hysteria",
+        "id": "1000808489467",
+        "name": "This F*cking Guy: It Gets Worse",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/02/4e/e1024ef0-de01-2d00-54e3-8d35e5decefb/mza_8256259565842190355.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/this-f-cking-guy-it-gets-worse/id1399025196?i=1000808489467"
+      },
+      {
+        "artistName": "Dear Media",
+        "id": "1000808251490",
+        "name": "The 2026 Season Comes To An End: Friday, December 18th, 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/3d/5e/4e3d5eb1-5b47-8723-f3c0-8ecf7e25d198/mza_14233415616171199300.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-2026-season-comes-to-an-end-friday-december-18th-2026/id1368081567?i=1000808251490"
+      },
+      {
+        "artistName": "Jennifer Welch & Angie Sullivan",
+        "id": "1000808536417",
+        "name": "Hasan Piker Honeypots Who for America?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d2/03/97/d20397e5-d81c-5c77-af62-d28b4788d5d8/mza_17145417274727436068.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/hasan-piker-honeypots-who-for-america/id1761444284?i=1000808536417"
+      },
+      {
+        "artistName": "New York Magazine",
+        "id": "1000808206317",
+        "name": "Lutnick’s Senate Grilling, Trump’s Epstein Veto, and OpenAI’s Skydive Launch",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/22/39/1322397a-976e-3c8f-7764-91cc38d0dd70/mza_12130189257448841692.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "News Commentary"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/lutnicks-senate-grilling-trumps-epstein-veto-and/id1073226719?i=1000808206317"
+      },
+      {
+        "artistName": "Shawn Ryan",
+        "id": "1000808021886",
+        "name": "The Book of Exodus",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d0/b3/2d/d0b32d7f-ab2d-5791-83b0-854f698a9184/mza_13561258173056659752.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Philosophy"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-book-of-exodus/id1492492083?i=1000808021886"
+      },
+      {
+        "artistName": "ABC News",
+        "id": "1000808543374",
+        "name": "Full Episode: Sunday, December 20, 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/00/6c/6f006ca7-88e6-806c-1409-88ab164c3e9f/mza_3801139872398750885.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/full-episode-sunday-december-20-2026/id91959525?i=1000808543374"
+      },
+      {
+        "artistName": "This American Life",
+        "id": "1000808444847",
+        "name": "There’s a Word for That",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/93/59/549359bd-9b18-4cc3-b44d-e8be17720569/mza_9804561059484105251.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/theres-a-word-for-that/id201671138?i=1000808444847"
+      },
+      {
+        "artistName": "Goalhanger",
+        "id": "1000806160411",
+        "name": "Dickens: How He Became Britain’s Greatest Writer (Part 1)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/07/21/27072197-6240-a8ca-b82c-d33f5b039dc4/mza_1092203441186686598.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "History",
+            "url": "https://itunes.apple.com/us/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/dickens-how-he-became-britains-greatest-writer-part-1/id1537788786?i=1000806160411"
+      },
+      {
+        "artistName": "Barstool Sports",
+        "id": "1000808153859",
+        "name": "Spittin' Chiclets Episode 693: Featuring Dave Ellett",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/ee/de/bfeedeee-11a2-6eda-c42b-e2d2abf631fd/mza_18403270500742374126.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Hockey"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/spittin-chiclets-episode-693-featuring-dave-ellett/id1112425552?i=1000808153859"
+      },
+      {
+        "artistName": "Reach Freaks",
+        "id": "1000808318455",
+        "name": "Down by the Bay",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5b/fd/f4/5bfdf401-8f5f-1428-76e9-04ce07c9bc81/mza_15369096001993390657.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/down-by-the-bay/id1407577718?i=1000808318455"
+      },
+      {
+        "artistName": "Lex Fridman",
+        "id": "1000808571920",
+        "name": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "Technology",
+            "url": "https://itunes.apple.com/us/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920"
+      },
+      {
+        "artistName": "CBS News",
+        "id": "1000808536754",
+        "name": "Sen. John Kennedy, Sen. Bernie Sanders, Gov. Abigail Spanberger",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/72/89/17728934-9b72-d8bf-262c-6b73a9740217/mza_18296933503023278315.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/sen-john-kennedy-sen-bernie-sanders-gov-abigail-spanberger/id78911087?i=1000808536754"
+      },
+      {
+        "artistName": "Armchair Umbrella",
+        "id": "1000808184334",
+        "name": "Holiday Spectacular Live 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/63/9e/89/639e89a8-3ea0-69aa-1172-4d16f5fd47cc/mza_321550801986929545.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/holiday-spectacular-live-2026/id1345682353?i=1000808184334"
+      },
+      {
+        "artistName": "Barstool Sports",
+        "id": "1000808484461",
+        "name": "COLLEGE FOOTBALL PLAYOFF ROUND 1 INSTANT REACTION | The BFW Show 12.19.26",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/98/f2/3798f205-1638-f2bb-b7be-99a4346637a2/mza_16903719543958962168.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/college-football-playoff-round-1-instant-reaction-the/id1375714621?i=1000808484461"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000808508680",
+        "name": "‘Fellowship of the Ring’ Revisited Episode 9: Boromir with Jason Mantzoukas | Fellowship of the Pod",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/b3/0c/6ab30c65-f7d1-2c27-c7d7-e2593b488867/mza_10030010447097995203.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1309",
+            "name": "TV & Film",
+            "url": "https://itunes.apple.com/us/genre/id1309"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/fellowship-of-the-ring-revisited-episode-9-boromir/id1703286315?i=1000808508680"
+      },
+      {
+        "artistName": "Ascension",
+        "id": "1000808491593",
+        "name": "Day 354: Partakers of the Divine Nature (2026)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ca/87/e0/ca87e07d-9d97-a433-1dc9-55dcfbd54f17/mza_9875864189557480350.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Christianity"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/day-354-partakers-of-the-divine-nature-2026/id1539568321?i=1000808491593"
+      },
+      {
+        "artistName": "The Bulwark",
+        "id": "1000808582006",
+        "name": "JD Vance Loses His Cool After Being Heckled at TPUSA Event",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/45/d3/3c45d370-be2e-2324-9c77-ffab1b7d6a8c/mza_5731835704910824301.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/jd-vance-loses-his-cool-after-being-heckled-at-tpusa-event/id1794450472?i=1000808582006"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000808484365",
+        "name": "CFP Round 1 Live Reactions: Will Miami Finish the Job This Year?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/58/17/4b/58174b14-bc2b-e7a2-13f8-a88172de0c8d/mza_11158341495058283134.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/cfp-round-1-live-reactions-will-miami-finish-the-job/id1833095499?i=1000808484365"
+      },
+      {
+        "artistName": "iHeartPodcasts and Sports Talk 790 (WKRD-AM)",
+        "id": "1000808454656",
+        "name": "KSR Postgame UK MBB vs North Carolina 12/19/26",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1545",
+            "name": "Sports",
+            "url": "https://itunes.apple.com/us/genre/id1545"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/ksr-postgame-uk-mbb-vs-north-carolina-12-19-26/id1251078708?i=1000808454656"
+      },
+      {
+        "artistName": "iHeartPodcasts",
+        "id": "1000808374964",
+        "name": "Selects: Sand Dunes: They Are What You Think They Are",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/82/91/aa82912f-23ee-6f6a-583c-a4e993164d0e/mza_12111158076643383507.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/selects-sand-dunes-they-are-what-you-think-they-are/id278981407?i=1000808374964"
       },
       {
         "artistName": "Smosh",
-        "id": "1000807162402",
-        "name": "Wholesome Holidays | Reading Reddit Stories",
+        "id": "1000808425085",
+        "name": "Live From London (Night 2) | Reading Reddit Stories",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/21/ce/d421ce58-1ee8-2912-f80e-a1515a9f50b4/mza_12481147650872197567.jpg/100x100bb.png",
@@ -1379,15 +882,30 @@
             "url": "https://itunes.apple.com/us/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/wholesome-holidays-reading-reddit-stories/id1697425543?i=1000807162402"
+        "url": "https://podcasts.apple.com/us/podcast/live-from-london-night-2-reading-reddit-stories/id1697425543?i=1000808425085"
       },
       {
-        "artistName": "Earwolf",
-        "id": "1000807383926",
-        "name": "2026 Holiday Spectacular",
+        "artistName": "MeidasTouch Network",
+        "id": "1000808548355",
+        "name": "Trump Faces Disaster Sunday",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/b6/da/7fb6da8d-a7fb-f96d-a487-9931868e977b/mza_3510139565433042689.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/trump-faces-disaster-sunday/id1510240831?i=1000808548355"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000807623943",
+        "name": "Jason Momoa",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0b/ca/6e/0bca6ee0-0b2b-5df7-edee-4d9d1b2d4e8a/mza_10749952114435066299.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/94/bb/2b94bb6e-44f1-9d57-7748-b7456072806d/mza_1064202164981856225.jpg/100x100bb.png",
         "genres": [
           {
             "genreId": "1303",
@@ -1395,43 +913,392 @@
             "url": "https://itunes.apple.com/us/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/2026-holiday-spectacular/id316045799?i=1000807383926"
+        "url": "https://podcasts.apple.com/us/podcast/jason-momoa/id1795483480?i=1000807623943"
+      },
+      {
+        "artistName": "Christine Schiefer, Em Schulz | Para Pods",
+        "id": "1000808489748",
+        "name": "E511 Ghost Love Squares and a Jazz Rusical (featuring Guest Host Catie Osborn)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f0/59/c5/f059c5e5-c781-8130-8e8f-38e4ba13aec4/mza_16257303392045140320.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/e511-ghost-love-squares-and-a-jazz-rusical/id1204570053?i=1000808489748"
+      },
+      {
+        "artistName": "TRIGGERnometry",
+        "id": "1000808430006",
+        "name": "The Psychological Trick That Explains the Modern Left - Sarah Haider",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/15/72/c4/1572c4aa-0a61-4fab-ff39-688354ad5931/mza_13587565036420406085.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-psychological-trick-that-explains-the-modern/id1375568988?i=1000808430006"
+      },
+      {
+        "artistName": "FOX Sports",
+        "id": "1000808499789",
+        "name": "Playoff Reaction: Tech’s Collapse vs Miami, Iowa Stuns Tennessee, BYU beats Indiana & Texas Rolls",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/67/d2/3967d204-472e-86aa-88b1-91e13f164fec/mza_4000989458603275642.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/playoff-reaction-techs-collapse-vs-miami-iowa-stuns/id1037085984?i=1000808499789"
+      },
+      {
+        "artistName": "Hank Smith & John Bytheway",
+        "id": "1000807850935",
+        "name": "Christmas • Lisa Valentine Clark • Dec 21–27 • Come, Follow Me 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/df/06/bfdf060c-658c-0e73-1867-2d539548c53b/mza_17086918246626404581.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Christianity"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/christmas-lisa-valentine-clark-dec-21-27-come-follow-me-2026/id1545433056?i=1000807850935"
+      },
+      {
+        "artistName": "James Pietragallo, Jimmie Whisman",
+        "id": "1000808330869",
+        "name": "The Christmas Eve Killings - New Bloomfield, Missouri",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/84/f4/2484f48c-4321-ef18-10ef-ac164cc80272/mza_5585431776803613938.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-christmas-eve-killings-new-bloomfield-missouri/id1194755213?i=1000808330869"
+      },
+      {
+        "artistName": "Ash Kelley & Alaina Urquhart",
+        "id": "1000807949023",
+        "name": "The Yuba County Five",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-yuba-county-five/id1379959217?i=1000807949023"
+      },
+      {
+        "artistName": "Ramsey Network",
+        "id": "1000808206264",
+        "name": "The Annual Giving Show: Sharing Stories of Radical Generosity",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/04/ef/72/04ef72eb-2b76-f68c-d7b1-fb30a83fd0b8/mza_82144129399121594.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Investing"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-annual-giving-show-sharing-stories-of/id77001367?i=1000808206264"
+      },
+      {
+        "artistName": "NPR",
+        "id": "1000808579199",
+        "name": "A surge of productivity in the Senate, as unified Republican control ends",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/27/d4/4e27d469-45b1-7d33-6e42-aade2b8440f4/mza_10190664327296559711.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Daily News"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/a-surge-of-productivity-in-the-senate/id1503226625?i=1000808579199"
+      },
+      {
+        "artistName": "The Ringer",
+        "id": "1000808489279",
+        "name": "CFP First-Round Instant Reactions: Miami’s 2OT Thriller, Iowa’s Upset, and Quarterfinals Preview",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/04/d0/c104d02e-04c9-9447-ef9a-fd8548f8c258/mza_9131476693886711215.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/cfp-first-round-instant-reactions-miamis-2ot-thriller/id1775492884?i=1000808489279"
+      },
+      {
+        "artistName": "The Bulwark",
+        "id": "1000808303075",
+        "name": "Jon Favreau: Are They the Epstein Files or the Trump Files?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/4f/85/934f8542-7a14-cf77-7d0e-63604579de3c/mza_4576536635025194283.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politics"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/jon-favreau-are-they-the-epstein-files-or-the-trump-files/id1447684472?i=1000808303075"
+      },
+      {
+        "artistName": "Goalhanger",
+        "id": "1000805498386",
+        "name": "Watergate: Nixon’s Downfall (Part 4)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/40/73/47/4073470d-f40d-388e-88c1-8cf19809890e/mza_16126595269677467504.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "History",
+            "url": "https://itunes.apple.com/us/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/watergate-nixons-downfall-part-4/id1537788786?i=1000805498386"
+      },
+      {
+        "artistName": "NBC News",
+        "id": "1000807461959",
+        "name": "The Watch",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-watch/id1464919521?i=1000807461959"
+      },
+      {
+        "artistName": "SiriusXM & Day Zero Productions",
+        "id": "1000807916276",
+        "name": "Abdul El-Sayed: Giving You a Fair Life",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5e/66/c2/5e66c26a-9b53-3801-7c6b-040b88b82619/mza_1272792653532625285.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/abdul-el-sayed-giving-you-a-fair-life/id1710609544?i=1000807916276"
+      },
+      {
+        "artistName": "The Athletic",
+        "id": "1000808545183",
+        "name": "CFP First Round Recap: BYU Beats Indiana, Iowa Stuns Tennessee & Miami Survives in 2OT",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/01/15/35/011535ac-7e1a-b378-5370-2e25204e47d3/mza_14369146882813708994.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/cfp-first-round-recap-byu-beats-indiana-iowa-stuns/id884362991?i=1000808545183"
+      },
+      {
+        "artistName": "Sony Music Entertainment",
+        "id": "1000806640442",
+        "name": "Christmas Werewolves & Santa’s Cannibal Helper, Father Whipper - Episode 404",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/07/ee/7707ee37-5a35-63a9-f5c2-1f6c8df90300/mza_3178827590310487665.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/christmas-werewolves-santas-cannibal-helper-father/id1271249164?i=1000806640442"
+      },
+      {
+        "artistName": "Andy Staples, Steven Godfrey, Ross Dellenger",
+        "id": "1000808556326",
+        "name": "CFP Rd 1 madness: Texas Tech-Miami stunner + PCSA passes: What changes now?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/3f/cb/a43fcb98-4512-bf99-b9d2-da2625fb258f/mza_12170522148473994824.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/cfp-rd-1-madness-texas-tech-miami-stunner-pcsa-passes/id1423417914?i=1000808556326"
+      },
+      {
+        "artistName": "Arcadian Vanguard",
+        "id": "1000808344269",
+        "name": "Episode 474: Jim Reviews Wrestlepalooza & The Cena Classic",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/15/02/511502f0-a3d7-6681-7b68-72bc9d17b71f/mza_5924435851671233954.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Wrestling"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/episode-474-jim-reviews-wrestlepalooza-the-cena-classic/id1208276423?i=1000808344269"
       },
       {
         "artistName": "Vox Media Podcast Network",
-        "id": "1000807395978",
-        "name": "Mental Health, Money and Relationships 101 + How to Recover From Getting Fired",
+        "id": "1000808067188",
+        "name": "Seal on the Sofa, Monkey in the Pawn Shop, and the Laughing Llamas",
         "kind": "podcast-episodes",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/0e/06/fe0e0697-b482-503e-06c4-2ad3e81acb49/mza_1291531747108337154.png/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/80/e9/cd80e981-0e59-11ba-171e-a7c1cfac15b9/mza_6185761825256568095.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/seal-on-the-sofa-monkey-in-the-pawn-shop/id809264944?i=1000808067188"
+      },
+      {
+        "artistName": "NPR",
+        "id": "1000807717527",
+        "name": "Mike Schur on the economics of TV comedy",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/bf/66/b3bf662c-322f-a745-e605-25b3a5f2600b/mza_203070332920209383.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "Business",
+            "url": "https://itunes.apple.com/us/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/mike-schur-on-the-economics-of-tv-comedy/id1320118593?i=1000807717527"
+      },
+      {
+        "artistName": "Annie Elise",
+        "id": "1000807534164",
+        "name": "460: 16 Kids Locked in a 12x12 Room for 4 Years & Their Mom Was Married at 15 Years Old | The Siders Family",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/74/72/10747221-1ebc-34fb-67ab-da069688459b/mza_7421540645830526750.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/460-16-kids-locked-in-a-12x12-room-for-4-years/id1519456164?i=1000807534164"
+      },
+      {
+        "artistName": "PJ Vogt",
+        "id": "1000808140800",
+        "name": "Everything’s more expensive. Why’s cocaine getting cheaper (and purer)?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/5b/62/905b6220-b426-6e2d-b97c-9f0a16ed31c4/mza_1372109499010593679.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "Technology",
+            "url": "https://itunes.apple.com/us/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/everythings-more-expensive-whys-cocaine-getting-cheaper/id1614253637?i=1000808140800"
+      },
+      {
+        "artistName": "声动活泼",
+        "id": "1000808574685",
+        "name": "从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png",
         "genres": [
           {
             "name": "Entrepreneurship"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/mental-health-money-and-relationships-101-how-to/id1498802610?i=1000807395978"
+        "url": "https://podcasts.apple.com/us/podcast/%E4%BB%8E%E6%B7%98%E5%AE%9D%E8%B5%B7%E5%AE%B6%E7%9A%84-twoi-%E6%80%8E%E4%B9%88%E5%B0%B1%E6%88%90%E4%B8%BA%E4%BA%86-%E5%A5%B3%E8%A3%85%E7%95%8C%E7%9A%84%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9/id1573189055?i=1000808574685"
       },
       {
-        "artistName": "Reporter & The Spy",
-        "id": "1000807337980",
-        "name": "Kash Patel Just Handed Russian Intelligence a Gift",
+        "artistName": "Vox",
+        "id": "1000808516069",
+        "name": "The newest AI panic",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/25/95/90/2595908f-1af1-e6d1-78b9-49cdde312c4c/mza_12873514106817431106.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/the-newest-ai-panic/id1042433083?i=1000808516069"
+      },
+      {
+        "artistName": "Ash Kelley & Alaina Urquhart",
+        "id": "1000807566590",
+        "name": "Leopold and Loeb: The Murder of Bobby Franks",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2b/84/38/2b84381b-04d9-a0e2-ee54-e4effe87b51c/mza_15765089851511759314.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "True Crime",
+            "url": "https://itunes.apple.com/us/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/leopold-and-loeb-the-murder-of-bobby-franks/id1379959217?i=1000807566590"
+      },
+      {
+        "artistName": "brooke gladstone, micah loewinger, ben terris, bob woodward",
+        "id": "1000808325115",
+        "name": "Deck the Halls… With Democratic Oversight Committees",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b7/30/1b/b7301b6d-cc1a-d128-1e41-aa01f7013dab/mza_7852256717006814764.jpg/100x100bb.png",
         "genres": [
           {
             "name": "Politics"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/kash-patel-just-handed-russian-intelligence-a-gift/id6831815263?i=1000807337980"
+        "url": "https://podcasts.apple.com/us/podcast/deck-the-halls-with-democratic-oversight-committees/id73330715?i=1000808325115"
       },
       {
-        "artistName": "Kevin Ryan & H. Foley",
-        "id": "1000807367435",
-        "name": "AYG BEST OF 2026!",
+        "artistName": "SiriusXM",
+        "id": "1000808265130",
+        "name": "Justin Timberlake's SHOCKING Abuse Reveal, Meryl Streep's Terrible \"Narnia\" Voice, and an \"Elf on the Shelf\" Murder Mystery, with Doug Brunt  |  Ep. 1463",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/c9/0c/93c90ccf-9dfb-f19a-caa1-ef4369a482de/mza_9056668377903699815.jpeg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3e/9f/c1/3e9fc13c-8030-b57e-f29e-0f14dc8db10d/mza_602213930944272333.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "News Commentary"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/justin-timberlakes-shocking-abuse-reveal-meryl-streeps/id1532976305?i=1000808265130"
+      },
+      {
+        "artistName": "The Read",
+        "id": "1000808085981",
+        "name": "Your Ocean Eyes",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ca/fc/49/cafc492d-7579-d240-bca0-35ed80a80304/mza_17985283270930714759.jpg/100x100bb.png",
         "genres": [
           {
             "genreId": "1303",
@@ -1439,35 +1306,195 @@
             "url": "https://itunes.apple.com/us/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/ayg-best-of-2026/id1499140700?i=1000807367435"
+        "url": "https://podcasts.apple.com/us/podcast/your-ocean-eyes/id619369512?i=1000808085981"
       },
       {
-        "artistName": "Studio71",
-        "id": "1000807388571",
-        "name": "Pop Culture Roundup w/ Sophie Ross + What To Watch This Week + Timberlake",
+        "artistName": "Charlamange Tha God and Andrew Schulz",
+        "id": "1000808319672",
+        "name": "The Nanny Diaries",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/65/07/6b65078c-51de-9b88-3c10-1f2b4c84bc63/mza_16721038761863795395.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/0e/c2/0f0ec251-14a1-b5f8-ca0e-7d063afdb3b3/mza_2943727101095172226.jpg/100x100bb.png",
         "genres": [
           {
-            "name": "TV Reviews"
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/pop-culture-roundup-w-sophie-ross-what-to-watch-this/id1482820355?i=1000807388571"
+        "url": "https://podcasts.apple.com/us/podcast/the-nanny-diaries/id862717788?i=1000808319672"
       },
       {
-        "artistName": "The Necessary Conversation",
-        "id": "1000807323907",
-        "name": "TikTok Thief",
+        "artistName": "Creative Reason Media",
+        "id": "1000808477486",
+        "name": "NoSleep Podcast S25E17 - Christmas 2026",
         "kind": "podcast-episodes",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/fd/20/59fd20b8-3eb5-dbd0-fa30-5fe75d7d4b0c/mza_14526653217350232567.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1a/51/f4/1a51f451-19c9-4599-aee0-4612eab04f6f/mza_2734874405736125905.jpg/100x100bb.png",
         "genres": [
           {
-            "name": "Politics"
+            "name": "Science Fiction"
           }
         ],
-        "url": "https://podcasts.apple.com/us/podcast/tiktok-thief/id1640311112?i=1000807323907"
+        "url": "https://podcasts.apple.com/us/podcast/nosleep-podcast-s25e17-christmas-2026/id444083093?i=1000808477486"
+      },
+      {
+        "artistName": "Joe Rogan",
+        "id": "1000807886171",
+        "name": "#2597 - Timothy Alberino",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/97/bf/d897bfdd-73ea-6a4e-5c3e-02ab30707f2b/mza_8607972238001778397.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/2597-timothy-alberino/id360084272?i=1000807886171"
+      },
+      {
+        "artistName": "Chris Williamson",
+        "id": "1000808357144",
+        "name": "Ancient Rome, Christianity & Charles Dickens - Tom Holland - #1191",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bf/f5/ce/bff5ceb5-a524-0e15-e50b-b99fbc6c3504/mza_8704435944616135734.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/ancient-rome-christianity-charles-dickens-tom-holland/id1347973549?i=1000808357144"
+      },
+      {
+        "artistName": "Michael Hobbes & Peter Shamshiri",
+        "id": "1000808013697",
+        "name": "Malcolm Gladwell's \"The American Way of Killing\" Part 2: Cops",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/d3/48/e3d34893-d1ac-8840-cb95-f753773bc10f/mza_1644670244607841438.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/malcolm-gladwells-the-american-way-of-killing-part-2-cops/id1651876897?i=1000808013697"
+      },
+      {
+        "artistName": "New York Times Opinion",
+        "id": "1000808393905",
+        "name": "A Lame-Duck Trump Faces a Changing World",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2d/af/bf/2dafbf10-c118-d531-b43b-5c0e97878e29/mza_12716482502454917697.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/a-lame-duck-trump-faces-a-changing-world/id1762898126?i=1000808393905"
+      },
+      {
+        "artistName": "Lovett or Leave It",
+        "id": "1000807947547",
+        "name": "Spirit of 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/e1/9d/e2e19d9e-5afa-52df-8fa1-e2176aaa9053/mza_7915133879096276619.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/spirit-of-2026/id1216346463?i=1000807947547"
+      },
+      {
+        "artistName": "Playmaker",
+        "id": "1000808525573",
+        "name": "Miami Survives Texas Tech, Iowa stuns Tennnesse + Protect College Sports Act Passes | 12.20",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/e8/a2/14e8a2a4-dd3f-5294-8f4b-5cb1db0d01bc/mza_4858092094245518004.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1545",
+            "name": "Sports",
+            "url": "https://itunes.apple.com/us/genre/id1545"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/miami-survives-texas-tech-iowa-stuns-tennnesse-protect/id982639043?i=1000808525573"
+      },
+      {
+        "artistName": "The Daily Beast, Joanna Coles",
+        "id": "1000808472195",
+        "name": "Trump Can Get Away with Everything Except Epstein",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/db/74/f2db741b-1caf-a946-c259-18e408dfb7f1/mza_4176218165742367897.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/trump-can-get-away-with-everything-except-epstein/id1508202790?i=1000808472195"
+      },
+      {
+        "artistName": "The Daily Beast, Michael Wolff and Joanna Coles",
+        "id": "1000808471016",
+        "name": "Trump Can Get Away with Everything Except Epstein",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/04/41/e80441c5-5c4c-9835-002d-d36d17962b91/mza_5297630295055372770.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "News",
+            "url": "https://itunes.apple.com/us/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/trump-can-get-away-with-everything-except-epstein/id1767675909?i=1000808471016"
+      },
+      {
+        "artistName": "New York Times Opinion",
+        "id": "1000807832564",
+        "name": "Netanyahu Lost. Who Won?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/ca/35/9dca35d8-e7d2-7e4f-63b5-c2ff4973a3f5/mza_16891544429738729361.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Society & Culture",
+            "url": "https://itunes.apple.com/us/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/netanyahu-lost-who-won/id1548604447?i=1000807832564"
+      },
+      {
+        "artistName": "Big Money Players Network and iHeartPodcasts",
+        "id": "1000808214070",
+        "name": "\"GYARADOS ERA\" (w/ Matt + Bowen)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/fc/af/e0fcaf17-26fd-60cf-6df8-4d95687f919a/mza_6672762582725830568.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/us/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/us/podcast/gyarados-era-w-matt-bowen/id1092361338?i=1000808214070"
       }
     ]
   }

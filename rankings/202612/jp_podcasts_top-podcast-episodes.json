@@ -14,8 +14,1175 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "jp",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 14 Dec 2026 19:40:26 +0000",
+    "updated": "Mon, 21 Dec 2026 10:53:20 +0000",
     "results": [
+      {
+        "artistName": "ラジオ関西",
+        "id": "1000808401816",
+        "name": "#277　30代を一度も誰かのために生きてないバケモノ",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e6/c8/4f/e6c84f83-5158-21fd-a49c-147bcd355ff4/mza_10930069935772373244.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/277-30%E4%BB%A3%E3%82%92%E4%B8%80%E5%BA%A6%E3%82%82%E8%AA%B0%E3%81%8B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%AA%E3%81%84%E3%83%90%E3%82%B1%E3%83%A2%E3%83%8E/id1575465539?i=1000808401816"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808487029",
+        "name": "2026.12.20「祈りましょう」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/04/da/0104da6a-58e9-956d-c199-3733d9e010ad/mza_7573759602444866541.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1502",
+            "name": "レジャー",
+            "url": "https://itunes.apple.com/jp/genre/id1502"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/2026-12-20-%E7%A5%88%E3%82%8A%E3%81%BE%E3%81%97%E3%82%87%E3%81%86/id1647482386?i=1000808487029"
+      },
+      {
+        "artistName": "ラジオNIKKEI",
+        "id": "1000808565257",
+        "name": "12月21日（月）高市内閣支持率 2ポイント低下の58%、新築マンション計画の半数超が東京23区",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/f3/2d/6cf32dbf-7c87-f936-792b-5ccfac343864/mza_12698989723712464214.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E9%AB%98%E5%B8%82%E5%86%85%E9%96%A3%E6%94%AF%E6%8C%81%E7%8E%87-2%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E4%BD%8E%E4%B8%8B%E3%81%AE58-%E6%96%B0%E7%AF%89%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%88%E7%94%BB%E3%81%AE%E5%8D%8A%E6%95%B0%E8%B6%85%E3%81%8C%E6%9D%B1%E4%BA%AC23%E5%8C%BA/id1627014612?i=1000808565257"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808364435",
+        "name": "インターホンの履歴にいる謎の熟女",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/62/0b/69620b26-b9a4-d295-6bb6-b20c52cf95a0/mza_16303464997215541275.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%9B%E3%83%B3%E3%81%AE%E5%B1%A5%E6%AD%B4%E3%81%AB%E3%81%84%E3%82%8B%E8%AC%8E%E3%81%AE%E7%86%9F%E5%A5%B3/id1572229955?i=1000808364435"
+      },
+      {
+        "artistName": "ニッポン放送",
+        "id": "1000808581386",
+        "name": "2026年 12月21日（月）コメンテーター：秋田浩之",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/39/0d/ef/390deffa-7bee-4569-5724-183fcfce8ab2/mza_5728218722812153443.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "ニュース",
+            "url": "https://itunes.apple.com/jp/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B4-12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%BF%E3%83%BC-%E7%A7%8B%E7%94%B0%E6%B5%A9%E4%B9%8B/id1366187377?i=1000808581386"
+      },
+      {
+        "artistName": "COTEN inc.",
+        "id": "1000808562938",
+        "name": "【特別編】タブーから成長産業へ！軍事を変える防衛テックの現在【COTEN RADIO ピーター・ティール編9】",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d1/87/24/d18724d9-b127-6ce7-7509-5470452cd39d/mza_12852102549981234033.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "歴史",
+            "url": "https://itunes.apple.com/jp/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E7%B7%A8-%E3%82%BF%E3%83%96%E3%83%BC%E3%81%8B%E3%82%89%E6%88%90%E9%95%B7%E7%94%A3%E6%A5%AD%E3%81%B8-%E8%BB%8D%E4%BA%8B%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E9%98%B2%E8%A1%9B%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%8F%BE%E5%9C%A8-coten-radio-%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E7%B7%A89/id1450522865?i=1000808562938"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808375825",
+        "name": "◆293【本編】忍の仕事",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e2/80/f2/e280f2fc-fa68-dceb-ec4d-be61da1ff1f8/mza_18178435469536415384.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/293-%E6%9C%AC%E7%B7%A8-%E5%BF%8D%E3%81%AE%E4%BB%95%E4%BA%8B/id1567028358?i=1000808375825"
+      },
+      {
+        "artistName": "ラジオNIKKEI",
+        "id": "1000808566318",
+        "name": "12月21日（月）食品減税で浮くお金「貯蓄」25%、ENEOS パプアニューギニアでLNG開発",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/1c/7a/d91c7aae-d9ef-5c3a-b447-06c73d2e59a9/mza_17733967575770143662.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ビジネスニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E9%A3%9F%E5%93%81%E6%B8%9B%E7%A8%8E%E3%81%A7%E6%B5%AE%E3%81%8F%E3%81%8A%E9%87%91-%E8%B2%AF%E8%93%84-25-eneos-%E3%83%91%E3%83%97%E3%82%A2%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AE%E3%83%8B%E3%82%A2%E3%81%A7lng%E9%96%8B%E7%99%BA/id1542073848?i=1000808566318"
+      },
+      {
+        "artistName": "Chronicle",
+        "id": "1000808556998",
+        "name": "【12月21日】AIが促す世界の原発回帰 次世代炉SMR建設ラッシュの背景",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-ai%E3%81%8C%E4%BF%83%E3%81%99%E4%B8%96%E7%95%8C%E3%81%AE%E5%8E%9F%E7%99%BA%E5%9B%9E%E5%B8%B0-%E6%AC%A1%E4%B8%96%E4%BB%A3%E7%82%89smr%E5%BB%BA%E8%A8%AD%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AE%E8%83%8C%E6%99%AF/id1608666340?i=1000808556998"
+      },
+      {
+        "artistName": "BBC World Service",
+        "id": "1000808556871",
+        "name": "The Global Story: Why the US is betting on a controversial cancer test",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d1/f0/8a/d1f08a6e-5225-fab6-f129-496de0216489/mza_16101935992699629300.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/the-global-story-why-the-us-is-betting-on/id135067274?i=1000808556871"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808508233",
+        "name": "お見送り芸人しんいちとラランド・ニシダは褒められたい！",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e5/f2/ab/e5f2abe0-6581-9f95-be63-593dc20d36df/mza_5380424216754401396.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E8%A6%8B%E9%80%81%E3%82%8A%E8%8A%B8%E4%BA%BA%E3%81%97%E3%82%93%E3%81%84%E3%81%A1%E3%81%A8%E3%83%A9%E3%83%A9%E3%83%B3%E3%83%89-%E3%83%8B%E3%82%B7%E3%83%80%E3%81%AF%E8%A4%92%E3%82%81%E3%82%89%E3%82%8C%E3%81%9F%E3%81%84/id1616790646?i=1000808508233"
+      },
+      {
+        "artistName": "田中渓 / けんすう",
+        "id": "1000808547756",
+        "name": "「ランニングが続く仕組み」を朝5時半に集まって走った20人の前で話した【公開収録】",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/c8/34/a9c834eb-8be3-d198-376c-61ff1457f730/mza_10630730981758151080.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "キャリア"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%8C%E7%B6%9A%E3%81%8F%E4%BB%95%E7%B5%84%E3%81%BF-%E3%82%92%E6%9C%9D5%E6%99%82%E5%8D%8A%E3%81%AB%E9%9B%86%E3%81%BE%E3%81%A3%E3%81%A6%E8%B5%B0%E3%81%A3%E3%81%9F20%E4%BA%BA%E3%81%AE%E5%89%8D%E3%81%A7%E8%A9%B1%E3%81%97%E3%81%9F-%E5%85%AC%E9%96%8B%E5%8F%8E%E9%8C%B2/id1866434136?i=1000808547756"
+      },
+      {
+        "artistName": "お笑いラジオアプリGERA",
+        "id": "1000808507098",
+        "name": "#361 年末ベンチ豚仕事",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/3d/86/af3d8642-949b-f630-bc97-816b8f0495b8/mza_3593984030218248192.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/361-%E5%B9%B4%E6%9C%AB%E3%83%99%E3%83%B3%E3%83%81%E8%B1%9A%E4%BB%95%E4%BA%8B/id1729114614?i=1000808507098"
+      },
+      {
+        "artistName": "ＣＢＣラジオ",
+        "id": "1000808405809",
+        "name": "#115 （2026年12月12日放送分）真誠presents　大久保佳代子・森本しんたろうのどうぞご自由に　",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/2c/c9/be2cc98c-4d1a-7c96-c6e7-aeea26d6bae4/mza_9721287273311106164.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/115-2026%E5%B9%B412%E6%9C%8812%E6%97%A5%E6%94%BE%E9%80%81%E5%88%86-%E7%9C%9F%E8%AA%A0presents-%E5%A4%A7%E4%B9%85%E4%BF%9D%E4%BD%B3%E4%BB%A3%E5%AD%90-%E6%A3%AE%E6%9C%AC%E3%81%97%E3%82%93%E3%81%9F%E3%82%8D%E3%81%86%E3%81%AE%E3%81%A9%E3%81%86%E3%81%9E%E3%81%94%E8%87%AA%E7%94%B1%E3%81%AB/id1794070876?i=1000808405809"
+      },
+      {
+        "artistName": "ラジオ関西",
+        "id": "1000808400158",
+        "name": "#241　ウィークリー習慣のまさ",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/63/9d/d4/639dd4e7-2925-2d23-7c7b-9ba1ff4fbaed/mza_9612944039358440552.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/241-%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E7%BF%92%E6%85%A3%E3%81%AE%E3%81%BE%E3%81%95/id1603390424?i=1000808400158"
+      },
+      {
+        "artistName": "ニッポン放送",
+        "id": "1000808186653",
+        "name": "#46「ごめんなさい。私、東京03の角田さんじゃないんですよ」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6c/2a/1a/6c2a1aaf-5896-c19a-4a13-0362464e4af7/mza_8302803803855324951.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1301",
+            "name": "アート",
+            "url": "https://itunes.apple.com/jp/genre/id1301"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/46-%E3%81%94%E3%82%81%E3%82%93%E3%81%AA%E3%81%95%E3%81%84-%E7%A7%81-%E6%9D%B1%E4%BA%AC03%E3%81%AE%E8%A7%92%E7%94%B0%E3%81%95%E3%82%93%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%82%93%E3%81%A7%E3%81%99%E3%82%88/id1874531482?i=1000808186653"
+      },
+      {
+        "artistName": "Nikkei Business Publications, Inc.",
+        "id": "1000808556841",
+        "name": "第1003回「令和“ニュー”シニア消費の実態」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ea/e2/61eae2c5-6c14-0902-e8ea-06927d2262a2/mza_17025096904668109424.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "ビジネス",
+            "url": "https://itunes.apple.com/jp/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC1003%E5%9B%9E-%E4%BB%A4%E5%92%8C-%E3%83%8B%E3%83%A5%E3%83%BC-%E3%82%B7%E3%83%8B%E3%82%A2%E6%B6%88%E8%B2%BB%E3%81%AE%E5%AE%9F%E6%85%8B/id265250079?i=1000808556841"
+      },
+      {
+        "artistName": "NHK (Japan Broadcasting Corporation)",
+        "id": "1000808570974",
+        "name": "マイあさ! 午前7時のNHKニュース 2026年12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/3e/01/143e0148-1d4a-197e-8db6-7c28f22fb70a/mza_1995634670380288253.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "ニュース",
+            "url": "https://itunes.apple.com/jp/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%82%A4%E3%81%82%E3%81%95-%E5%8D%88%E5%89%8D7%E6%99%82%E3%81%AEnhk%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2026%E5%B9%B412%E6%9C%8821%E6%97%A5/id400203229?i=1000808570974"
+      },
+      {
+        "artistName": "ゆるコンピュータ科学ラジオ",
+        "id": "1000808455800",
+        "name": "銀行の手数料はなぜ高いのか？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/b2/c4/56b2c407-69ff-1f11-6c46-43fd6b37e6ac/mza_4363778179477322685.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "テクノロジー",
+            "url": "https://itunes.apple.com/jp/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E9%8A%80%E8%A1%8C%E3%81%AE%E6%89%8B%E6%95%B0%E6%96%99%E3%81%AF%E3%81%AA%E3%81%9C%E9%AB%98%E3%81%84%E3%81%AE%E3%81%8B/id1604353315?i=1000808455800"
+      },
+      {
+        "artistName": "ABCラジオ",
+        "id": "1000808520642",
+        "name": "#86 「1億2000万人のお笑いファンの皆様」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/40/45/0f40456f-8276-697f-182a-dcda6756cda4/mza_790577376325148056.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/86-1%E5%84%842000%E4%B8%87%E4%BA%BA%E3%81%AE%E3%81%8A%E7%AC%91%E3%81%84%E3%83%95%E3%82%A1%E3%83%B3%E3%81%AE%E7%9A%86%E6%A7%98/id1754897606?i=1000808520642"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808180280",
+        "name": "ひとりになる時間",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/9d/e5/2f9de59e-a5f1-cdcc-fcf4-10147dc0653d/mza_15957388945670520250.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "趣味"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AB%E3%81%AA%E3%82%8B%E6%99%82%E9%96%93/id1533649648?i=1000808180280"
+      },
+      {
+        "artistName": "プレジデント社",
+        "id": "1000808526514",
+        "name": "#668　高騰中の野菜だけで｢1日350g｣とる必要はない…管理栄養士が｢野菜の代わりに数えていい｣と勧める\"4つの食材\"",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/88/5b/7a885ba7-a59b-d0a0-5c02-4e9ffe09b53a/mza_14402382869111542172.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ビジネスニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/668-%E9%AB%98%E9%A8%B0%E4%B8%AD%E3%81%AE%E9%87%8E%E8%8F%9C%E3%81%A0%E3%81%91%E3%81%A7-1%E6%97%A5350g-%E3%81%A8%E3%82%8B%E5%BF%85%E8%A6%81%E3%81%AF%E3%81%AA%E3%81%84-%E7%AE%A1%E7%90%86%E6%A0%84%E9%A4%8A%E5%A3%AB%E3%81%8C-%E9%87%8E%E8%8F%9C%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB%E6%95%B0%E3%81%88%E3%81%A6%E3%81%84%E3%81%84-%E3%81%A8%E5%8B%A7%E3%82%81%E3%82%8B/id1525273315?i=1000808526514"
+      },
+      {
+        "artistName": "POKOPEA",
+        "id": "1000808527768",
+        "name": "#90 クリスマスのご予定は？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/32/f9/d032f9dc-e042-fd6c-524e-c237a25dca25/mza_7825738791001692436.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ドキュメンタリー"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/90-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E3%81%94%E4%BA%88%E5%AE%9A%E3%81%AF/id1818355288?i=1000808527768"
+      },
+      {
+        "artistName": "日経ビジネス",
+        "id": "1000808556915",
+        "name": "12月21日（月）：中国のペロブスカイト量産に疑問／キオクシアの屋台骨は傍流から／AIは無教養",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0a/18/b1/0a18b146-a3fa-92c7-9eb1-c37ac35fa96d/mza_10965601974259432343.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "ビジネス",
+            "url": "https://itunes.apple.com/jp/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E9%87%8F%E7%94%A3%E3%81%AB%E7%96%91%E5%95%8F-%E3%82%AD%E3%82%AA%E3%82%AF%E3%82%B7%E3%82%A2%E3%81%AE%E5%B1%8B%E5%8F%B0%E9%AA%A8%E3%81%AF%E5%82%8D%E6%B5%81%E3%81%8B%E3%82%89-ai%E3%81%AF%E7%84%A1%E6%95%99%E9%A4%8A/id1786590822?i=1000808556915"
+      },
+      {
+        "artistName": "NewsPicks",
+        "id": "1000808569001",
+        "name": "【12月21日】「年末大特集」スタート！",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/d9/69/cad969b8-57b5-fbf7-7b41-176b364bff3c/mza_13042477685771916129.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ビジネスニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E5%B9%B4%E6%9C%AB%E5%A4%A7%E7%89%B9%E9%9B%86-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88/id1567108964?i=1000808569001"
+      },
+      {
+        "artistName": "Chronicle",
+        "id": "1000808434249",
+        "name": "【ニュース小話 #245】中国への半導体密輸問題。ワシントンのパワーバランスが変わる契機に",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/d8/53/42d8530f-80cf-d19f-9d53-28831f1a76f5/mza_5890306885876087330.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%B0%8F%E8%A9%B1-245-%E4%B8%AD%E5%9B%BD%E3%81%B8%E3%81%AE%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%AF%86%E8%BC%B8%E5%95%8F%E9%A1%8C-%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%81%AE%E3%83%91%E3%83%AF%E3%83%BC%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E5%A5%91%E6%A9%9F%E3%81%AB/id1608666340?i=1000808434249"
+      },
+      {
+        "artistName": "ニッポン放送",
+        "id": "1000808511271",
+        "name": "#6 宿",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/7f/35/d67f353b-e861-b9d2-e9c2-79624aa9eb51/mza_2979469724231655015.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/6-%E5%AE%BF/id6820836192?i=1000808511271"
+      },
+      {
+        "artistName": "元証券マン　しんさん",
+        "id": "1000808501562",
+        "name": "東証ETFの上場が過去最多96本！128兆円の「いちばん大口」は誰か！？？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/37/78/eb377824-6a35-1c00-85ba-f55f73a8ce8f/mza_16563277299036622063.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "投資"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%9D%B1%E8%A8%BCetf%E3%81%AE%E4%B8%8A%E5%A0%B4%E3%81%8C%E9%81%8E%E5%8E%BB%E6%9C%80%E5%A4%9A96%E6%9C%AC-128%E5%85%86%E5%86%86%E3%81%AE-%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E5%A4%A7%E5%8F%A3-%E3%81%AF%E8%AA%B0%E3%81%8B/id1775130625?i=1000808501562"
+      },
+      {
+        "artistName": "Narumi Shikiya",
+        "id": "1000808565522",
+        "name": "第436回｜謝らない同僚に、イライラが止まりません...",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a9/96/de/a996deb4-26af-0759-5474-bf47a3c4148c/mza_13790941536713198228.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC436%E5%9B%9E-%E8%AC%9D%E3%82%89%E3%81%AA%E3%81%84%E5%90%8C%E5%83%9A%E3%81%AB-%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%A9%E3%81%8C%E6%AD%A2%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93/id1433994353?i=1000808565522"
+      },
+      {
+        "artistName": "KODANSHA",
+        "id": "1000808556260",
+        "name": "#348【メッセージ回】ふと誰かに甘えたくなる気持ち、どうしたらいい？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/f2/38/94f238ad-1176-6455-dbf2-fcbce5f5850f/mza_7316750902356857247.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "趣味"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/348-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%9B%9E-%E3%81%B5%E3%81%A8%E8%AA%B0%E3%81%8B%E3%81%AB%E7%94%98%E3%81%88%E3%81%9F%E3%81%8F%E3%81%AA%E3%82%8B%E6%B0%97%E6%8C%81%E3%81%A1-%E3%81%A9%E3%81%86%E3%81%97%E3%81%9F%E3%82%89%E3%81%84%E3%81%84/id1689327807?i=1000808556260"
+      },
+      {
+        "artistName": "BBC Radio",
+        "id": "1000808004633",
+        "name": "How to enjoy winter",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/98/35/ba9835eb-1ef3-60e4-bf05-3d141b8d1c7a/mza_3844641997714022659.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/how-to-enjoy-winter/id262026947?i=1000808004633"
+      },
+      {
+        "artistName": "MBSラジオ",
+        "id": "1000808571261",
+        "name": "高橋洋一「安保3文書を閣議決定」「防衛費めぐる財務省の情報戦」「日銀、政策金利1.5%に引き上げへ」「定数削減法案の行方は？」12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/3b/6b/5b3b6b03-3925-810c-1b5c-c7545094aff0/mza_2114377704529958774.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E9%AB%98%E6%A9%8B%E6%B4%8B%E4%B8%80-%E5%AE%89%E4%BF%9D3%E6%96%87%E6%9B%B8%E3%82%92%E9%96%A3%E8%AD%B0%E6%B1%BA%E5%AE%9A-%E9%98%B2%E8%A1%9B%E8%B2%BB%E3%82%81%E3%81%90%E3%82%8B%E8%B2%A1%E5%8B%99%E7%9C%81%E3%81%AE%E6%83%85%E5%A0%B1%E6%88%A6-%E6%97%A5%E9%8A%80-%E6%94%BF%E7%AD%96%E9%87%91%E5%88%A91-5-%E3%81%AB%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%E3%81%B8-%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E6%B3%95%E6%A1%88%E3%81%AE%E8%A1%8C%E6%96%B9%E3%81%AF/id1588682529?i=1000808571261"
+      },
+      {
+        "artistName": "ラジオNIKKEI",
+        "id": "1000808227725",
+        "name": "Round Up World Now!（2026.12.18放送分）",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/85/41/bb/8541bb1e-d37d-3f3b-bf80-1ae3d74691e6/mza_1569366675951101305.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ビジネスニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/round-up-world-now-2026-12-18%E6%94%BE%E9%80%81%E5%88%86/id120034448?i=1000808227725"
+      },
+      {
+        "artistName": "NHK (Japan Broadcasting Corporation)",
+        "id": "1000808564343",
+        "name": "マイあさ! 午前6時のNHKニュース 2026年12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/3e/01/143e0148-1d4a-197e-8db6-7c28f22fb70a/mza_1995634670380288253.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "ニュース",
+            "url": "https://itunes.apple.com/jp/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%82%A4%E3%81%82%E3%81%95-%E5%8D%88%E5%89%8D6%E6%99%82%E3%81%AEnhk%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2026%E5%B9%B412%E6%9C%8821%E6%97%A5/id400203229?i=1000808564343"
+      },
+      {
+        "artistName": "北欧、暮らしの道具店",
+        "id": "1000808505087",
+        "name": "ほっこりも珍事件も。　今年を振り返るロングバージョンをお届け！",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/fd/df/d2fddf94-f283-e1f6-14a0-f2933516a845/mza_12044473839532556387.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%BB%E3%81%A3%E3%81%93%E3%82%8A%E3%82%82%E7%8F%8D%E4%BA%8B%E4%BB%B6%E3%82%82-%E4%BB%8A%E5%B9%B4%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91/id1388742995?i=1000808505087"
+      },
+      {
+        "artistName": "Tatsuhiko Miyagawa",
+        "id": "1000808188663",
+        "name": "437: Too Small For Doomscrolling (N)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/d6/20/fe/d620fea4-8f14-8402-1041-0388a31720e6/mza_1949949944137970976.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "テクノロジー",
+            "url": "https://itunes.apple.com/jp/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/437-too-small-for-doomscrolling-n/id603013428?i=1000808188663"
+      },
+      {
+        "artistName": "ケビン (Kevin's English Room)",
+        "id": "1000808490082",
+        "name": "たまにフードが小さすぎるフーディーってない？",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/a6/09/48/a6094829-27bc-40d1-1715-358cf7295b73/mza_2616815330632459089.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%9F%E3%81%BE%E3%81%AB%E3%83%95%E3%83%BC%E3%83%89%E3%81%8C%E5%B0%8F%E3%81%95%E3%81%99%E3%81%8E%E3%82%8B%E3%83%95%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84/id1518322346?i=1000808490082"
+      },
+      {
+        "artistName": "MBSラジオ",
+        "id": "1000808574579",
+        "name": "今野忍「高市総理の1年間を振り返り！【経済・外交・安保】」12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/3b/6b/5b3b6b03-3925-810c-1b5c-c7545094aff0/mza_2114377704529958774.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E4%BB%8A%E9%87%8E%E5%BF%8D-%E9%AB%98%E5%B8%82%E7%B7%8F%E7%90%86%E3%81%AE1%E5%B9%B4%E9%96%93%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A-%E7%B5%8C%E6%B8%88-%E5%A4%96%E4%BA%A4-%E5%AE%89%E4%BF%9D-12%E6%9C%8821%E6%97%A5/id1588682529?i=1000808574579"
+      },
+      {
+        "artistName": "ラジオNIKKEI",
+        "id": "1000808445394",
+        "name": "12月20日（日）企業の成長マネー海外頼み 外債が国内債の1.5倍に、アンソロピック 他社のAI研究での「クロード」利用制限",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/f3/2d/6cf32dbf-7c87-f936-792b-5ccfac343864/mza_12698989723712464214.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8820%E6%97%A5-%E6%97%A5-%E4%BC%81%E6%A5%AD%E3%81%AE%E6%88%90%E9%95%B7%E3%83%9E%E3%83%8D%E3%83%BC%E6%B5%B7%E5%A4%96%E9%A0%BC%E3%81%BF-%E5%A4%96%E5%82%B5%E3%81%8C%E5%9B%BD%E5%86%85%E5%82%B5%E3%81%AE1-5%E5%80%8D%E3%81%AB-%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%83%E3%82%AF-%E4%BB%96%E7%A4%BE%E3%81%AEai%E7%A0%94%E7%A9%B6%E3%81%A7%E3%81%AE/id1627014612?i=1000808445394"
+      },
+      {
+        "artistName": "TBS GLOWDIA",
+        "id": "1000808515434",
+        "name": "＃１１９「缶詰は高いしAIは怖いし」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/7b/86/e07b8661-c5cd-dee6-dabe-e752ae911cbd/mza_15588913136361297069.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%EF%BC%91%EF%BC%91%EF%BC%99-%E7%BC%B6%E8%A9%B0%E3%81%AF%E9%AB%98%E3%81%84%E3%81%97ai%E3%81%AF%E6%80%96%E3%81%84%E3%81%97/id1767285829?i=1000808515434"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808326780",
+        "name": "パンを軽くするな！",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/b7/ad/81b7ad19-b1d5-1aa9-615b-47d437af0ffb/mza_14090828405948449691.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "フード"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%91%E3%83%B3%E3%82%92%E8%BB%BD%E3%81%8F%E3%81%99%E3%82%8B%E3%81%AA/id1891885839?i=1000808326780"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808562690",
+        "name": "“コーチング”で変わる、プレーヤー＝スタッフの生かし方(楢崎豊)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/86/8a/12868ab4-c439-edf1-281c-1e9935b5ac45/mza_841526365306913875.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "マーケティング"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0-%E3%81%A7%E5%A4%89%E3%82%8F%E3%82%8B-%E3%83%97%E3%83%AC%E3%83%BC%E3%83%A4%E3%83%BC-%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%81%AE%E7%94%9F%E3%81%8B%E3%81%97%E6%96%B9-%E6%A5%A2%E5%B4%8E%E8%B1%8A/id1697442115?i=1000808562690"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808375752",
+        "name": "ゲスト：稲葉友さん「田中みな実、シケモクを知る」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/d5/1c/4ad51cb9-bfed-06ba-9570-785d7a5404bc/mza_3833995816838675219.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1304",
+            "name": "教育",
+            "url": "https://itunes.apple.com/jp/genre/id1304"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B2%E3%82%B9%E3%83%88-%E7%A8%B2%E8%91%89%E5%8F%8B%E3%81%95%E3%82%93-%E7%94%B0%E4%B8%AD%E3%81%BF%E3%81%AA%E5%AE%9F-%E3%82%B7%E3%82%B1%E3%83%A2%E3%82%AF%E3%82%92%E7%9F%A5%E3%82%8B/id1772608512?i=1000808375752"
+      },
+      {
+        "artistName": "Lindsay McMahon and Michelle Kaplan",
+        "id": "1000808356344",
+        "name": "Which or Where? Let's Make Relative Clauses Simple!",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/which-or-where-lets-make-relative-clauses-simple/id751574016?i=1000808356344"
+      },
+      {
+        "artistName": "J-WAVE",
+        "id": "1000808556117",
+        "name": "おせちも良いけどビリヤニもね。味なフレンズのMVF2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/a5/93/8ba593f8-0c4c-3830-f57e-57835566db2f/mza_18397280052365579161.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "フード"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E3%81%9B%E3%81%A1%E3%82%82%E8%89%AF%E3%81%84%E3%81%91%E3%81%A9%E3%83%93%E3%83%AA%E3%83%A4%E3%83%8B%E3%82%82%E3%81%AD-%E5%91%B3%E3%81%AA%E3%83%95%E3%83%AC%E3%83%B3%E3%82%BA%E3%81%AEmvf2026/id1805510525?i=1000808556117"
+      },
+      {
+        "artistName": "文化放送PodcastQR",
+        "id": "1000808525849",
+        "name": "2026年12月21日　髭男爵　ルネッサンスラジオ",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b9/1a/ca/b91acafc-8482-2dfd-d478-21ee7b5784a6/mza_8178143952230472253.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8821%E6%97%A5-%E9%AB%AD%E7%94%B7%E7%88%B5-%E3%83%AB%E3%83%8D%E3%83%83%E3%82%B5%E3%83%B3%E3%82%B9%E3%83%A9%E3%82%B8%E3%82%AA/id312283144?i=1000808525849"
+      },
+      {
+        "artistName": "百々千晴",
+        "id": "1000808378666",
+        "name": "【dodo on air#70】マリナを深掘り Part2！",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bd/a5/bf/bda5bf93-3721-005f-f0ae-f6ee108c077f/mza_12039521521333755876.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ファッション／美容"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/dodo-on-air-70-%E3%83%9E%E3%83%AA%E3%83%8A%E3%82%92%E6%B7%B1%E6%8E%98%E3%82%8A-part2/id1832239473?i=1000808378666"
+      },
+      {
+        "artistName": "BBC World Service",
+        "id": "1000808472307",
+        "name": "Violent anti-government protests in Israel",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/b6/07/cbb6072c-e4c3-a2f9-1d2a-16ecd67157cf/mza_17887009588500346211.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/violent-anti-government-protests-in-israel/id135067274?i=1000808472307"
+      },
+      {
+        "artistName": "上坂あゆ美 / 鵜飼ヨシキ",
+        "id": "1000808557668",
+        "name": "#242　妊娠出産のリミットに不理解な相手と別れたい人の話",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/51/8a/8f518a99-a8b2-399f-43c9-24d35eb4235d/mza_5468155682293612604.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/242-%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E3%81%AE%E3%83%AA%E3%83%9F%E3%83%83%E3%83%88%E3%81%AB%E4%B8%8D%E7%90%86%E8%A7%A3%E3%81%AA%E7%9B%B8%E6%89%8B%E3%81%A8%E5%88%A5%E3%82%8C%E3%81%9F%E3%81%84%E4%BA%BA%E3%81%AE%E8%A9%B1/id1726626112?i=1000808557668"
+      },
+      {
+        "artistName": "朝日新聞ポッドキャスト",
+        "id": "1000808549036",
+        "name": "陸上自衛隊員の私的「訓練」事件",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8f/ee/50/8fee50cd-c010-a5b9-9f99-9c41163347a7/mza_5396595937125213085.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1%E3%81%AE%E7%A7%81%E7%9A%84-%E8%A8%93%E7%B7%B4-%E4%BA%8B%E4%BB%B6/id1551595534?i=1000808549036"
+      },
+      {
+        "artistName": "COTEN inc.",
+        "id": "1000807911731",
+        "name": "【特別編】非常時こそルールを破れ！ティールが信じる創業者の決断主義【COTEN RADIO ピーター・ティール編8】",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/04/08/8404088d-e575-f097-da93-10c65c406594/mza_17003537672489965070.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "歴史",
+            "url": "https://itunes.apple.com/jp/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E7%B7%A8-%E9%9D%9E%E5%B8%B8%E6%99%82%E3%81%93%E3%81%9D%E3%83%AB%E3%83%BC%E3%83%AB%E3%82%92%E7%A0%B4%E3%82%8C-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%8C%E4%BF%A1%E3%81%98%E3%82%8B%E5%89%B5%E6%A5%AD%E8%80%85%E3%81%AE%E6%B1%BA%E6%96%AD%E4%B8%BB%E7%BE%A9-coten-radio-%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E7%B7%A88/id1450522865?i=1000807911731"
+      },
+      {
+        "artistName": "矢野 哲平",
+        "id": "1000808560457",
+        "name": "#153 2026年AI業界の振り返りとベストAIツール",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/c7/46/35c74636-e546-b2de-f7ef-ffaa2636360b/mza_16592543042756427324.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "テクノロジー",
+            "url": "https://itunes.apple.com/jp/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/153-2026%E5%B9%B4ai%E6%A5%AD%E7%95%8C%E3%81%AE%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A%E3%81%A8%E3%83%99%E3%82%B9%E3%83%88ai%E3%83%84%E3%83%BC%E3%83%AB/id1724630947?i=1000808560457"
+      },
+      {
+        "artistName": "ABC News",
+        "id": "1000808343101",
+        "name": "Full Episode: Friday, December 18, 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/04/87/fc/0487fce8-f8e7-bd55-6ea7-8049ddc38283/mza_3571144145691234773.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/full-episode-friday-december-18-2026/id218916008?i=1000808343101"
+      },
+      {
+        "artistName": "BBC",
+        "id": "1000808213901",
+        "name": "Real Easy English: Talking about Christmas",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/43/99/ca439923-ed6a-90a6-e3b3-056802b84c20/mza_6408114298553732245.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/real-easy-english-talking-about-christmas/id1742967932?i=1000808213901"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808220890",
+        "name": "かわいそうなのは伯山でござい！スペシャルウィークなのに喉が痛い…",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/50/01/9e50013c-0d0c-819a-624d-5eac34a8fb6b/mza_17621206430771841488.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%9D%E3%81%86%E3%81%AA%E3%81%AE%E3%81%AF%E4%BC%AF%E5%B1%B1%E3%81%A7%E3%81%94%E3%81%96%E3%81%84-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%81%AA%E3%81%AE%E3%81%AB%E5%96%89%E3%81%8C%E7%97%9B%E3%81%84/id1647162945?i=1000808220890"
+      },
+      {
+        "artistName": "GLOWDIA podcast",
+        "id": "1000808563312",
+        "name": "#119 アメリカのサンタさんと日本のサンタさん【Q&A】",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/16/ca/f4/16caf419-74f5-9bee-3438-c17ced58c10b/mza_9944710896285114274.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/119-%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93-q-a/id1766277820?i=1000808563312"
+      },
+      {
+        "artistName": "TED",
+        "id": "1000808484397",
+        "name": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/16/03/ca/1603cabc-4237-de70-57b0-93a76ae2e68b/mza_14202337389754781665.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/sunday-pick-creative-collaboration-with-jon-batiste/id160904630?i=1000808484397"
+      },
+      {
+        "artistName": "NHK (Japan Broadcasting Corporation)",
+        "id": "1000808577066",
+        "name": "マイあさ! 午前8時のNHKニュース 2026年12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/3e/01/143e0148-1d4a-197e-8db6-7c28f22fb70a/mza_1995634670380288253.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "ニュース",
+            "url": "https://itunes.apple.com/jp/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%82%A4%E3%81%82%E3%81%95-%E5%8D%88%E5%89%8D8%E6%99%82%E3%81%AEnhk%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2026%E5%B9%B412%E6%9C%8821%E6%97%A5/id400203229?i=1000808577066"
+      },
+      {
+        "artistName": "Jun Senesac | Hapa英会話",
+        "id": "1000808562043",
+        "name": "大きな出来事より、小さな幸せ。夫婦で振り返る2026年【全編英語】（#668）",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/bf/fb/5dbffbce-b3fe-bbda-4d80-5a89cc547ea3/mza_15219286512150005196.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E5%A4%A7%E3%81%8D%E3%81%AA%E5%87%BA%E6%9D%A5%E4%BA%8B%E3%82%88%E3%82%8A-%E5%B0%8F%E3%81%95%E3%81%AA%E5%B9%B8%E3%81%9B-%E5%A4%AB%E5%A9%A6%E3%81%A7%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B2026%E5%B9%B4-%E5%85%A8%E7%B7%A8%E8%8B%B1%E8%AA%9E-668/id814040014?i=1000808562043"
+      },
+      {
+        "artistName": "The New York Times",
+        "id": "1000808506851",
+        "name": "This List Will Make Your Life Better in 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/4b/bf/084bbf5d-6db5-eb3c-81ba-153875f6a20c/mza_16481226938412367018.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851"
+      },
+      {
+        "artistName": "JAPAN FM NETWORK",
+        "id": "1000808498640",
+        "name": "#21 「好きになったら付き合えない♡」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/30/53/13305377-8b28-8a11-6f8b-5487c3eab121/mza_5574247707559824397.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/21-%E5%A5%BD%E3%81%8D%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E4%BB%98%E3%81%8D%E5%90%88%E3%81%88%E3%81%AA%E3%81%84/id6795033465?i=1000808498640"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808423618",
+        "name": "深夜#351 おまけ「都市伝説化する滑川イベント」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-351-%E3%81%8A%E3%81%BE%E3%81%91-%E9%83%BD%E5%B8%82%E4%BC%9D%E8%AA%AC%E5%8C%96%E3%81%99%E3%82%8B%E6%BB%91%E5%B7%9D%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/id1646957712?i=1000808423618"
+      },
+      {
+        "artistName": "ニッポン放送",
+        "id": "1000808004675",
+        "name": "ep.271 アヒル口",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/2e/c3/c32ec3d2-2df4-121a-cd1e-0fb322c1bf6d/mza_14147648948177877896.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/ep-271-%E3%82%A2%E3%83%92%E3%83%AB%E5%8F%A3/id1588687062?i=1000808004675"
+      },
+      {
+        "artistName": "新羅慎二・菅原あゆみ（ネロリハーブ）",
+        "id": "1000808570555",
+        "name": "植物最高Radio #137『自分の体を知る、40代からの健康習慣』",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d7/43/13/d7431313-74f0-2df3-aecb-aa65250b8784/mza_16389913638731027293.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "医学"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%A4%8D%E7%89%A9%E6%9C%80%E9%AB%98radio-137-%E8%87%AA%E5%88%86%E3%81%AE%E4%BD%93%E3%82%92%E7%9F%A5%E3%82%8B-40%E4%BB%A3%E3%81%8B%E3%82%89%E3%81%AE%E5%81%A5%E5%BA%B7%E7%BF%92%E6%85%A3/id1744241590?i=1000808570555"
+      },
+      {
+        "artistName": "i-deal, Inc",
+        "id": "1000807940758",
+        "name": "人類の未来を変えた12秒. The 12 Seconds That Changed the World",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/6b/4e/746b4e63-1e59-a361-71cf-c61fa1f8e63f/mza_5015130455789899146.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E4%BA%BA%E9%A1%9E%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E5%A4%89%E3%81%88%E3%81%9F12%E7%A7%92-the-12-seconds-that-changed-the-world/id661961611?i=1000807940758"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808212859",
+        "name": "#64 ご隠居さんからの駄目出し",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/6e/40/e26e40a5-ca4c-b74a-8cb0-3d322fc2aeb7/mza_618985491553069186.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/64-%E3%81%94%E9%9A%A0%E5%B1%85%E3%81%95%E3%82%93%E3%81%8B%E3%82%89%E3%81%AE%E9%A7%84%E7%9B%AE%E5%87%BA%E3%81%97/id1842780905?i=1000808212859"
+      },
+      {
+        "artistName": "Michael & Mami",
+        "id": "1000807981789",
+        "name": "742. バイリンガルニュース 12.17.26",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/d8/68/49/d868497c-f3b5-f40d-00d7-514cbdc3ac8b/mza_12097083422146527699.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/742-%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-12-17-26/id653415937?i=1000807981789"
+      },
+      {
+        "artistName": "FUBI",
+        "id": "1000808556995",
+        "name": "地産地消、実はエコじゃない？カラダと地球にやさしい食べ方のコツ【ゲスト：杉本南先生】",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3f/fb/55/3ffb553c-92e1-c082-2347-9b622adc333a/mza_16677087983223526230.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1512",
+            "name": "健康／フィットネス",
+            "url": "https://itunes.apple.com/jp/genre/id1512"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E5%9C%B0%E7%94%A3%E5%9C%B0%E6%B6%88-%E5%AE%9F%E3%81%AF%E3%82%A8%E3%82%B3%E3%81%98%E3%82%83%E3%81%AA%E3%81%84-%E3%82%AB%E3%83%A9%E3%83%80%E3%81%A8%E5%9C%B0%E7%90%83%E3%81%AB%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E9%A3%9F%E3%81%B9%E6%96%B9%E3%81%AE%E3%82%B3%E3%83%84-%E3%82%B2%E3%82%B9%E3%83%88-%E6%9D%89%E6%9C%AC%E5%8D%97%E5%85%88%E7%94%9F/id1822776290?i=1000808556995"
+      },
+      {
+        "artistName": "The Wall Street Journal",
+        "id": "1000808508207",
+        "name": "A Third of Everything Is Now Made in China",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/24/b0/1d24b0c2-4412-a301-bc4f-71bb99a8b0de/mza_17463252986028945340.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/a-third-of-everything-is-now-made-in-china/id152016440?i=1000808508207"
+      },
+      {
+        "artistName": "NHK (Japan Broadcasting Corporation)",
+        "id": "1000808559885",
+        "name": "マイあさ! 午前5時のNHKニュース 2026年12月21日",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/3e/01/143e0148-1d4a-197e-8db6-7c28f22fb70a/mza_1995634670380288253.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "ニュース",
+            "url": "https://itunes.apple.com/jp/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%82%A4%E3%81%82%E3%81%95-%E5%8D%88%E5%89%8D5%E6%99%82%E3%81%AEnhk%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2026%E5%B9%B412%E6%9C%8821%E6%97%A5/id400203229?i=1000808559885"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808427599",
+        "name": "深夜#351 本編「情熱大陸の密着」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-351-%E6%9C%AC%E7%B7%A8-%E6%83%85%E7%86%B1%E5%A4%A7%E9%99%B8%E3%81%AE%E5%AF%86%E7%9D%80/id1646957712?i=1000808427599"
+      },
+      {
+        "artistName": "BJ Fox & 石井てる美",
+        "id": "1000808528385",
+        "name": "【公開収録】英単語が覚えられない…年齢を重ねても続く覚え方は？ 英語講師 Yuki Hidaka さんの3ステップ｜裏技英語 #383",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0b/0c/98/0b0c98ae-a909-3b5f-97fa-737471bb50ff/mza_7290021607950700079.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E5%85%AC%E9%96%8B%E5%8F%8E%E9%8C%B2-%E8%8B%B1%E5%8D%98%E8%AA%9E%E3%81%8C%E8%A6%9A%E3%81%88%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84-%E5%B9%B4%E9%BD%A2%E3%82%92%E9%87%8D%E3%81%AD%E3%81%A6%E3%82%82%E7%B6%9A%E3%81%8F%E8%A6%9A%E3%81%88%E6%96%B9%E3%81%AF-%E8%8B%B1%E8%AA%9E%E8%AC%9B%E5%B8%AB-yuki-hidaka-%E3%81%95%E3%82%93%E3%81%AE3%E3%82%B9%E3%83%86%E3%83%83%E3%83%97/id1477142583?i=1000808528385"
+      },
+      {
+        "artistName": "文化放送PodcastQR",
+        "id": "1000808591383",
+        "name": "12月21日　以前に取り上げた不思議な地名のローカル篇です。",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/6f/34/2f6f3494-3d8c-7e0f-fbbf-31692c27c6ae/mza_9262489859593804599.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "社会／文化",
+            "url": "https://itunes.apple.com/jp/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E4%BB%A5%E5%89%8D%E3%81%AB%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%91-%E3%81%9F%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E5%9C%B0%E5%90%8D%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%AF%87%E3%81%A6-%E3%81%99/id625024986?i=1000808591383"
+      },
+      {
+        "artistName": "Yuru Minzokugaku Radio",
+        "id": "1000808513039",
+        "name": "【蟲師全話解説】沼に生かされた少女【5話前編】#210",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/e2/a0/1de2a094-21a7-e87e-33ad-a2ecc3d72ddb/mza_15085587868517043304.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "コース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E8%9F%B2%E5%B8%AB%E5%85%A8%E8%A9%B1%E8%A7%A3%E8%AA%AC-%E6%B2%BC%E3%81%AB%E7%94%9F%E3%81%8B%E3%81%95%E3%82%8C%E3%81%9F%E5%B0%91%E5%A5%B3-5%E8%A9%B1%E5%89%8D%E7%B7%A8-210/id1669005447?i=1000808513039"
+      },
+      {
+        "artistName": "Lindsay McMahon",
+        "id": "1000808479613",
+        "name": "Catch Up On This Business English Vocabulary",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/99/2d/9e992db6-195b-b089-9a7c-3ec116bd2c41/mza_9806639323537372163.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "ビジネス",
+            "url": "https://itunes.apple.com/jp/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/catch-up-on-this-business-english-vocabulary/id1650591741?i=1000808479613"
+      },
+      {
+        "artistName": "usutaku/gomichan",
+        "id": "1000808585101",
+        "name": "2026年12月21日: OpenAIのGPT6.3・Skydive登場、Claudeのホーム画面ウィジェット・Quick Write、深セン＆フルマラソンなど",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/30/c1/6230c199-e2ff-eb51-2644-73bb49dee8a3/mza_10389596047541796505.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "テクノロジー",
+            "url": "https://itunes.apple.com/jp/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8821%E6%97%A5-openai%E3%81%AEgpt6-3-skydive%E7%99%BB%E5%A0%B4-claude%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E7%94%BB%E9%9D%A2%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88/id1795710724?i=1000808585101"
+      },
+      {
+        "artistName": "朝日新聞ポッドキャスト",
+        "id": "1000808548162",
+        "name": "（カロリーオフ）経済制裁って、どれくらい効くのか問題",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/79/2e/36792e81-581d-23e7-d4bd-07b30b2df7a3/mza_15138299489566063224.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ニュース解説"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%95-%E7%B5%8C%E6%B8%88%E5%88%B6%E8%A3%81%E3%81%A3%E3%81%A6-%E3%81%A9%E3%82%8C%E3%81%8F%E3%82%89%E3%81%84%E5%8A%B9%E3%81%8F%E3%81%AE%E3%81%8B%E5%95%8F%E9%A1%8C/id1822960480?i=1000808548162"
+      },
+      {
+        "artistName": "日本テレビ",
+        "id": "1000808205090",
+        "name": "#7　三歩で三県まわりたい",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/eb/11/64eb11d7-5d70-c570-90dc-46c793b18bd7/mza_17578347742266741491.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "フード"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/7-%E4%B8%89%E6%AD%A9%E3%81%A7%E4%B8%89%E7%9C%8C%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%9F%E3%81%84/id6829594082?i=1000808205090"
+      },
+      {
+        "artistName": "BBC World Service",
+        "id": "1000808565371",
+        "name": "What happened to Turkey's 4,000% returns?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/b6/5a/2ab65a41-5ae7-490c-8166-13609771429b/mza_9034421488963942179.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "ビジネス",
+            "url": "https://itunes.apple.com/jp/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/what-happened-to-turkeys-4-000-returns/id261786876?i=1000808565371"
+      },
+      {
+        "artistName": "内田サラ",
+        "id": "1000808512583",
+        "name": "2026年12月20日(日)英語で国内ニュース",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/5f/be/385fbeb2-b463-0d2b-e6b1-9833b4b703f3/mza_4248066489396944596.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "言語学習"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8820%E6%97%A5-%E6%97%A5-%E8%8B%B1%E8%AA%9E%E3%81%A7%E5%9B%BD%E5%86%85%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/id1845343604?i=1000808512583"
+      },
+      {
+        "artistName": "畑芽育&齊藤なぎさ",
+        "id": "1000808487775",
+        "name": "人生で初めて風呂キャンをしてしまったんです",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/73/94/db/7394db0d-30ff-9f6e-81d9-895f074cc485/mza_11208527935247517752.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E4%BA%BA%E7%94%9F%E3%81%A7%E5%88%9D%E3%82%81%E3%81%A6%E9%A2%A8%E5%91%82%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%92%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F%E3%82%93%E3%81%A7%E3%81%99/id1794487657?i=1000808487775"
+      },
+      {
+        "artistName": "ニッポン放送",
+        "id": "1000808187154",
+        "name": "ep.269 M-1・天才・インプラント 計画",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/f3/12/88f3125d-c060-ddc6-68f9-c1b2907626af/mza_3091941572186411087.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/ep-269-m-1-%E5%A4%A9%E6%89%8D-%E3%82%A4%E3%83%B3%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88-%E8%A8%88%E7%94%BB/id1588686875?i=1000808187154"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808135942",
+        "name": "みんなで恋しちゃおうぜ！２時間だけのシンデレラ・ラブ♡",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/70/52/9b70522f-6db9-8266-9529-765a890208c8/mza_6180456247117565337.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E6%81%8B%E3%81%97%E3%81%A1%E3%82%83%E3%81%8A%E3%81%86%E3%81%9C-%EF%BC%92%E6%99%82%E9%96%93%E3%81%A0%E3%81%91%E3%81%AE%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9-%E3%83%A9%E3%83%96/id1651796115?i=1000808135942"
+      },
       {
         "artistName": "ラジオ関西",
         "id": "1000807141688",
@@ -30,6 +1197,146 @@
           }
         ],
         "url": "https://podcasts.apple.com/jp/podcast/276-%E3%81%8A%E9%A4%85%E9%A0%AC%E3%81%A0-%E3%82%B2%E3%82%B9%E3%83%88-%E7%95%AA%E5%A0%B4%E3%81%BB%E3%81%AE%E3%81%8B/id1575465539?i=1000807141688"
+      },
+      {
+        "artistName": "朝日新聞ポッドキャスト",
+        "id": "1000808495075",
+        "name": "Dec. 20, 6pm The Latest NEWS",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/f9/9a/5df99a2c-7542-bde1-cd01-52f68c56af47/mza_11762361224429516845.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/dec-20-6pm-the-latest-news/id1572249005?i=1000808495075"
+      },
+      {
+        "artistName": "「週刊文春」編集部",
+        "id": "1000808567757",
+        "name": "小泉防衛相が認めた「SPを呼ばなかったのは私の判断」　滝川クリステル事故で発覚した「SP不在」の異常事態《事故翌朝にはスーパーに謝罪へ…》",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/62/16/d7/6216d741-0a5f-77e0-c0a9-1e1aaea1783c/mza_6774381768906548157.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "エンターテインメントニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%E3%81%8C%E8%AA%8D%E3%82%81%E3%81%9F-sp%E3%82%92%E5%91%BC%E3%81%B0%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF%E7%A7%81%E3%81%AE%E5%88%A4%E6%96%AD-%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB%E4%BA%8B%E6%95%85%E3%81%A7%E7%99%BA%E8%A6%9A%E3%81%97%E3%81%9F-sp%E4%B8%8D%E5%9C%A8-%E3%81%AE%E7%95%B0%E5%B8%B8%E4%BA%8B%E6%85%8B/id1596679845?i=1000808567757"
+      },
+      {
+        "artistName": "stand.fm",
+        "id": "1000808194699",
+        "name": "#17 2人の怪物",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/44/ea/9b44ea6a-ea32-0817-87ca-601ffc19b39a/mza_17830757235287145222.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/17-2%E4%BA%BA%E3%81%AE%E6%80%AA%E7%89%A9/id6799056636?i=1000808194699"
+      },
+      {
+        "artistName": "ラジオNIKKEI",
+        "id": "1000808319181",
+        "name": "12月19日（土）日銀 政策金利1.5%に引き上げ決定、安保3文書改定",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/f3/2d/6cf32dbf-7c87-f936-792b-5ccfac343864/mza_12698989723712464214.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "今日のニュース"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8819%E6%97%A5-%E5%9C%9F-%E6%97%A5%E9%8A%80-%E6%94%BF%E7%AD%96%E9%87%91%E5%88%A91-5-%E3%81%AB%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%E6%B1%BA%E5%AE%9A-%E5%AE%89%E4%BF%9D3%E6%96%87%E6%9B%B8%E6%94%B9%E5%AE%9A/id1627014612?i=1000808319181"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808215278",
+        "name": "#38 「永田敬介という後輩」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/5f/4d/e95f4d93-a7cf-b650-8f02-0ddf4dc308af/mza_8385754320917406245.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/38-%E6%B0%B8%E7%94%B0%E6%95%AC%E4%BB%8B%E3%81%A8%E3%81%84%E3%81%86%E5%BE%8C%E8%BC%A9/id1887460829?i=1000808215278"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808148591",
+        "name": "「シネマランキング2026」スペシャルPODCAST パート７(終)：アトロクスタッフ編",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/a6/7b/dfa67bee-ebad-83e6-25a6-e0248398e5f4/mza_14678389558391108721.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "趣味"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B02026-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%ABpodcast-%E3%83%91%E3%83%BC%E3%83%88%EF%BC%97-%E7%B5%82-%E3%82%A2%E3%83%88%E3%83%AD%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E7%B7%A8/id1505337177?i=1000808148591"
+      },
+      {
+        "artistName": "ゆとたわ",
+        "id": "1000808510417",
+        "name": "S4第116回「メロいを作る技術」",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/82/4a/d5/824ad539-2599-c5dd-e530-87f58ed06bee/mza_15138748943199808018.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "ドキュメンタリー"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/s4%E7%AC%AC116%E5%9B%9E-%E3%83%A1%E3%83%AD%E3%81%84%E3%82%92%E4%BD%9C%E3%82%8B%E6%8A%80%E8%A1%93/id1329291626?i=1000808510417"
+      },
+      {
+        "artistName": "さむいぼ太郎",
+        "id": "1000808565544",
+        "name": "陸上自衛隊私的訓練◯亡事件、現場に行こうとして行けなかった話",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/3b/bb/883bbb82-b15d-497c-cb6a-4f352350bdb1/mza_8484423395424339883.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "事件／犯罪",
+            "url": "https://itunes.apple.com/jp/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%A7%81%E7%9A%84%E8%A8%93%E7%B7%B4-%E4%BA%A1%E4%BA%8B%E4%BB%B6-%E7%8F%BE%E5%A0%B4%E3%81%AB%E8%A1%8C%E3%81%93%E3%81%86%E3%81%A8%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%91%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E8%A9%B1/id1557035427?i=1000808565544"
+      },
+      {
+        "artistName": "ラジオ関西",
+        "id": "1000807437689",
+        "name": "#192　ダントツ棒",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/f2/3d/a8f23d94-28a1-75ea-c9ac-f7b30cdd54f8/mza_4860411091282331887.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/192-%E3%83%80%E3%83%B3%E3%83%88%E3%83%84%E6%A3%92/id1681528378?i=1000807437689"
+      },
+      {
+        "artistName": "TBS RADIO",
+        "id": "1000808217758",
+        "name": "#503【本編】弱ハゲと弱デブは気をつけろ",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/8c/2a/1d8c2ab2-d5f7-0056-491a-47a60cdc2725/mza_4529205469626092349.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "コメディ",
+            "url": "https://itunes.apple.com/jp/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/503-%E6%9C%AC%E7%B7%A8-%E5%BC%B1%E3%83%8F%E3%82%B2%E3%81%A8%E5%BC%B1%E3%83%87%E3%83%96%E3%81%AF%E6%B0%97%E3%82%92%E3%81%A4%E3%81%91%E3%82%8D/id1651795950?i=1000808217758"
       },
       {
         "artistName": "TBS RADIO",
@@ -47,1218 +1354,37 @@
         "url": "https://podcasts.apple.com/jp/podcast/2026-12-13-%E3%81%93%E3%81%A8%E3%81%B0%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF%E3%81%8C%E6%96%B0%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F/id1647482386?i=1000807236866"
       },
       {
-        "artistName": "ラジオ関西",
-        "id": "1000807264503",
-        "name": "#240　朝5時静岡着",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/77/da/c377dad9-a8c7-569a-60f8-f4dfabbf8858/mza_5286992724991296847.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/240-%E6%9C%9D5%E6%99%82%E9%9D%99%E5%B2%A1%E7%9D%80/id1603390424?i=1000807264503"
-      },
-      {
-        "artistName": "COTEN inc.",
-        "id": "1000807311180",
-        "name": "【特別編】憧れはやがて憎しみに？模倣理論が形作ったティールの人間観【COTEN RADIO ピーター・ティール編7】",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/c7/82/40c782de-c5c6-2c07-4f76-671e47e44f08/mza_1730513216686018083.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1487",
-            "name": "歴史",
-            "url": "https://itunes.apple.com/jp/genre/id1487"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E7%B7%A8-%E6%86%A7%E3%82%8C%E3%81%AF%E3%82%84%E3%81%8C%E3%81%A6%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AB-%E6%A8%A1%E5%80%A3%E7%90%86%E8%AB%96%E3%81%8C%E5%BD%A2%E4%BD%9C%E3%81%A3%E3%81%9F%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%AE%E4%BA%BA%E9%96%93%E8%A6%B3-coten-radio-%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E7%B7%A87/id1450522865?i=1000807311180"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000807328570",
-        "name": "2026年 12月14日（月）コメンテーター：峯村健司　ジョセフ・クラフト",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/39/0d/ef/390deffa-7bee-4569-5724-183fcfce8ab2/mza_5728218722812153443.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1489",
-            "name": "ニュース",
-            "url": "https://itunes.apple.com/jp/genre/id1489"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B4-12%E6%9C%8814%E6%97%A5-%E6%9C%88-%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%BF%E3%83%BC-%E5%B3%AF%E6%9D%91%E5%81%A5%E5%8F%B8-%E3%82%B8%E3%83%A7%E3%82%BB%E3%83%95-%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88/id1366187377?i=1000807328570"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000807397055",
-        "name": "2026年12月14日（月）辛坊治郎ズームそこまで言うか！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/16/a9/90/16a990ed-a656-d92f-6bc7-974d45ab491c/mza_6250658567748533741.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ビジネスニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E6%9C%88-%E8%BE%9B%E5%9D%8A%E6%B2%BB%E9%83%8E%E3%82%BA%E3%83%BC%E3%83%A0%E3%81%9D%E3%81%93%E3%81%BE%E3%81%A7%E8%A8%80%E3%81%86%E3%81%8B/id1513369812?i=1000807397055"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807104053",
-        "name": "ロング喘ぎ声選手権⁉︎ 本日は記録更新ならず",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/62/0b/69620b26-b9a4-d295-6bb6-b20c52cf95a0/mza_16303464997215541275.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%AD%E3%83%B3%E3%82%B0%E5%96%98%E3%81%8E%E5%A3%B0%E9%81%B8%E6%89%8B%E6%A8%A9-%E6%9C%AC%E6%97%A5%E3%81%AF%E8%A8%98%E9%8C%B2%E6%9B%B4%E6%96%B0%E3%81%AA%E3%82%89%E3%81%9A/id1572229955?i=1000807104053"
-      },
-      {
-        "artistName": "お笑いラジオアプリGERA",
-        "id": "1000807250274",
-        "name": "#360 三桁人間は聞き耳を立てる。",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/af/3d/86/af3d8642-949b-f630-bc97-816b8f0495b8/mza_3593984030218248192.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/360-%E4%B8%89%E6%A1%81%E4%BA%BA%E9%96%93%E3%81%AF%E8%81%9E%E3%81%8D%E8%80%B3%E3%82%92%E7%AB%8B%E3%81%A6%E3%82%8B/id1729114614?i=1000807250274"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807267792",
-        "name": "バッテリィズ初登場！「エースを唸らせろ！自転車あるある」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c5/4a/36/c54a36d8-ebc0-f606-fb45-231ca511d2de/mza_16191561506287041768.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%82%A3%E3%82%BA%E5%88%9D%E7%99%BB%E5%A0%B4-%E3%82%A8%E3%83%BC%E3%82%B9%E3%82%92%E5%94%B8%E3%82%89%E3%81%9B%E3%82%8D-%E8%87%AA%E8%BB%A2%E8%BB%8A%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B/id1616790646?i=1000807267792"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807112583",
-        "name": "◆292【本編】もう何も言われない",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/48/c7/f248c7ee-17b4-5d09-5eb5-6f5cc4615632/mza_7008107972585035920.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/292-%E6%9C%AC%E7%B7%A8-%E3%82%82%E3%81%86%E4%BD%95%E3%82%82%E8%A8%80%E3%82%8F%E3%82%8C%E3%81%AA%E3%81%84/id1567028358?i=1000807112583"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807380601",
-        "name": "お悩み解消コーナー「相談は踊る」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/73/49/1f73495a-2a38-330a-eb99-38b9cb4f7de2/mza_9579570204226707099.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E6%82%A9%E3%81%BF%E8%A7%A3%E6%B6%88%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC-%E7%9B%B8%E8%AB%87%E3%81%AF%E8%B8%8A%E3%82%8B/id1630372322?i=1000807380601"
-      },
-      {
-        "artistName": "ABCラジオ",
-        "id": "1000807264448",
-        "name": "#85 「足るを知る」(ゲスト：ラランド・サーヤ)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/40/45/0f40456f-8276-697f-182a-dcda6756cda4/mza_790577376325148056.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/85-%E8%B6%B3%E3%82%8B%E3%82%92%E7%9F%A5%E3%82%8B-%E3%82%B2%E3%82%B9%E3%83%88-%E3%83%A9%E3%83%A9%E3%83%B3%E3%83%89-%E3%82%B5%E3%83%BC%E3%83%A4/id1754897606?i=1000807264448"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000806927172",
-        "name": "#45 「スタジオ代、4で割ったらどういう顔するんだろう」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/91/e9/7a/91e97ab8-cec2-9459-fcac-cada3c4504df/mza_2583448431996389686.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1301",
-            "name": "アート",
-            "url": "https://itunes.apple.com/jp/genre/id1301"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/45-%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%E4%BB%A3-4%E3%81%A7%E5%89%B2%E3%81%A3%E3%81%9F%E3%82%89%E3%81%A9%E3%81%86%E3%81%84%E3%81%86%E9%A1%94%E3%81%99%E3%82%8B%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86/id1874531482?i=1000806927172"
-      },
-      {
-        "artistName": "田中渓 / けんすう",
-        "id": "1000807295188",
-        "name": "「今年買ってよかったもの」を聞いたら来年は空手を始めることになった",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/c8/34/a9c834eb-8be3-d198-376c-61ff1457f730/mza_10630730981758151080.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "キャリア"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E4%BB%8A%E5%B9%B4%E8%B2%B7%E3%81%A3%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F%E3%82%82%E3%81%AE-%E3%82%92%E8%81%9E%E3%81%84%E3%81%9F%E3%82%89%E6%9D%A5%E5%B9%B4%E3%81%AF%E7%A9%BA%E6%89%8B%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F/id1866434136?i=1000807295188"
-      },
-      {
-        "artistName": "ＣＢＣラジオ",
-        "id": "1000807146144",
-        "name": "#114 （2026年12月5日放送分）真誠presents　大久保佳代子・森本しんたろうのどうぞご自由に　",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/5a/e5/625ae560-b366-a1b9-e25a-e6a2abc2e930/mza_18196279044627825655.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/114-2026%E5%B9%B412%E6%9C%885%E6%97%A5%E6%94%BE%E9%80%81%E5%88%86-%E7%9C%9F%E8%AA%A0presents-%E5%A4%A7%E4%B9%85%E4%BF%9D%E4%BD%B3%E4%BB%A3%E5%AD%90-%E6%A3%AE%E6%9C%AC%E3%81%97%E3%82%93%E3%81%9F%E3%82%8D%E3%81%86%E3%81%AE%E3%81%A9%E3%81%86%E3%81%9E%E3%81%94%E8%87%AA%E7%94%B1%E3%81%AB/id1794070876?i=1000807146144"
-      },
-      {
-        "artistName": "ゆるコンピュータ科学ラジオ",
-        "id": "1000807199542",
-        "name": "AIで人類が絶滅するのか、結論を教えます。",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c0/aa/e1/c0aae13c-8ef1-4769-178e-25e2fb10df21/mza_14172596713499811896.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1318",
-            "name": "テクノロジー",
-            "url": "https://itunes.apple.com/jp/genre/id1318"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ai%E3%81%A7%E4%BA%BA%E9%A1%9E%E3%81%8C%E7%B5%B6%E6%BB%85%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B-%E7%B5%90%E8%AB%96%E3%82%92%E6%95%99%E3%81%88%E3%81%BE%E3%81%99/id1604353315?i=1000807199542"
-      },
-      {
-        "artistName": "Narumi Shikiya",
-        "id": "1000807314603",
-        "name": "第435回｜テキサスの白人主婦とハンドソープをかけて戦ったんですが...",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/9e/2e/2a9e2e90-db99-6ff7-fd34-c93c436aafc0/mza_11625427767869827119.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC435%E5%9B%9E-%E3%83%86%E3%82%AD%E3%82%B5%E3%82%B9%E3%81%AE%E7%99%BD%E4%BA%BA%E4%B8%BB%E5%A9%A6%E3%81%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%82%BD%E3%83%BC%E3%83%97%E3%82%92%E3%81%8B%E3%81%91%E3%81%A6%E6%88%A6%E3%81%A3%E3%81%9F%E3%82%93%E3%81%A7%E3%81%99%E3%81%8C/id1433994353?i=1000807314603"
-      },
-      {
-        "artistName": "MBSラジオ",
-        "id": "1000807323049",
-        "name": "高橋洋一「防衛費66.3兆円」「消費減税法案、本会議採決の行方は？」「日銀、1.5%への利上げへ」「情報漏洩の楽天証券が会見」「共同通信が中国へ誤送金？」12月14日",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/3b/6b/5b3b6b03-3925-810c-1b5c-c7545094aff0/mza_2114377704529958774.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E9%AB%98%E6%A9%8B%E6%B4%8B%E4%B8%80-%E9%98%B2%E8%A1%9B%E8%B2%BB66-3%E5%85%86%E5%86%86-%E6%B6%88%E8%B2%BB%E6%B8%9B%E7%A8%8E%E6%B3%95%E6%A1%88-%E6%9C%AC%E4%BC%9A%E8%AD%B0%E6%8E%A1%E6%B1%BA%E3%81%AE%E8%A1%8C%E6%96%B9%E3%81%AF-%E6%97%A5%E9%8A%80-1-5-%E3%81%B8%E3%81%AE%E5%88%A9%E4%B8%8A%E3%81%92%E3%81%B8-%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AE%E6%A5%BD%E5%A4%A9%E8%A8%BC%E5%88%B8%E3%81%8C%E4%BC%9A%E8%A6%8B/id1588682529?i=1000807323049"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000806924195",
-        "name": "DBDB溜まりました",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/9d/e5/2f9de59e-a5f1-cdcc-fcf4-10147dc0653d/mza_15957388945670520250.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "趣味"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/dbdb%E6%BA%9C%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F/id1533649648?i=1000806924195"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807380349",
-        "name": "ゲストコーナー：2026年のベストバイ。神崎さんおすすめの美容グッズ ／ 美容家・神崎恵さん",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/73/49/1f73495a-2a38-330a-eb99-38b9cb4f7de2/mza_9579570204226707099.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B2%E3%82%B9%E3%83%88%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC-2026%E5%B9%B4%E3%81%AE%E3%83%99%E3%82%B9%E3%83%88%E3%83%90%E3%82%A4-%E7%A5%9E%E5%B4%8E%E3%81%95%E3%82%93%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%81%AE%E7%BE%8E%E5%AE%B9%E3%82%B0%E3%83%83%E3%82%BA-%E7%BE%8E%E5%AE%B9%E5%AE%B6-%E7%A5%9E%E5%B4%8E%E6%81%B5%E3%81%95%E3%82%93/id1630372322?i=1000807380349"
-      },
-      {
-        "artistName": "BBC World Service",
-        "id": "1000807371347",
-        "name": "World leaders gathering in Florida ahead of G20 summit",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ff/ba/26/ffba2647-2ec9-3e51-98c5-24faa9f819bb/mza_12808150590932752933.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/world-leaders-gathering-in-florida-ahead-of-g20-summit/id135067274?i=1000807371347"
-      },
-      {
-        "artistName": "TiesBrick",
-        "id": "1000807394599",
-        "name": "フジモンにプライベートで圧倒された大島...ダウ90000の〇〇メンバー争奪戦!?新ワード誕生!!「芸能人の体感年齢」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/81/c7/6a81c7a4-3d5e-886f-d7fb-ad6e9acf477b/mza_4022317806854128434.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%95%E3%82%B8%E3%83%A2%E3%83%B3%E3%81%AB%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%A7%E5%9C%A7%E5%80%92%E3%81%95%E3%82%8C%E3%81%9F%E5%A4%A7%E5%B3%B6-%E3%83%80%E3%82%A690000%E3%81%AE-%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%BA%89%E5%A5%AA%E6%88%A6-%E6%96%B0%E3%83%AF%E3%83%BC%E3%83%89%E8%AA%95%E7%94%9F-%E8%8A%B8%E8%83%BD%E4%BA%BA%E3%81%AE%E4%BD%93%E6%84%9F%E5%B9%B4%E9%BD%A2/id1645972214?i=1000807394599"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807338975",
-        "name": "12月14日　前回に続いて、色褪せない映画を武田鉄矢さんの視点で語ります。",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1f/20/c1/1f20c191-9581-fff6-08da-5999d128fdf8/mza_12520134229506692583.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8814%E6%97%A5-%E5%89%8D%E5%9B%9E%E3%81%AB%E7%B6%9A%E3%81%84%E3%81%A6-%E8%89%B2%E8%A4%AA%E3%81%9B%E3%81%AA%E3%81%84%E6%98%A0%E7%94%BB%E3%82%92%E6%AD%A6%E7%94%B0%E9%89%84%E7%9F%A2%E3%81%95%E3%82%93%E3%81%AE%E8%A6%96%E7%82%B9%E3%81%A6-%E8%AA%9E%E3%82%8A%E3%81%BE%E3%81%99/id625024986?i=1000807338975"
-      },
-      {
-        "artistName": "ラジオNIKKEI",
-        "id": "1000807313122",
-        "name": "12月14日（月）首相 トランプ氏に安保強化を説明へ、 EV補助金 27年1月登録車から再開で調整",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/f3/2d/6cf32dbf-7c87-f936-792b-5ccfac343864/mza_12698989723712464214.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8814%E6%97%A5-%E6%9C%88-%E9%A6%96%E7%9B%B8-%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E6%B0%8F%E3%81%AB%E5%AE%89%E4%BF%9D%E5%BC%B7%E5%8C%96%E3%82%92%E8%AA%AC%E6%98%8E%E3%81%B8-ev%E8%A3%9C%E5%8A%A9%E9%87%91-27%E5%B9%B41%E6%9C%88%E7%99%BB%E9%8C%B2%E8%BB%8A%E3%81%8B%E3%82%89%E5%86%8D%E9%96%8B%E3%81%A7%E8%AA%BF%E6%95%B4/id1627014612?i=1000807313122"
-      },
-      {
-        "artistName": "POKOPEA",
-        "id": "1000807289195",
-        "name": "#89 汚い部屋ほど探し物でドパれる",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/32/f9/d032f9dc-e042-fd6c-524e-c237a25dca25/mza_7825738791001692436.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ドキュメンタリー"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/89-%E6%B1%9A%E3%81%84%E9%83%A8%E5%B1%8B%E3%81%BB%E3%81%A9%E6%8E%A2%E3%81%97%E7%89%A9%E3%81%A7%E3%83%89%E3%83%91%E3%82%8C%E3%82%8B/id1818355288?i=1000807289195"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807338352",
-        "name": "きしたかの高野正成を笑わせろ！２０２６ウィンター。スタッフにブチギレ？！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/ce/0d/14ce0dac-e3bd-343c-ad91-8f633cd4039e/mza_2473095015787176370.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8D%E3%81%97%E3%81%9F%E3%81%8B%E3%81%AE%E9%AB%98%E9%87%8E%E6%AD%A3%E6%88%90%E3%82%92%E7%AC%91%E3%82%8F%E3%81%9B%E3%82%8D-%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%96%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%81%AB%E3%83%96%E3%83%81%E3%82%AE%E3%83%AC/id1651797030?i=1000807338352"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807392710",
-        "name": "【森永康平】2026年12月14日　相次いで発表された経済指標が表す家計の厳しさと二極化",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a8/84/33/a884331e-f996-9d45-9dc2-bbe69fd7a68f/mza_4387141861034479505.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%A3%AE%E6%B0%B8%E5%BA%B7%E5%B9%B3-2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E7%9B%B8%E6%AC%A1%E3%81%84%E3%81%A7%E7%99%BA%E8%A1%A8%E3%81%95%E3%82%8C%E3%81%9F%E7%B5%8C%E6%B8%88%E6%8C%87%E6%A8%99%E3%81%8C%E8%A1%A8%E3%81%99%E5%AE%B6%E8%A8%88%E3%81%AE%E5%8E%B3%E3%81%97%E3%81%95%E3%81%A8%E4%BA%8C%E6%A5%B5%E5%8C%96/id1623140336?i=1000807392710"
-      },
-      {
-        "artistName": "元証券マン　しんさん",
-        "id": "1000807388787",
-        "name": "【速報】食料品消費税減税法案、参議院で９票差可決！27年4月から実施へ！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/37/78/eb377824-6a35-1c00-85ba-f55f73a8ce8f/mza_16563277299036622063.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "投資"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E9%80%9F%E5%A0%B1-%E9%A3%9F%E6%96%99%E5%93%81%E6%B6%88%E8%B2%BB%E7%A8%8E%E6%B8%9B%E7%A8%8E%E6%B3%95%E6%A1%88-%E5%8F%82%E8%AD%B0%E9%99%A2%E3%81%A7%EF%BC%99%E7%A5%A8%E5%B7%AE%E5%8F%AF%E6%B1%BA-27%E5%B9%B44%E6%9C%88%E3%81%8B%E3%82%89%E5%AE%9F%E6%96%BD%E3%81%B8/id1775130625?i=1000807388787"
-      },
-      {
-        "artistName": "プレジデント社",
-        "id": "1000807269968",
-        "name": "#665　作業量は2割減り､ミスが増える…デスクワーカー800人を2年調べてわかった｢がんばらなくていい曜日･時間帯｣",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/c7/1c/b2c71c98-476e-cb99-3e9a-98bfeb896ce3/mza_5066013711821834175.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ビジネスニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/665-%E4%BD%9C%E6%A5%AD%E9%87%8F%E3%81%AF2%E5%89%B2%E6%B8%9B%E3%82%8A-%E3%83%9F%E3%82%B9%E3%81%8C%E5%A2%97%E3%81%88%E3%82%8B-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%AF%E3%83%BC%E3%82%AB%E3%83%BC800%E4%BA%BA%E3%82%922%E5%B9%B4%E8%AA%BF%E3%81%B9%E3%81%A6%E3%82%8F%E3%81%8B%E3%81%A3%E3%81%9F-%E3%81%8C%E3%82%93%E3%81%B0%E3%82%89%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%84%E3%81%84%E6%9B%9C%E6%97%A5/id1525273315?i=1000807269968"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000806679236",
-        "name": "2026年11月21日放送 朝井リョウと加藤千恵のオールナイトニッポン0",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/72/79/d57279e1-1174-29f5-b4e6-3092f1833715/mza_17684997037637783212.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ブック"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B411%E6%9C%8821%E6%97%A5%E6%94%BE%E9%80%81-%E6%9C%9D%E4%BA%95%E3%83%AA%E3%83%A7%E3%82%A6%E3%81%A8%E5%8A%A0%E8%97%A4%E5%8D%83%E6%81%B5%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B30/id1852955890?i=1000806679236"
-      },
-      {
-        "artistName": "百々千晴",
-        "id": "1000807244318",
-        "name": "【dodo on air#69】しんちゃんに春が来た！そしてマリナからの重大発表！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/b3/67/0cb36739-d1ed-eca1-4a3d-22cb22057ea8/mza_10202837880652558531.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ファッション／美容"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/dodo-on-air-69-%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%E3%81%AB%E6%98%A5%E3%81%8C%E6%9D%A5%E3%81%9F-%E3%81%9D%E3%81%97%E3%81%A6%E3%83%9E%E3%83%AA%E3%83%8A%E3%81%8B%E3%82%89%E3%81%AE%E9%87%8D%E5%A4%A7%E7%99%BA%E8%A1%A8/id1832239473?i=1000807244318"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807393317",
-        "name": "【古谷経衡】2026年12月14日　世田谷一家殺害事件、未解決のまま26年",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/f3/01/20f3011f-ff4a-be70-9e1f-1b978d9087e8/mza_15866456589363099313.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E5%8F%A4%E8%B0%B7%E7%B5%8C%E8%A1%A1-2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E4%B8%96%E7%94%B0%E8%B0%B7%E4%B8%80%E5%AE%B6%E6%AE%BA%E5%AE%B3%E4%BA%8B%E4%BB%B6-%E6%9C%AA%E8%A7%A3%E6%B1%BA%E3%81%AE%E3%81%BE%E3%81%BE26%E5%B9%B4/id254180252?i=1000807393317"
-      },
-      {
-        "artistName": "Nikkei Business Publications, Inc.",
-        "id": "1000807302704",
-        "name": "第1002回「AI大予測2027⇒2050～AI社会実装予測～」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ea/e2/61eae2c5-6c14-0902-e8ea-06927d2262a2/mza_17025096904668109424.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1321",
-            "name": "ビジネス",
-            "url": "https://itunes.apple.com/jp/genre/id1321"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC1002%E5%9B%9E-ai%E5%A4%A7%E4%BA%88%E6%B8%AC2027-2050-ai%E7%A4%BE%E4%BC%9A%E5%AE%9F%E8%A3%85%E4%BA%88%E6%B8%AC/id265250079?i=1000807302704"
-      },
-      {
-        "artistName": "usutaku/gomichan",
-        "id": "1000807333779",
-        "name": "2026年12月14日: NanoBanana 3登場！GoogleのAIグラス、Claude Duet全ユーザーに提供開始",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/30/c1/6230c199-e2ff-eb51-2644-73bb49dee8a3/mza_10389596047541796505.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1318",
-            "name": "テクノロジー",
-            "url": "https://itunes.apple.com/jp/genre/id1318"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8814%E6%97%A5-nanobanana-3%E7%99%BB%E5%A0%B4-google%E3%81%AEai%E3%82%B0%E3%83%A9%E3%82%B9-claude-duet%E5%85%A8%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AB%E6%8F%90%E4%BE%9B%E9%96%8B%E5%A7%8B/id1795710724?i=1000807333779"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807393019",
-        "name": "【阿佐ヶ谷姉妹／森永康平】2026年12月14日　みんなの2026＋今日のニュース（暮らし後回し 高市政権に抗議の集会／エンゲル係数答弁 なぜ自慢気な口調？／茨城県議選 自民10人落選  ）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/25/25/37/2525375c-406a-fa71-618c-a77ab1b29c32/mza_7486032541438442807.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E9%98%BF%E4%BD%90%E3%83%B6%E8%B0%B7%E5%A7%89%E5%A6%B9-%E6%A3%AE%E6%B0%B8%E5%BA%B7%E5%B9%B3-2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE2026-%E4%BB%8A%E6%97%A5%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-%E6%9A%AE%E3%82%89%E3%81%97%E5%BE%8C%E5%9B%9E%E3%81%97-%E9%AB%98%E5%B8%82%E6%94%BF%E6%A8%A9%E3%81%AB%E6%8A%97%E8%AD%B0%E3%81%AE%E9%9B%86%E4%BC%9A/id265579439?i=1000807393019"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807112630",
-        "name": "ゲスト：ゲッターズ飯田さん＆稲葉友さん「田中みな実、占いの結果でマウントをとる」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/d5/1c/4ad51cb9-bfed-06ba-9570-785d7a5404bc/mza_3833995816838675219.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1304",
-            "name": "教育",
-            "url": "https://itunes.apple.com/jp/genre/id1304"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B2%E3%82%B9%E3%83%88-%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA%E9%A3%AF%E7%94%B0%E3%81%95%E3%82%93-%E7%A8%B2%E8%91%89%E5%8F%8B%E3%81%95%E3%82%93-%E7%94%B0%E4%B8%AD%E3%81%BF%E3%81%AA%E5%AE%9F-%E5%8D%A0%E3%81%84%E3%81%AE%E7%B5%90%E6%9E%9C%E3%81%A7%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%88%E3%82%92%E3%81%A8%E3%82%8B/id1772608512?i=1000807112630"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807388845",
-        "name": "Ep.231「最終回直前！『ポリティカルパン』を政治好きが解像度高く語る」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "政治"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ep-231-%E6%9C%80%E7%B5%82%E5%9B%9E%E7%9B%B4%E5%89%8D-%E3%83%9D%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%91%E3%83%B3-%E3%82%92%E6%94%BF%E6%B2%BB%E5%A5%BD%E3%81%8D%E3%81%8C%E8%A7%A3%E5%83%8F%E5%BA%A6%E9%AB%98%E3%81%8F%E8%AA%9E%E3%82%8B/id1677468935?i=1000807388845"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807057492",
-        "name": "東京を見つめ直したい",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/b7/ad/81b7ad19-b1d5-1aa9-615b-47d437af0ffb/mza_14090828405948449691.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "フード"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%9D%B1%E4%BA%AC%E3%82%92%E8%A6%8B%E3%81%A4%E3%82%81%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%84/id1891885839?i=1000807057492"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807380578",
-        "name": "リスナー情報コーナー(月) 集まれ！全国アレコレ物産展：この１年間のご当地情報振り返り",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/73/49/1f73495a-2a38-330a-eb99-38b9cb4f7de2/mza_9579570204226707099.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E6%83%85%E5%A0%B1%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC-%E6%9C%88-%E9%9B%86%E3%81%BE%E3%82%8C-%E5%85%A8%E5%9B%BD%E3%82%A2%E3%83%AC%E3%82%B3%E3%83%AC%E7%89%A9%E7%94%A3%E5%B1%95-%E3%81%93%E3%81%AE%EF%BC%91%E5%B9%B4%E9%96%93%E3%81%AE%E3%81%94%E5%BD%93%E5%9C%B0%E6%83%85%E5%A0%B1%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/id1630372322?i=1000807380578"
-      },
-      {
-        "artistName": "BBC Radio",
-        "id": "1000806755777",
-        "name": "The future of Vietnam’s coffee",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/98/35/ba9835eb-1ef3-60e4-bf05-3d141b8d1c7a/mza_3844641997714022659.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/the-future-of-vietnams-coffee/id262026947?i=1000806755777"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000807400070",
-        "name": "[2026年12月12日(土)]放送分サンドウィッチマン ザ・ラジオショー サタデー",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f4/96/f9/f496f913-add1-c9fd-091d-067cffce3084/mza_15033774289312899004.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8812%E6%97%A5-%E5%9C%9F-%E6%94%BE%E9%80%81%E5%88%86%E3%82%B5%E3%83%B3%E3%83%89%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%83%9E%E3%83%B3-%E3%82%B6-%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%B7%E3%83%A7%E3%83%BC-%E3%82%B5%E3%82%BF%E3%83%87%E3%83%BC/id1589411607?i=1000807400070"
-      },
-      {
-        "artistName": "ラジオNIKKEI",
-        "id": "1000807315578",
-        "name": "12月14日（月）日産 アメリカ3工場に2200億円投資、 職場の忘年会 参加意向は5割超",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/1c/7a/d91c7aae-d9ef-5c3a-b447-06c73d2e59a9/mza_17733967575770143662.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ビジネスニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8814%E6%97%A5-%E6%9C%88-%E6%97%A5%E7%94%A3-%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB3%E5%B7%A5%E5%A0%B4%E3%81%AB2200%E5%84%84%E5%86%86%E6%8A%95%E8%B3%87-%E8%81%B7%E5%A0%B4%E3%81%AE%E5%BF%98%E5%B9%B4%E4%BC%9A-%E5%8F%82%E5%8A%A0%E6%84%8F%E5%90%91%E3%81%AF5%E5%89%B2%E8%B6%85/id1542073848?i=1000807315578"
-      },
-      {
-        "artistName": "上坂あゆ美 / 鵜飼ヨシキ",
-        "id": "1000807267506",
-        "name": "#241　まだ間に合う❗️この番組の今までのあらすじ✨",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/a6/60/e8a66048-8438-25fe-085e-86187a68dd2b/mza_7259764250030976477.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/241-%E3%81%BE%E3%81%A0%E9%96%93%E3%81%AB%E5%90%88%E3%81%86-%E3%81%93%E3%81%AE%E7%95%AA%E7%B5%84%E3%81%AE%E4%BB%8A%E3%81%BE%E3%81%A7%E3%81%AE%E3%81%82%E3%82%89%E3%81%99%E3%81%98/id1726626112?i=1000807267506"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807270070",
-        "name": "2026年12月14日　髭男爵　ルネッサンスラジオ",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/49/70/6b/49706b02-3a77-73da-f63d-d7b1a4622400/mza_11126818937481296701.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E9%AB%AD%E7%94%B7%E7%88%B5-%E3%83%AB%E3%83%8D%E3%83%83%E3%82%B5%E3%83%B3%E3%82%B9%E3%83%A9%E3%82%B8%E3%82%AA/id312283144?i=1000807270070"
-      },
-      {
-        "artistName": "i-deal, Inc",
-        "id": "1000807341322",
-        "name": "AIブームに便乗する窃盗ビジネス:The New Gold Rush for Cargo Thieves",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/6b/4e/746b4e63-1e59-a361-71cf-c61fa1f8e63f/mza_5015130455789899146.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ai%E3%83%96%E3%83%BC%E3%83%A0%E3%81%AB%E4%BE%BF%E4%B9%97%E3%81%99%E3%82%8B%E7%AA%83%E7%9B%97%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9-the-new-gold-rush-for-cargo-thieves/id661961611?i=1000807341322"
-      },
-      {
-        "artistName": "ケビン (Kevin's English Room)",
-        "id": "1000807388696",
-        "name": "スシローがアメリカに１号店をオープンした",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/a6/09/48/a6094829-27bc-40d1-1715-358cf7295b73/mza_2616815330632459089.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B9%E3%82%B7%E3%83%AD%E3%83%BC%E3%81%8C%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AB%EF%BC%91%E5%8F%B7%E5%BA%97%E3%82%92%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%9F/id1518322346?i=1000807388696"
-      },
-      {
-        "artistName": "FM大阪",
-        "id": "1000807358536",
-        "name": "【2026年12月12日OA】TENGA茶屋　出演者：ケンドーコバヤシ、ニッポンの社長、紗倉まな",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/b7/96/deb796f9-f13e-4e2d-cce2-877dbc2d190a/mza_8537365384567978735.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%8812%E6%97%A5oa-tenga%E8%8C%B6%E5%B1%8B-%E5%87%BA%E6%BC%94%E8%80%85-%E3%82%B1%E3%83%B3%E3%83%89%E3%83%BC%E3%82%B3%E3%83%90%E3%83%A4%E3%82%B7-%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%81%AE%E7%A4%BE%E9%95%B7-%E7%B4%97%E5%80%89%E3%81%BE%E3%81%AA/id1731934400?i=1000807358536"
-      },
-      {
-        "artistName": "Chronicle",
-        "id": "1000807304853",
-        "name": "【12月14日】今日からフロリダで開催のG20、狙いや期待は？",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8814%E6%97%A5-%E4%BB%8A%E6%97%A5%E3%81%8B%E3%82%89%E3%83%95%E3%83%AD%E3%83%AA%E3%83%80%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%AEg20-%E7%8B%99%E3%81%84%E3%82%84%E6%9C%9F%E5%BE%85%E3%81%AF/id1608666340?i=1000807304853"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000807393790",
-        "name": "#48　「それこそ…」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/2f/3e/ab2f3ee6-734f-6bb3-04d2-f3cff3c1e807/mza_8325502997855215423.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/48-%E3%81%9D%E3%82%8C%E3%81%93%E3%81%9D/id1866798708?i=1000807393790"
-      },
-      {
-        "artistName": "ABCラジオ",
-        "id": "1000807318687",
-        "name": "#115 パートナー:ネコニスズ(2026年12月7日OA)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/92/da/1392dafb-4fab-e425-4528-c9a87da9c64b/mza_9893030222577931195.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/115-%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC-%E3%83%8D%E3%82%B3%E3%83%8B%E3%82%B9%E3%82%BA-2026%E5%B9%B412%E6%9C%887%E6%97%A5oa/id1840364752?i=1000807318687"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807378423",
-        "name": "オープニングトーク",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/73/49/1f73495a-2a38-330a-eb99-38b9cb4f7de2/mza_9579570204226707099.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%88%E3%83%BC%E3%82%AF/id1630372322?i=1000807378423"
-      },
-      {
-        "artistName": "J-WAVE",
-        "id": "1000807302507",
-        "name": "世界一のフーディー浜田岳文さんの2026ベスト食",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/a5/93/8ba593f8-0c4c-3830-f57e-57835566db2f/mza_18397280052365579161.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "フード"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E4%B8%96%E7%95%8C%E4%B8%80%E3%81%AE%E3%83%95%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E6%B5%9C%E7%94%B0%E5%B2%B3%E6%96%87%E3%81%95%E3%82%93%E3%81%AE2026%E3%83%99%E3%82%B9%E3%83%88%E9%A3%9F/id1805510525?i=1000807302507"
-      },
-      {
-        "artistName": "相田周二 酒井健太 DJ松永 小嶋陽菜",
-        "id": "1000807389921",
-        "name": "「彼女・妻の文句を一生聞き続ける」＃76",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/e1/33/d9e1334d-0416-a2ee-2dbc-cba1afcac2b2/mza_14889082782651174408.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "コメディ・インタビュー"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E5%BD%BC%E5%A5%B3-%E5%A6%BB%E3%81%AE%E6%96%87%E5%8F%A5%E3%82%92%E4%B8%80%E7%94%9F%E8%81%9E%E3%81%8D%E7%B6%9A%E3%81%91%E3%82%8B-76/id1749392265?i=1000807389921"
-      },
-      {
-        "artistName": "TBS GLOWDIA",
-        "id": "1000807259250",
-        "name": "＃１１８「気づいたら３７歳」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/7b/86/e07b8661-c5cd-dee6-dabe-e752ae911cbd/mza_15588913136361297069.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%EF%BC%91%EF%BC%91%EF%BC%98-%E6%B0%97%E3%81%A5%E3%81%84%E3%81%9F%E3%82%89%EF%BC%93%EF%BC%97%E6%AD%B3/id1767285829?i=1000807259250"
-      },
-      {
-        "artistName": "COTEN inc.",
-        "id": "1000806639140",
-        "name": "【特別編】9.11ショック！平和の脆さを知った男がパワーを求めるまで【COTEN RADIO ピーター・ティール編6】",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/03/36/de033667-c764-74db-81bb-ed93f24dfdb9/mza_926978629638922408.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1487",
-            "name": "歴史",
-            "url": "https://itunes.apple.com/jp/genre/id1487"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E7%B7%A8-9-11%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF-%E5%B9%B3%E5%92%8C%E3%81%AE%E8%84%86%E3%81%95%E3%82%92%E7%9F%A5%E3%81%A3%E3%81%9F%E7%94%B7%E3%81%8C%E3%83%91%E3%83%AF%E3%83%BC%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E3%81%BE%E3%81%A7-coten-radio-%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E7%B7%A86/id1450522865?i=1000806639140"
-      },
-      {
-        "artistName": "KODANSHA",
-        "id": "1000807302684",
-        "name": "#346【メッセージ回】お金のプロたちからのアドバイス",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/f2/38/94f238ad-1176-6455-dbf2-fcbce5f5850f/mza_7316750902356857247.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "趣味"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/346-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%9B%9E-%E3%81%8A%E9%87%91%E3%81%AE%E3%83%97%E3%83%AD%E3%81%9F%E3%81%A1%E3%81%8B%E3%82%89%E3%81%AE%E3%82%A2%E3%83%89%E3%83%90%E3%82%A4%E3%82%B9/id1689327807?i=1000807302684"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000807395225",
-        "name": "ep343 いよいよ『xxx』の季節",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/30/71/49/307149b6-fa67-e54b-9adc-5c9b8241893b/mza_3014605504119115102.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ep343-%E3%81%84%E3%82%88%E3%81%84%E3%82%88-xxx-%E3%81%AE%E5%AD%A3%E7%AF%80/id1513072190?i=1000807395225"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807393741",
-        "name": "【玉城デニー】2026年12月14日　前沖縄県知事 在日米軍や子どもの貧困などいま沖縄が抱える問題について",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ce/78/72/ce78726a-8f05-71c9-ae52-b76007425feb/mza_12899512046922943459.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%8E%89%E5%9F%8E%E3%83%87%E3%83%8B%E3%83%BC-2026%E5%B9%B412%E6%9C%8814%E6%97%A5-%E5%89%8D%E6%B2%96%E7%B8%84%E7%9C%8C%E7%9F%A5%E4%BA%8B-%E5%9C%A8%E6%97%A5%E7%B1%B3%E8%BB%8D%E3%82%84%E5%AD%90%E3%81%A9%E3%82%82%E3%81%AE%E8%B2%A7%E5%9B%B0%E3%81%AA%E3%81%A9%E3%81%84%E3%81%BE%E6%B2%96%E7%B8%84%E3%81%8C%E6%8A%B1%E3%81%88%E3%82%8B%E5%95%8F%E9%A1%8C%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/id254179829?i=1000807393741"
-      },
-      {
-        "artistName": "JAPAN FM NETWORK",
-        "id": "1000807242697",
-        "name": "#20 男は「女友達」いらない!!",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/3f/1d/133f1d0c-6629-d0e0-d0bf-bd0287981847/mza_5438452287286983898.png/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/20-%E7%94%B7%E3%81%AF-%E5%A5%B3%E5%8F%8B%E9%81%94-%E3%81%84%E3%82%89%E3%81%AA%E3%81%84/id6795033465?i=1000807242697"
-      },
-      {
-        "artistName": "ABC News",
-        "id": "1000807349973",
-        "name": "Full Episode: Sunday, December 13, 2026",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/04/87/fc/0487fce8-f8e7-bd55-6ea7-8049ddc38283/mza_3571144145691234773.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/full-episode-sunday-december-13-2026/id218916008?i=1000807349973"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807370328",
-        "name": "「外国人政策・排外主義」で人気取りをする日本政治、これでいいのか？／別冊ラジマガコラム「砂鉄の気になるこれまでのアレ！」#1（2026年12月14日放送分）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/65/d4/d665d438-0101-da4e-f03f-f7da2541e988/mza_12948538807231721137.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E5%A4%96%E5%9B%BD%E4%BA%BA%E6%94%BF%E7%AD%96-%E6%8E%92%E5%A4%96%E4%B8%BB%E7%BE%A9-%E3%81%A7%E4%BA%BA%E6%B0%97%E5%8F%96%E3%82%8A%E3%82%92%E3%81%99%E3%82%8B%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB-%E3%81%93%E3%82%8C%E3%81%A7%E3%81%84%E3%81%84%E3%81%AE%E3%81%8B-%E5%88%A5%E5%86%8A%E3%83%A9%E3%82%B8%E3%83%9E%E3%82%AC%E3%82%B3%E3%83%A9%E3%83%A0-%E7%A0%82%E9%89%84%E3%81%AE%E6%B0%97%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E3%82%A2%E3%83%AC/id6797380839?i=1000807370328"
-      },
-      {
-        "artistName": "ラジオ関西",
-        "id": "1000805876756",
-        "name": "#275　怪談「マラカス教室」（ゲスト：番場ほのか）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2c/8f/e6/2c8fe6a3-b8ef-3e6d-a77c-1e44b1f1bddc/mza_15378513102382600018.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/275-%E6%80%AA%E8%AB%87-%E3%83%9E%E3%83%A9%E3%82%AB%E3%82%B9%E6%95%99%E5%AE%A4-%E3%82%B2%E3%82%B9%E3%83%88-%E7%95%AA%E5%A0%B4%E3%81%BB%E3%81%AE%E3%81%8B/id1575465539?i=1000805876756"
-      },
-      {
-        "artistName": "FUBI",
-        "id": "1000807302700",
-        "name": "朝食抜きはNG？血糖値スパイクは？食べる時間と栄養の最新エビデンス【ゲスト：杉本南先生】",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3f/fb/55/3ffb553c-92e1-c082-2347-9b622adc333a/mza_16677087983223526230.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1512",
-            "name": "健康／フィットネス",
-            "url": "https://itunes.apple.com/jp/genre/id1512"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%9C%9D%E9%A3%9F%E6%8A%9C%E3%81%8D%E3%81%AFng-%E8%A1%80%E7%B3%96%E5%80%A4%E3%82%B9%E3%83%91%E3%82%A4%E3%82%AF%E3%81%AF-%E9%A3%9F%E3%81%B9%E3%82%8B%E6%99%82%E9%96%93%E3%81%A8%E6%A0%84%E9%A4%8A%E3%81%AE%E6%9C%80%E6%96%B0%E3%82%A8%E3%83%93%E3%83%87%E3%83%B3%E3%82%B9-%E3%82%B2%E3%82%B9%E3%83%88-%E6%9D%89%E6%9C%AC%E5%8D%97%E5%85%88%E7%94%9F/id1822776290?i=1000807302700"
-      },
-      {
-        "artistName": "Lindsay McMahon and Michelle Kaplan",
-        "id": "1000807374084",
-        "name": "Should You Say Speak or Speak Out?",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/a1/13/cba113a7-999d-3c3d-a594-900adb69624e/mza_7992161192502469150.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/should-you-say-speak-or-speak-out/id751574016?i=1000807374084"
-      },
-      {
-        "artistName": "Sakura English",
-        "id": "1000807325879",
-        "name": "【レベルアップ編】かたまりで聞くから聞き取れる！英語リスニング【413】",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/10/f3/4910f37f-56d2-8ddd-cc78-ce621375daab/mza_4367867048671215146.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E7%B7%A8-%E3%81%8B%E3%81%9F%E3%81%BE%E3%82%8A%E3%81%A7%E8%81%9E%E3%81%8F%E3%81%8B%E3%82%89%E8%81%9E%E3%81%8D%E5%8F%96%E3%82%8C%E3%82%8B-%E8%8B%B1%E8%AA%9E%E3%83%AA%E3%82%B9%E3%83%8B%E3%83%B3%E3%82%B0-413/id1515771190?i=1000807325879"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000806740276",
-        "name": "ep.270  見てぇ～！！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9e/de/8a/9ede8a4d-6a11-35d2-9be4-eb12941261f4/mza_1058715530783578533.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ep-270-%E8%A6%8B%E3%81%A6%E3%81%87/id1588687062?i=1000806740276"
-      },
-      {
-        "artistName": "井上咲楽",
-        "id": "1000807318033",
-        "name": "#41 スマホのロックアプリ、おすすめです！！！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/9a/f0/969af03b-ab70-186a-bb7f-228c0753e89a/mza_14672554288353629624.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "恋愛関係"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/41-%E3%82%B9%E3%83%9E%E3%83%9B%E3%81%AE%E3%83%AD%E3%83%83%E3%82%AF%E3%82%A2%E3%83%97%E3%83%AA-%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%81%A7%E3%81%99/id1820957088?i=1000807318033"
-      },
-      {
-        "artistName": "Yuru Minzokugaku Radio",
-        "id": "1000807251333",
-        "name": "静岡に行き、マッチョの墓を見た。【井川旅行】#209",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/26/04/7326049c-8c31-2e34-7cf2-4fe1189bfed3/mza_16067828230869692352.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "コース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E9%9D%99%E5%B2%A1%E3%81%AB%E8%A1%8C%E3%81%8D-%E3%83%9E%E3%83%83%E3%83%81%E3%83%A7%E3%81%AE%E5%A2%93%E3%82%92%E8%A6%8B%E3%81%9F-%E4%BA%95%E5%B7%9D%E6%97%85%E8%A1%8C-209/id1669005447?i=1000807251333"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807380540",
-        "name": "生活情報コーナー：年末年始のお出かけにも大活躍！今年大流行したポケッタブル・リュック、その最新アイテムをご紹介！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/73/49/1f73495a-2a38-330a-eb99-38b9cb4f7de2/mza_9579570204226707099.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%94%9F%E6%B4%BB%E6%83%85%E5%A0%B1%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%81%8A%E5%87%BA%E3%81%8B%E3%81%91%E3%81%AB%E3%82%82%E5%A4%A7%E6%B4%BB%E8%BA%8D-%E4%BB%8A%E5%B9%B4%E5%A4%A7%E6%B5%81%E8%A1%8C%E3%81%97%E3%81%9F%E3%83%9D%E3%82%B1%E3%83%83%E3%82%BF%E3%83%96%E3%83%AB-%E3%83%AA%E3%83%A5%E3%83%83%E3%82%AF-%E3%81%9D%E3%81%AE%E6%9C%80%E6%96%B0%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B/id1630372322?i=1000807380540"
-      },
-      {
-        "artistName": "Chronicle",
-        "id": "1000807173008",
-        "name": "【ニュース小話 #244】ネタニヤフ首相退陣。今後の注目ポイントはどこに？",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/d6/6a/62d66ae0-7706-e917-50f9-409840bca97e/mza_14684469007689887928.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%B0%8F%E8%A9%B1-244-%E3%83%8D%E3%82%BF%E3%83%8B%E3%83%A4%E3%83%95%E9%A6%96%E7%9B%B8%E9%80%80%E9%99%A3-%E4%BB%8A%E5%BE%8C%E3%81%AE%E6%B3%A8%E7%9B%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AF%E3%81%A9%E3%81%93%E3%81%AB/id1608666340?i=1000807173008"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807338839",
-        "name": "2026年12月5日 豊島晋作（テレビ東京「ワールドビジネスサテライト」キャスター「なぜ誰も戦争を止められないのか 国際政治学で読み解く日本人の未来」著者）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c1/73/19/c173194f-2b9d-c83f-8e5f-678db78f0b5c/mza_5809272104210331766.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1321",
-            "name": "ビジネス",
-            "url": "https://itunes.apple.com/jp/genre/id1321"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%885%E6%97%A5-%E8%B1%8A%E5%B3%B6%E6%99%8B%E4%BD%9C-%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC-%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%B5%E3%83%86%E3%83%A9%E3%82%A4%E3%83%88-%E3%82%AD%E3%83%A3%E3%82%B9%E3%82%BF%E3%83%BC-%E3%81%AA%E3%81%9C%E8%AA%B0%E3%82%82%E6%88%A6%E4%BA%89%E3%82%92%E6%AD%A2%E3%82%81%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%E3%81%AE%E3%81%8B/id1525845035?i=1000807338839"
-      },
-      {
-        "artistName": "BBC World Service",
-        "id": "1000807304477",
-        "name": "The Global Story: The fake transcript that could upend the Ukraine peace talks",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/16/6c/df166c7f-6935-0689-d722-23b894a4acc6/mza_15200437638327260764.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "今日のニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/the-global-story-the-fake-transcript-that-could/id135067274?i=1000807304477"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000806961959",
-        "name": "伯山＆梅之丞＆青之丞の3人で年末特番をやります！〜弟子の対談にブチ切れました…",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9e/50/01/9e50013c-0d0c-819a-624d-5eac34a8fb6b/mza_17621206430771841488.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E4%BC%AF%E5%B1%B1-%E6%A2%85%E4%B9%8B%E4%B8%9E-%E9%9D%92%E4%B9%8B%E4%B8%9E%E3%81%AE3%E4%BA%BA%E3%81%A7%E5%B9%B4%E6%9C%AB%E7%89%B9%E7%95%AA%E3%82%92%E3%82%84%E3%82%8A%E3%81%BE%E3%81%99-%E5%BC%9F%E5%AD%90%E3%81%AE%E5%AF%BE%E8%AB%87%E3%81%AB%E3%83%96%E3%83%81%E5%88%87%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F/id1647162945?i=1000806961959"
-      },
-      {
-        "artistName": "ラジオ関西",
-        "id": "1000806182602",
-        "name": "#191　初出しのジョーさん",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/62/80/8f62803e-c626-00a4-7769-0a2dd604cc57/mza_5825600166498582329.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/191-%E5%88%9D%E5%87%BA%E3%81%97%E3%81%AE%E3%82%B8%E3%83%A7%E3%83%BC%E3%81%95%E3%82%93/id1681528378?i=1000806182602"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807310397",
-        "name": "読売巨人軍・松井秀喜新監督に見る、 “組織のトップの在り方とブランドの守り方”とは？(楢崎豊)",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/86/8a/12868ab4-c439-edf1-281c-1e9935b5ac45/mza_841526365306913875.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "マーケティング"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E8%AA%AD%E5%A3%B2%E5%B7%A8%E4%BA%BA%E8%BB%8D-%E6%9D%BE%E4%BA%95%E7%A7%80%E5%96%9C%E6%96%B0%E7%9B%A3%E7%9D%A3%E3%81%AB%E8%A6%8B%E3%82%8B-%E7%B5%84%E7%B9%94%E3%81%AE%E3%83%88%E3%83%83%E3%83%97%E3%81%AE%E5%9C%A8%E3%82%8A%E6%96%B9%E3%81%A8%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%E3%81%AE%E5%AE%88%E3%82%8A%E6%96%B9-%E3%81%A8%E3%81%AF-%E6%A5%A2%E5%B4%8E%E8%B1%8A/id1697442115?i=1000807310397"
-      },
-      {
-        "artistName": "FLASH",
-        "id": "1000807123329",
-        "name": "S27-第4回「美容室で勝ちまくる赤ちゃん【電話出演：ネコニスズ・舘野（赤ちゃん）】」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/39/bf/f6/39bff678-402b-8043-2348-ac94c78fc56a/mza_9880627614243377235.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/s27-%E7%AC%AC4%E5%9B%9E-%E7%BE%8E%E5%AE%B9%E5%AE%A4%E3%81%A7%E5%8B%9D%E3%81%A1%E3%81%BE%E3%81%8F%E3%82%8B%E8%B5%A4%E3%81%A1%E3%82%83%E3%82%93-%E9%9B%BB%E8%A9%B1%E5%87%BA%E6%BC%94-%E3%83%8D%E3%82%B3%E3%83%8B%E3%82%B9%E3%82%BA-%E8%88%98%E9%87%8E-%E8%B5%A4%E3%81%A1%E3%82%83%E3%82%93/id1514625612?i=1000807123329"
-      },
-      {
-        "artistName": "ABCラジオ",
-        "id": "1000807389011",
-        "name": "そろいも＃20 「癒されたい」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/1b/c1/d01bc187-c977-2497-7311-2742d3b83eef/mza_10314293869481410585.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "コメディ・インタビュー"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%81%9D%E3%82%8D%E3%81%84%E3%82%82-20-%E7%99%92%E3%81%95%E3%82%8C%E3%81%9F%E3%81%84/id6793359491?i=1000807389011"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807165484",
-        "name": "深夜#350おまけ「滑川イベントのゲストはミセス、MiLK、るるたん？」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-350%E3%81%8A%E3%81%BE%E3%81%91-%E6%BB%91%E5%B7%9D%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AE%E3%82%B2%E3%82%B9%E3%83%88%E3%81%AF%E3%83%9F%E3%82%BB%E3%82%B9-milk-%E3%82%8B%E3%82%8B%E3%81%9F%E3%82%93/id1646957712?i=1000807165484"
-      },
-      {
-        "artistName": "ラジオNIKKEI",
-        "id": "1000807353726",
-        "name": "マーケットマスターズ・マンデー（2026.12.14放送分）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/99/5b/f3/995bf3c7-ed97-b930-b99b-8afe2bd371b1/mza_445176689390427410.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "投資"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA-%E3%83%9E%E3%83%B3%E3%83%87%E3%83%BC-2026-12-14%E6%94%BE%E9%80%81%E5%88%86/id657304033?i=1000807353726"
-      },
-      {
-        "artistName": "ニッポン放送",
-        "id": "1000806931506",
-        "name": "ep.268 VIVANT-0.5 計画",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/b0/1c/c7b01c5f-90c5-5a6e-b8a1-99cb7766c041/mza_2882370032857707166.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/ep-268-vivant-0-5-%E8%A8%88%E7%94%BB/id1588686875?i=1000806931506"
-      },
-      {
-        "artistName": "MBSラジオ",
-        "id": "1000807211821",
-        "name": "#133 おかえりカベポヤンタン 新婚旅行は夫婦のﾌﾝ岐点!?",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/8d/6e/cc8d6e35-1fcf-9a21-1a0c-08be6a03d7f4/mza_3354018158551060378.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/133-%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A%E3%82%AB%E3%83%99%E3%83%9D%E3%83%A4%E3%83%B3%E3%82%BF%E3%83%B3-%E6%96%B0%E5%A9%9A%E6%97%85%E8%A1%8C%E3%81%AF%E5%A4%AB%E5%A9%A6%E3%81%AE%EF%BE%8C%EF%BE%9D%E5%B2%90%E7%82%B9/id1767984711?i=1000807211821"
-      },
-      {
-        "artistName": "元証券マン　しんさん",
-        "id": "1000807250829",
-        "name": "会社「給料上げたった」社員「それでも生活苦しい」…その背景とは？",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/37/78/eb377824-6a35-1c00-85ba-f55f73a8ce8f/mza_16563277299036622063.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "投資"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E4%BC%9A%E7%A4%BE-%E7%B5%A6%E6%96%99%E4%B8%8A%E3%81%92%E3%81%9F%E3%81%A3%E3%81%9F-%E7%A4%BE%E5%93%A1-%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E7%94%9F%E6%B4%BB%E8%8B%A6%E3%81%97%E3%81%84-%E3%81%9D%E3%81%AE%E8%83%8C%E6%99%AF%E3%81%A8%E3%81%AF/id1775130625?i=1000807250829"
-      },
-      {
-        "artistName": "Michael & Mami",
-        "id": "1000806708962",
-        "name": "741. 特別編 小松英一郎 12.10.26",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d1/00/c7/d100c713-1d94-c7ae-bea2-601178a2a5fb/mza_6734316251765767896.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/741-%E7%89%B9%E5%88%A5%E7%B7%A8-%E5%B0%8F%E6%9D%BE%E8%8B%B1%E4%B8%80%E9%83%8E-12-10-26/id653415937?i=1000806708962"
-      },
-      {
-        "artistName": "TED",
-        "id": "1000807232289",
-        "name": "Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/4e/14/684e14eb-bd23-89b6-b0f3-e353e0e1b799/mza_14707870477762358252.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/sunday-pick-how-to-host-a-great-dinner-party-w/id160904630?i=1000807232289"
-      },
-      {
-        "artistName": "文化放送PodcastQR",
-        "id": "1000807340390",
-        "name": "2026年12月5日 小原ブラス（コラムニスト）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e3/49/b4/e349b4b1-6173-4193-7f75-82c2b4c266db/mza_7030897883209947646.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1489",
-            "name": "ニュース",
-            "url": "https://itunes.apple.com/jp/genre/id1489"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/2026%E5%B9%B412%E6%9C%885%E6%97%A5-%E5%B0%8F%E5%8E%9F%E3%83%96%E3%83%A9%E3%82%B9-%E3%82%B3%E3%83%A9%E3%83%A0%E3%83%8B%E3%82%B9%E3%83%88/id1585593644?i=1000807340390"
-      },
-      {
-        "artistName": "MBSラジオ",
-        "id": "1000807399572",
-        "name": "#91【ダウ蓮見×ヤッホイ 泉】「外も笑ってるか」の葛藤",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/6f/d1/be6fd1c4-75a2-7394-7ada-7d2df8b2915a/mza_5687403616354593999.jpeg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/91-%E3%83%80%E3%82%A6%E8%93%AE%E8%A6%8B-%E3%83%A4%E3%83%83%E3%83%9B%E3%82%A4-%E6%B3%89-%E5%A4%96%E3%82%82%E7%AC%91%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%8B-%E3%81%AE%E8%91%9B%E8%97%A4/id1805089540?i=1000807399572"
-      },
-      {
         "artistName": "Jun Senesac | Hapa英会話",
-        "id": "1000807311147",
-        "name": "Christmas in the US｜日本とはひと味違う！アメリカのリアルなクリスマス【全編英語】（#665）",
+        "id": "1000808139274",
+        "name": "日本で知った自分らしさ（#667）",
         "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/71/8c/4e718ce7-9cd6-048c-a3e9-c6d32b186eab/mza_4902098577997447169.jpeg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/32/01/fb/3201fb9f-c284-8273-6832-0aed6b7a4d28/mza_6432996578399273752.jpg/100x100bb.png",
         "genres": [
           {
             "name": "言語学習"
           }
         ],
-        "url": "https://podcasts.apple.com/jp/podcast/christmas-in-the-us-%E6%97%A5%E6%9C%AC%E3%81%A8%E3%81%AF%E3%81%B2%E3%81%A8%E5%91%B3%E9%81%95%E3%81%86-%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AA%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E5%85%A8%E7%B7%A8%E8%8B%B1%E8%AA%9E-665/id814040014?i=1000807311147"
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%97%A5%E6%9C%AC%E3%81%A7%E7%9F%A5%E3%81%A3%E3%81%9F%E8%87%AA%E5%88%86%E3%82%89%E3%81%97%E3%81%95-667/id814040014?i=1000808139274"
       },
       {
-        "artistName": "stand.fm",
-        "id": "1000806940303",
-        "name": "#16 間引き",
+        "artistName": "FERMONDO",
+        "id": "1000808407121",
+        "name": "#275 会話が自然になるバックトラッキングのコツ",
         "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/44/ea/9b44ea6a-ea32-0817-87ca-601ffc19b39a/mza_17830757235287145222.jpeg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/69/06/79/69067961-7d3b-ccab-876b-05abbc106f7c/mza_13072912659744040234.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "自己啓発"
+          }
+        ],
+        "url": "https://podcasts.apple.com/jp/podcast/275-%E4%BC%9A%E8%A9%B1%E3%81%8C%E8%87%AA%E7%84%B6%E3%81%AB%E3%81%AA%E3%82%8B%E3%83%90%E3%83%83%E3%82%AF%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AE%E3%82%B3%E3%83%84/id1586630503?i=1000808407121"
+      },
+      {
+        "artistName": "Yoshimoto Kogyo Co.",
+        "id": "1000808499639",
+        "name": "フグ最初に食べた人",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/66/24/766624ec-d925-f3a0-a571-79db44dec144/mza_5600999919733245648.jpg/100x100bb.png",
         "genres": [
           {
             "genreId": "1303",
@@ -1266,141 +1392,25 @@
             "url": "https://itunes.apple.com/jp/genre/id1303"
           }
         ],
-        "url": "https://podcasts.apple.com/jp/podcast/16-%E9%96%93%E5%BC%95%E3%81%8D/id6799056636?i=1000806940303"
+        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%95%E3%82%B0%E6%9C%80%E5%88%9D%E3%81%AB%E9%A3%9F%E3%81%B9%E3%81%9F%E4%BA%BA/id1890385866?i=1000808499639"
       },
       {
-        "artistName": "TBS RADIO",
-        "id": "1000807400106",
-        "name": "#208【この目標、可愛いよな？】",
+        "artistName": "朝日新聞ポッドキャスト",
+        "id": "1000808088392",
+        "name": "新聞は社会を良くする力があるのです　郵政、Ｍ＆Ａ仲介、自衛隊「私的な訓練」問題も #201",
         "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/b3/cd/dbb3cd4e-f37e-055a-33cc-5fa248769b1a/mza_12414496720236041596.jpg/100x100bb.png",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/a2/e8/6da2e856-14d2-b8ab-7272-d68457bba74a/mza_758097447471251432.jpg/100x100bb.png",
         "genres": [
           {
-            "genreId": "1502",
-            "name": "レジャー",
-            "url": "https://itunes.apple.com/jp/genre/id1502"
+            "name": "ニュース解説"
           }
         ],
-        "url": "https://podcasts.apple.com/jp/podcast/208-%E3%81%93%E3%81%AE%E7%9B%AE%E6%A8%99-%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%88%E3%81%AA/id1772183232?i=1000807400106"
-      },
-      {
-        "artistName": "ラジオNIKKEI",
-        "id": "1000806968779",
-        "name": "Round Up World Now!（2026.12.11放送分）",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/85/41/bb/8541bb1e-d37d-3f3b-bf80-1ae3d74691e6/mza_1569366675951101305.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "ビジネスニュース"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/round-up-world-now-2026-12-11%E6%94%BE%E9%80%81%E5%88%86/id120034448?i=1000806968779"
-      },
-      {
-        "artistName": "NHK (Japan Broadcasting Corporation)",
-        "id": "1000807395417",
-        "name": "ニュース 2026年12月14日午後06時00分",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/3e/01/143e0148-1d4a-197e-8db6-7c28f22fb70a/mza_1995634670380288253.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1489",
-            "name": "ニュース",
-            "url": "https://itunes.apple.com/jp/genre/id1489"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2026%E5%B9%B412%E6%9C%8814%E6%97%A5%E5%8D%88%E5%BE%8C06%E6%99%8200%E5%88%86/id400203229?i=1000807395417"
-      },
-      {
-        "artistName": "BBC",
-        "id": "1000806959557",
-        "name": "Talking about organising",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/43/99/ca439923-ed6a-90a6-e3b3-056802b84c20/mza_6408114298553732245.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "言語学習"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/talking-about-organising/id1742967932?i=1000806959557"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000807165524",
-        "name": "深夜#350本編「るるたんに褒められ、矢田さんにキモがられ」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-350%E6%9C%AC%E7%B7%A8-%E3%82%8B%E3%82%8B%E3%81%9F%E3%82%93%E3%81%AB%E8%A4%92%E3%82%81%E3%82%89%E3%82%8C-%E7%9F%A2%E7%94%B0%E3%81%95%E3%82%93%E3%81%AB%E3%82%AD%E3%83%A2%E3%81%8C%E3%82%89%E3%82%8C/id1646957712?i=1000807165524"
-      },
-      {
-        "artistName": "FM大阪",
-        "id": "1000807369680",
-        "name": "笑い飯哲夫のサタデーナイト仏教：2026年12月12日：認定NPO法人 抱樸による「希望のまちプロジェクト」。誰もひとりにしないという支援！",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/c1/a9/9a/c1a99aae-13bf-c4d5-a603-77d06bcdf07d/mza_7964130337004079403.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1324",
-            "name": "社会／文化",
-            "url": "https://itunes.apple.com/jp/genre/id1324"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%91%E3%81%84%E9%A3%AF%E5%93%B2%E5%A4%AB%E3%81%AE%E3%82%B5%E3%82%BF%E3%83%87%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E4%BB%8F%E6%95%99-2026%E5%B9%B412%E6%9C%8812%E6%97%A5-%E8%AA%8D%E5%AE%9Anpo%E6%B3%95%E4%BA%BA-%E6%8A%B1%E6%A8%B8%E3%81%AB%E3%82%88%E3%82%8B-%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%81%BE%E3%81%A1%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88/id1393887829?i=1000807369680"
-      },
-      {
-        "artistName": "日本テレビ",
-        "id": "1000806946766",
-        "name": "#6　ラーメンをすすりたい",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/1a/88/1b1a88b2-660f-7bb0-e0b4-ad2f3d7cdaaf/mza_18209802330470070240.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "フード"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/6-%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%92%E3%81%99%E3%81%99%E3%82%8A%E3%81%9F%E3%81%84/id6829594082?i=1000806946766"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000806875055",
-        "name": "小木、ご厚意で電話番号を消滅。そして捕まえる。",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/70/52/9b70522f-6db9-8266-9529-765a890208c8/mza_6180456247117565337.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E5%B0%8F%E6%9C%A8-%E3%81%94%E5%8E%9A%E6%84%8F%E3%81%A7%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%82%92%E6%B6%88%E6%BB%85-%E3%81%9D%E3%81%97%E3%81%A6%E6%8D%95%E3%81%BE%E3%81%88%E3%82%8B/id1651796115?i=1000806875055"
-      },
-      {
-        "artistName": "矢野 哲平",
-        "id": "1000807311196",
-        "name": "#152 AI各社のニュース🗞️GPT-6.3 Astra、Googleの画像生成Nano Banana 3、ClaudeのExploreとプロジェクトコーディネーター、Cohere Transcribe 2",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/c7/46/35c74636-e546-b2de-f7ef-ffaa2636360b/mza_16592543042756427324.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1318",
-            "name": "テクノロジー",
-            "url": "https://itunes.apple.com/jp/genre/id1318"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/152-ai%E5%90%84%E7%A4%BE%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-gpt-6-3-astra-google%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90nano-banana/id1724630947?i=1000807311196"
+        "url": "https://podcasts.apple.com/jp/podcast/%E6%96%B0%E8%81%9E%E3%81%AF%E7%A4%BE%E4%BC%9A%E3%82%92%E8%89%AF%E3%81%8F%E3%81%99%E3%82%8B%E5%8A%9B%E3%81%8C%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99-%E9%83%B5%E6%94%BF-%EF%BD%8D-%EF%BD%81%E4%BB%B2%E4%BB%8B-%E8%87%AA%E8%A1%9B%E9%9A%8A-%E7%A7%81%E7%9A%84%E3%81%AA%E8%A8%93%E7%B7%B4-%E5%95%8F%E9%A1%8C%E3%82%82-201/id1822960480?i=1000808088392"
       },
       {
         "artistName": "東京ポッド許可局",
-        "id": "1000807157135",
-        "name": "第709回「話が通じる論」",
+        "id": "1000808312978",
+        "name": "第710回「つぶあんこしあん論」ロングver",
         "kind": "podcast-episodes",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/f0/eb/27f0ebe8-7773-8dc0-453b-22f8230b1fc7/mza_11338956620111059897.jpg/100x100bb.png",
         "genres": [
@@ -1410,35 +1420,7 @@
             "url": "https://itunes.apple.com/jp/genre/id1324"
           }
         ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC709%E5%9B%9E-%E8%A9%B1%E3%81%8C%E9%80%9A%E3%81%98%E3%82%8B%E8%AB%96/id1123725677?i=1000807157135"
-      },
-      {
-        "artistName": "TBS RADIO",
-        "id": "1000806799853",
-        "name": "#503【アフタートーク】頑固おやじの店には行きたくない",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/8c/2a/1d8c2ab2-d5f7-0056-491a-47a60cdc2725/mza_4529205469626092349.jpg/100x100bb.png",
-        "genres": [
-          {
-            "genreId": "1303",
-            "name": "コメディ",
-            "url": "https://itunes.apple.com/jp/genre/id1303"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/503-%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF-%E9%A0%91%E5%9B%BA%E3%81%8A%E3%82%84%E3%81%98%E3%81%AE%E5%BA%97%E3%81%AB%E3%81%AF%E8%A1%8C%E3%81%8D%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%84/id1651795950?i=1000806799853"
-      },
-      {
-        "artistName": "新羅慎二・菅原あゆみ（ネロリハーブ）",
-        "id": "1000807318571",
-        "name": "植物最高Radio #136 「冬のこむら返り対策！」",
-        "kind": "podcast-episodes",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d7/43/13/d7431313-74f0-2df3-aecb-aa65250b8784/mza_16389913638731027293.jpg/100x100bb.png",
-        "genres": [
-          {
-            "name": "医学"
-          }
-        ],
-        "url": "https://podcasts.apple.com/jp/podcast/%E6%A4%8D%E7%89%A9%E6%9C%80%E9%AB%98radio-136-%E5%86%AC%E3%81%AE%E3%81%93%E3%82%80%E3%82%89%E8%BF%94%E3%82%8A%E5%AF%BE%E7%AD%96/id1744241590?i=1000807318571"
+        "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC710%E5%9B%9E-%E3%81%A4%E3%81%B6%E3%81%82%E3%82%93%E3%81%93%E3%81%97%E3%81%82%E3%82%93%E8%AB%96-%E3%83%AD%E3%83%B3%E3%82%B0ver/id1123725677?i=1000808312978"
       }
     ]
   }
