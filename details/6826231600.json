@@ -1,0 +1,46 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 6826231600,
+      "trackId": 6826231600,
+      "artistName": "NOISER",
+      "collectionName": "Treasure Island with Rupert Grint",
+      "trackName": "Treasure Island with Rupert Grint",
+      "collectionCensoredName": "Treasure Island with Rupert Grint",
+      "trackCensoredName": "Treasure Island with Rupert Grint",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/treasure-island-with-rupert-grint/id6826231600?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/6b1ac1d7c291d40ae09ba3ac",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/treasure-island-with-rupert-grint/id6826231600?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/ce/0d/7bce0d5a-4530-65cb-8880-513a5533e62a/mza_7722629335865877893.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/ce/0d/7bce0d5a-4530-65cb-8880-513a5533e62a/mza_7722629335865877893.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/ce/0d/7bce0d5a-4530-65cb-8880-513a5533e62a/mza_7722629335865877893.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2027-02-09T00:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 11,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Books",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/ce/0d/7bce0d5a-4530-65cb-8880-513a5533e62a/mza_7722629335865877893.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1482",
+        "26",
+        "1301",
+        "1483"
+      ],
+      "genres": [
+        "Books",
+        "Podcasts",
+        "Arts",
+        "Fiction"
+      ]
+    }
+  ]
+}

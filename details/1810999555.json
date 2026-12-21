@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1810999555,
+      "trackId": 1810999555,
+      "artistName": "The French Whisperer",
+      "collectionName": "La Bibliothèque des Rêves: Documentaires pour s'endormir",
+      "trackName": "La Bibliothèque des Rêves: Documentaires pour s'endormir",
+      "collectionCensoredName": "La Bibliothèque des Rêves: Documentaires pour s'endormir",
+      "trackCensoredName": "La Bibliothèque des Rêves: Documentaires pour s'endormir",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/la-biblioth%C3%A8que-des-r%C3%AAves-documentaires-pour-sendormir/id1810999555?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/labibliothequedesreves",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/la-biblioth%C3%A8que-des-r%C3%AAves-documentaires-pour-sendormir/id1810999555?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/7b/1f/447b1fa4-5089-10e9-8471-0ebdcf660534/mza_2407506214129337988.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/7b/1f/447b1fa4-5089-10e9-8471-0ebdcf660534/mza_2407506214129337988.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/7b/1f/447b1fa4-5089-10e9-8471-0ebdcf660534/mza_2407506214129337988.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-20T17:30:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 95,
+      "trackTimeMillis": 4594,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Documentaire",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/7b/1f/447b1fa4-5089-10e9-8471-0ebdcf660534/mza_2407506214129337988.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1543",
+        "26",
+        "1324",
+        "1487"
+      ],
+      "genres": [
+        "Documentaire",
+        "Podcasts",
+        "Culture et société",
+        "Histoire"
+      ]
+    }
+  ]
+}

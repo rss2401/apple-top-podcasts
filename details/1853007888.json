@@ -20,26 +20,26 @@
       "collectionPrice": 0,
       "trackPrice": 0,
       "collectionHdPrice": 0,
-      "releaseDate": "2026-12-13T22:00:00Z",
+      "releaseDate": "2026-12-20T22:00:00Z",
       "collectionExplicitness": "notExplicit",
       "trackExplicitness": "notExplicit",
-      "trackCount": 114,
-      "trackTimeMillis": 3934,
+      "trackCount": 116,
+      "trackTimeMillis": 2847,
       "country": "GBR",
       "currency": "GBP",
-      "primaryGenreName": "Physics",
+      "primaryGenreName": "Mathematics",
       "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b5/7d/0c/b57d0c08-17e6-0ec9-484a-491f759d48b7/mza_3391787018699283273.jpeg/600x600bb.jpg",
       "genreIds": [
-        "1542",
+        "1536",
         "26",
         "1533",
-        "1536"
+        "1542"
       ],
       "genres": [
-        "Physics",
+        "Mathematics",
         "Podcasts",
         "Science",
-        "Mathematics"
+        "Physics"
       ]
     }
   ]

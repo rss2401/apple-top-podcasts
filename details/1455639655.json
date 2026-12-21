@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 1333678444,
+      "collectionId": 1455639655,
+      "trackId": 1455639655,
+      "artistName": "URBANIA",
+      "collectionName": "Les Pires Moments de l'Histoire",
+      "trackName": "Les Pires Moments de l'Histoire",
+      "collectionCensoredName": "Les Pires Moments de l'Histoire",
+      "trackCensoredName": "Les Pires Moments de l'Histoire",
+      "artistViewUrl": "https://podcasts.apple.com/fr/artist/urbania/1333678444?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/les-pires-moments-de-lhistoire/id1455639655?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/63a0a446157e1800116bef05",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/les-pires-moments-de-lhistoire/id1455639655?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/ae/85/6aae85f6-9c24-bb07-2d9f-786b84e0f6f8/mza_15188769431757054644.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/ae/85/6aae85f6-9c24-bb07-2d9f-786b84e0f6f8/mza_15188769431757054644.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/ae/85/6aae85f6-9c24-bb07-2d9f-786b84e0f6f8/mza_15188769431757054644.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-19T10:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 54,
+      "trackTimeMillis": 2275,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Histoire",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/ae/85/6aae85f6-9c24-bb07-2d9f-786b84e0f6f8/mza_15188769431757054644.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1487",
+        "26",
+        "1303"
+      ],
+      "genres": [
+        "Histoire",
+        "Podcasts",
+        "Humour"
+      ]
+    }
+  ]
+}
