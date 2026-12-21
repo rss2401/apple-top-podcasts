@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "ゆるコンピュータ科学ラジオ",
+      "id": "1000808455800",
+      "name": "銀行の手数料はなぜ高いのか？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/b2/c4/56b2c407-69ff-1f11-6c46-43fd6b37e6ac/mza_4363778179477322685.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "テクノロジー",
+          "url": "https://itunes.apple.com/jp/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E9%8A%80%E8%A1%8C%E3%81%AE%E6%89%8B%E6%95%B0%E6%96%99%E3%81%AF%E3%81%AA%E3%81%9C%E9%AB%98%E3%81%84%E3%81%AE%E3%81%8B/id1604353315?i=1000808455800"
+    }
+  ]
+}

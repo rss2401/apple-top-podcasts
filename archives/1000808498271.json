@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "福立社喜剧",
+      "id": "1000808498271",
+      "name": "福说聊天会：聊啥重要吗，你们的心眼我都知道！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/93/8f/d6938fc6-d7a8-7cd2-bed6-4732b8ca49e0/mza_11466148456118641501.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "情感与人际关系"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E7%A6%8F%E8%AF%B4%E8%81%8A%E5%A4%A9%E4%BC%9A-%E8%81%8A%E5%95%A5%E9%87%8D%E8%A6%81%E5%90%97-%E4%BD%A0%E4%BB%AC%E7%9A%84%E5%BF%83%E7%9C%BC%E6%88%91%E9%83%BD%E7%9F%A5%E9%81%93/id1694875405?i=1000808498271"
+    }
+  ]
+}

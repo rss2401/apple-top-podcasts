@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000808591383",
+      "name": "12月21日　以前に取り上げた不思議な地名のローカル篇です。",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2f/6f/34/2f6f3494-3d8c-7e0f-fbbf-31692c27c6ae/mza_9262489859593804599.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E4%BB%A5%E5%89%8D%E3%81%AB%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%91-%E3%81%9F%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E5%9C%B0%E5%90%8D%E3%81%AE%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%AF%87%E3%81%A6-%E3%81%99/id625024986?i=1000808591383"
+    }
+  ]
+}

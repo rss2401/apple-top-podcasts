@@ -66,12 +66,12 @@
       "country": "fr",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 38,
+      "rank": 24,
       "artistName": "Europe 1 Archives",
       "id": "1581950528",
-      "name": "Les Récits extraordinaires de Pierre Bellemare",
+      "name": "Bellemare Raconte",
       "kind": "podcasts",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/c4/b3/ff/c4b3fff6-465e-0ad3-7c22-3fde16f011fa/mza_6897481829258005978.jpg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/36/fa/e036fa42-e5e8-6aee-12ee-fd9189a198ef/mza_17598790489967004911.jpg/100x100bb.png",
       "genres": [
         {
           "genreId": "1488",
@@ -79,7 +79,7 @@
           "url": "https://itunes.apple.com/fr/genre/id1488"
         }
       ],
-      "url": "https://podcasts.apple.com/fr/podcast/les-r%C3%A9cits-extraordinaires-de-pierre-bellemare/id1581950528"
+      "url": "https://podcasts.apple.com/fr/podcast/bellemare-raconte/id1581950528"
     }
   ]
 }

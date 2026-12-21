@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "Matze Hielscher & Mit Vergnügen",
+      "id": "1000807865828",
+      "name": "Carolin Kebekus (2026) – Warum dürfen Frauen nicht richtig wütend sein?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/12/b9/b612b90b-8e43-5f3b-639a-82ba1ccdeab6/mza_2332470137901547488.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/carolin-kebekus-2026-warum-d%C3%BCrfen-frauen-nicht-richtig/id1168045239?i=1000807865828"
+    }
+  ]
+}

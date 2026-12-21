@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "Goalhanger",
+      "id": "1000808050414",
+      "name": "Will New Evidence (Finally) Lead To Epstein Convictions? | Emily Maitlis",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/aa/e6/7b/aae67b93-0c48-87ad-0243-2fee833f4924/mza_10819511886903158214.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entertainment News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/will-new-evidence-finally-lead-to-epstein-convictions/id6835481061?i=1000808050414"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "百々千晴",
+      "id": "1000808378666",
+      "name": "【dodo on air#70】マリナを深掘り Part2！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bd/a5/bf/bda5bf93-3721-005f-f0ae-f6ee108c077f/mza_12039521521333755876.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ファッション／美容"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/dodo-on-air-70-%E3%83%9E%E3%83%AA%E3%83%8A%E3%82%92%E6%B7%B1%E6%8E%98%E3%82%8A-part2/id1832239473?i=1000808378666"
+    }
+  ]
+}

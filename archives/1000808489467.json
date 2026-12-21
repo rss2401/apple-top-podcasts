@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "Hysteria",
+      "id": "1000808489467",
+      "name": "This F*cking Guy: It Gets Worse",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/02/4e/e1024ef0-de01-2d00-54e3-8d35e5decefb/mza_8256259565842190355.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/this-f-cking-guy-it-gets-worse/id1399025196?i=1000808489467"
+    }
+  ]
+}

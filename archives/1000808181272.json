@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 33,
+      "artistName": "China Plus",
+      "id": "1000808181272",
+      "name": "The paradox of China's aviation boom",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/76/4e/c7/764ec776-54bd-7635-7bf4-dfe984fa9c46/mza_17948437274569143790.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/the-paradox-of-chinas-aviation-boom/id793040690?i=1000808181272"
+    }
+  ]
+}

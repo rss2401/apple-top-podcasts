@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 57,
+      "artistName": "Ildikó von Kürthy",
+      "id": "1000808457341",
+      "name": "#133 Wie viel Mut kostet ein nüchternes Leben? – Wiebke Lorenz erzählt von ihrem Weg",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2c/b2/a0/2cb2a059-0616-8d7a-4107-d3e50b7336eb/mza_4150102163405075309.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Mentale Gesundheit"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/133-wie-viel-mut-kostet-ein-n%C3%BCchternes-leben-wiebke/id1539173757?i=1000808457341"
+    }
+  ]
+}

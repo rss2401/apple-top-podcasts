@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "MeidasTouch Network",
+      "id": "1000808548355",
+      "name": "Trump Faces Disaster Sunday",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/b6/da/7fb6da8d-a7fb-f96d-a487-9931868e977b/mza_3510139565433042689.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/us/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trump-faces-disaster-sunday/id1510240831?i=1000808548355"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "The Pioneer",
+      "id": "1000808612196",
+      "name": "Forsa-Gründer Güllner: „Merz hat als Kanzler und Parteichef versagt” | Die Mitte wandert | Otto Graf Lambsdorff",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/b8/d6/57b8d620-e733-217c-6595-02fca9cfddf1/mza_3438425088886297504.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/forsa-gr%C3%BCnder-g%C3%BCllner-merz-hat-als-kanzler-und-parteichef/id1428670057?i=1000808612196"
+    }
+  ]
+}

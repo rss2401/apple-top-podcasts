@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "TBS RADIO",
+      "id": "1000808212859",
+      "name": "#64 ご隠居さんからの駄目出し",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/6e/40/e26e40a5-ca4c-b74a-8cb0-3d322fc2aeb7/mza_618985491553069186.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/64-%E3%81%94%E9%9A%A0%E5%B1%85%E3%81%95%E3%82%93%E3%81%8B%E3%82%89%E3%81%AE%E9%A7%84%E7%9B%AE%E5%87%BA%E3%81%97/id1842780905?i=1000808212859"
+    }
+  ]
+}

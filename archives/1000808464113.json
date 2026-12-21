@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Matthieu Stefani | Collision Productions",
+      "id": "1000808464113",
+      "name": "#586 - VO - Jack Clark - Cofounder Anthropic - Should we be afraid of AI ?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7e/38/a3/7e38a30c-beb5-8265-a75b-77dbed310cd7/mza_15870338728567728291.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneuriat"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/586-vo-jack-clark-cofounder-anthropic-should-we-be/id1209142994?i=1000808464113"
+    }
+  ]
+}

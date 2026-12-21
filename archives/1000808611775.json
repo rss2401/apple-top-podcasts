@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "Frankfurter Allgemeine Zeitung",
+      "id": "1000808611775",
+      "name": "Politik: Mit viele ungelösten Problemen in die Weihnachtspause • Straßenschlachten in Israel  • Kürzeste Tag des Jahres",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/1e/bb/de1ebb43-29a6-875c-5838-770b760e8a0c/mza_3485610516479886478.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/politik-mit-viele-ungel%C3%B6sten-problemen-in-die-weihnachtspause/id1494882653?i=1000808611775"
+    }
+  ]
+}

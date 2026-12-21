@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "FOX Sports",
+      "id": "1000808499789",
+      "name": "Playoff Reaction: Tech’s Collapse vs Miami, Iowa Stuns Tennessee, BYU beats Indiana & Texas Rolls",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/67/d2/3967d204-472e-86aa-88b1-91e13f164fec/mza_4000989458603275642.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/playoff-reaction-techs-collapse-vs-miami-iowa-stuns/id1037085984?i=1000808499789"
+    }
+  ]
+}

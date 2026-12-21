@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000808495075",
+      "name": "Dec. 20, 6pm The Latest NEWS",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/f9/9a/5df99a2c-7542-bde1-cd01-52f68c56af47/mza_11762361224429516845.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/dec-20-6pm-the-latest-news/id1572249005?i=1000808495075"
+    }
+  ]
+}

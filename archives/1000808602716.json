@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "Paul Ronzheimer",
+      "id": "1000808602716",
+      "name": "Ist Moskau jetzt ein historischer Fehler passiert? Mit Bojan Pancevski",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/24/3b/d7243ba7-9fa8-7f23-a707-ab7e27d207ac/mza_5783172703204492423.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/ist-moskau-jetzt-ein-historischer-fehler-passiert-mit/id1700432142?i=1000808602716"
+    }
+  ]
+}

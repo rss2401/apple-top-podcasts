@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "WNYC Studios",
+      "id": "1000808235545",
+      "name": "Don't Open the Box",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4d/72/75/4d727571-b86c-8670-e855-6ca5a57875e3/mza_16741872426784322170.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Natural Sciences"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/dont-open-the-box/id152249110?i=1000808235545"
+    }
+  ]
+}

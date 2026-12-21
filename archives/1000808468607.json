@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "Yves Arievich & Marco Risch",
+      "id": "1000808468607",
+      "name": "Weltuntergangsstimmung für Doomsday",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/16/97/56/16975656-4bdb-9ba3-1a6e-10364242338a/mza_9953621512940408093.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Filmrezensionen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/weltuntergangsstimmung-f%C3%BCr-doomsday/id1580088617?i=1000808468607"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "Hennen, Claudia; Fehrle, Moritz; Ottersbach, Niklas",
+      "id": "1000808509622",
+      "name": "Wie viel Kita braucht Deutschland?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/ae/2c/8cae2ca3-54ef-8a9d-2494-e43489987820/mza_1250467370305533179.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wie-viel-kita-braucht-deutschland/id88277837?i=1000808509622"
+    }
+  ]
+}

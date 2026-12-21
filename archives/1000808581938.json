@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "菠萝因子",
+      "id": "1000808581938",
+      "name": "冯威教授：别再劝患者「想开点」！这样才是有效安慰vol.146",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/9f/99/db9f99dd-49ba-071d-4b6b-49f40c51536a/mza_9812630466986551671.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "健康与健身",
+          "url": "https://itunes.apple.com/cn/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%86%AF%E5%A8%81%E6%95%99%E6%8E%88-%E5%88%AB%E5%86%8D%E5%8A%9D%E6%82%A3%E8%80%85-%E6%83%B3%E5%BC%80%E7%82%B9-%E8%BF%99%E6%A0%B7%E6%89%8D%E6%98%AF%E6%9C%89%E6%95%88%E5%AE%89%E6%85%B0vol-146/id1778349074?i=1000808581938"
+    }
+  ]
+}

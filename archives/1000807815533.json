@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 62,
+      "artistName": "Guillaume Pley",
+      "id": "1000807815533",
+      "name": "CE COUPLE REFUSE LES LOIS ET LES GENDARMES FRANÇAIS : ILS ONT CRÉÉ LEURS PROPRES CARTES D’IDENTITÉ",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/26/08/a0/2608a0b6-ff84-6da3-0a9f-649de8255635/mza_14653587939986100455.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/ce-couple-refuse-les-lois-et-les-gendarmes-fran%C3%A7ais/id1691740320?i=1000807815533"
+    }
+  ]
+}

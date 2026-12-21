@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "History Hit",
+      "id": "1000805709179",
+      "name": "The Secrets and Scandals of Hampton Court Palace with Lucy Worsley",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/90/f4/6490f465-af13-29ec-0527-fc3611863093/mza_1122636641560157006.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-secrets-and-scandals-of-hampton-court/id1042631089?i=1000805709179"
+    }
+  ]
+}

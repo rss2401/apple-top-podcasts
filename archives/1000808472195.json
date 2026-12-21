@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "The Daily Beast, Joanna Coles",
+      "id": "1000808472195",
+      "name": "Trump Can Get Away with Everything Except Epstein",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/db/74/f2db741b-1caf-a946-c259-18e408dfb7f1/mza_4176218165742367897.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/trump-can-get-away-with-everything-except-epstein/id1508202790?i=1000808472195"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "The Daily Beast, Joanna Coles",
+      "id": "1000808472195",
+      "name": "Trump Can Get Away with Everything Except Epstein",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/db/74/f2db741b-1caf-a946-c259-18e408dfb7f1/mza_4176218165742367897.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/us/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trump-can-get-away-with-everything-except-epstein/id1508202790?i=1000808472195"
+    }
+  ]
+}

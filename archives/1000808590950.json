@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "Laurent Ruquier",
+      "id": "1000808590950",
+      "name": "LE MEILLEUR DE BOUVARD - Les blagues animalières de Bernard Mabille et Jean-Jacques Peroni",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/29/aa/8829aa38-e16f-98ad-a21a-8acc43677516/mza_976805629979463870.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-meilleur-de-bouvard-les-blagues-animali%C3%A8res/id369369012?i=1000808590950"
+    }
+  ]
+}

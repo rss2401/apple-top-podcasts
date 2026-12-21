@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 23,
+      "artistName": "Europe 1",
+      "id": "1000808468003",
+      "name": "Dans les flammes de Notre-Dame - Le récit [1/2]",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a8/e1/fe/a8e1fe43-75cd-b6f9-0954-10783553bbbe/mza_712689839473814881.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/dans-les-flammes-de-notre-dame-le-r%C3%A9cit-1-2/id1146402624?i=1000808468003"
+    }
+  ]
+}

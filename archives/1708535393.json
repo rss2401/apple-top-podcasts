@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 96,
+      "artistName": "EXITPODCAST",
+      "id": "1708535393",
+      "name": "松鼠大侦探",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/35/0a/a3/350aa3fe-9dfb-704a-5abc-5b082a03a4cc/mza_5681863429850411627.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E6%9D%BE%E9%BC%A0%E5%A4%A7%E4%BE%A6%E6%8E%A2/id1708535393"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 18,
+      "artistName": "来都来了_",
+      "id": "1000808411741",
+      "name": "No. 316 - 2027，如何过上你想要的生活？ Let’s显化！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/db/ef/8cdbefc6-dd75-66c0-7385-13232998b722/mza_9007561728173822607.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "爱好"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/no-316-2027-%E5%A6%82%E4%BD%95%E8%BF%87%E4%B8%8A%E4%BD%A0%E6%83%B3%E8%A6%81%E7%9A%84%E7%94%9F%E6%B4%BB-lets%E6%98%BE%E5%8C%96/id1512932915?i=1000808411741"
+    }
+  ]
+}

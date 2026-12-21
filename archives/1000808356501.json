@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "DER SPIEGEL",
+      "id": "1000808356501",
+      "name": "Wo steht China in Sachen KI?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/74/25/e3742593-c36c-d0e2-f7bd-860e19896930/mza_16943128774804973856.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wo-steht-china-in-sachen-ki/id1278835623?i=1000808356501"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "TBS RADIO",
+      "id": "1000808217758",
+      "name": "#503【本編】弱ハゲと弱デブは気をつけろ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/8c/2a/1d8c2ab2-d5f7-0056-491a-47a60cdc2725/mza_4529205469626092349.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/503-%E6%9C%AC%E7%B7%A8-%E5%BC%B1%E3%83%8F%E3%82%B2%E3%81%A8%E5%BC%B1%E3%83%87%E3%83%96%E3%81%AF%E6%B0%97%E3%82%92%E3%81%A4%E3%81%91%E3%82%8D/id1651795950?i=1000808217758"
+    }
+  ]
+}

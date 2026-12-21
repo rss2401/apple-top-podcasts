@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "Vox",
+      "id": "1000808516242",
+      "name": "The newest AI panic",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/17/17/7e/17177e9d-4e2a-1f11-141b-cbd2471cd59f/mza_16849812223625050202.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-newest-ai-panic/id1346207297?i=1000808516242"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "Micky Beisenherz & Studio Bummens",
+      "id": "1000808347852",
+      "name": "Presseklub: Der Jahresrückblick",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/23/25/f4232591-e8b8-d27b-1011-1b82c8c3c420/mza_12704482140591537947.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/presseklub-der-jahresr%C3%BCckblick/id1505993848?i=1000808347852"
+    }
+  ]
+}

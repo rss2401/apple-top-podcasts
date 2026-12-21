@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Le Monde",
+      "id": "1000808602285",
+      "name": "« Trump, le début de la fin » (1/7) : Donald Trump, un Américain comme les autres",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/27/58/b7/2758b70b-d3d3-a918-aee9-59d674aabc92/mza_4535468696010419744.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/trump-le-d%C3%A9but-de-la-fin-1-7-donald-trump-un/id1704984604?i=1000808602285"
+    }
+  ]
+}

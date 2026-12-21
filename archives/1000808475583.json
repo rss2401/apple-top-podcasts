@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "Blank Check Productions",
+      "id": "1000808475583",
+      "name": "Ray Gunn",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/f6/05/3ef6051c-ecc1-7231-b082-8d72592709eb/mza_6653236868738659194.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Film Reviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ray-gunn/id981330533?i=1000808475583"
+    }
+  ]
+}

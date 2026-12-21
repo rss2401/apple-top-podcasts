@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "Holger Klein, Toby Baier",
+      "id": "1000808372584",
+      "name": "Brompton Blockiergebühr",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/e9/3e/40e93edd-dd8c-46e7-2cad-3c63f71382e9/mza_17921522645545700562.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Philosophie"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/brompton-blockiergeb%C3%BChr/id545437800?i=1000808372584"
+    }
+  ]
+}

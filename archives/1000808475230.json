@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "Matze Hielscher & Mit Vergnügen",
+      "id": "1000808475230",
+      "name": "Unser Jahresrückblick 2026 - Check-In mit Philip Siefer",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/fd/63/c7fd63e6-9c50-0188-45d9-f6e7cc17de1b/mza_1077370081162917606.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/unser-jahresr%C3%BCckblick-2026-check-in-mit-philip-siefer/id1168045239?i=1000808475230"
+    }
+  ]
+}

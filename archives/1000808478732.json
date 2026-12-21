@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "Dipl. Psych. Franca Cerutti",
+      "id": "1000808478732",
+      "name": "\"Seit wann ist Papa so alt?\" Älter werdende Eltern",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/5d/3f/565d3fed-20e1-8c76-f934-d9324aaf3942/mza_2120785088167313844.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Mentale Gesundheit"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/seit-wann-ist-papa-so-alt-%C3%A4lter-werdende-eltern/id1332049198?i=1000808478732"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "竹林之中",
+      "id": "1000808529384",
+      "name": "厄运连环：李家的怪事",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/9e/f9/01/9ef901b0-7ff4-5154-e241-cbe0b7dd5f5a/mza_5123062435578365701.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%8E%84%E8%BF%90%E8%BF%9E%E7%8E%AF-%E6%9D%8E%E5%AE%B6%E7%9A%84%E6%80%AA%E4%BA%8B/id1721293506?i=1000808529384"
+    }
+  ]
+}

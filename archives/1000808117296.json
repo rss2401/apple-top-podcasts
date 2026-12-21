@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "Tilo Jung",
+      "id": "1000808117296",
+      "name": "#870 - Ulrike Herrmann über Putins Ukrainekrieg, Militarismus & Kriegswirtschaft",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/85/f9/a485f959-2830-aaf6-2ae3-b852999b6363/mza_555782440306166436.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/870-ulrike-herrmann-%C3%BCber-putins-ukrainekrieg-militarismus/id860471185?i=1000808117296"
+    }
+  ]
+}

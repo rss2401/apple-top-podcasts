@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "Bababam",
+      "id": "1000808154236",
+      "name": "L'affaire Alfred Petit, une horreur sans limites",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/76/3a/96/763a96de-99c6-639d-eb9e-204b88f4f062/mza_16007268753934501495.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-alfred-petit-une-horreur-sans-limites/id1546899313?i=1000808154236"
+    }
+  ]
+}

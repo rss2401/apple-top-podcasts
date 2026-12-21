@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "Europe 1",
+      "id": "1000808607962",
+      "name": "Vatel, trois jours pour éblouir le Roi-Soleil",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/ba/5b/00ba5b76-2c10-bc85-44f5-84b3664a6f66/mza_2775284125594037159.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/vatel-trois-jours-pour-%C3%A9blouir-le-roi-soleil/id423534806?i=1000808607962"
+    }
+  ]
+}

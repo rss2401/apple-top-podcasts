@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "radioeins (rbb) & rbb media",
+      "id": "1000808516095",
+      "name": "Bettina Tietjen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/99/d6/32/99d632ac-6115-2d96-122a-a1d62e0b8def/mza_12641494312648841010.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Tagebücher"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/bettina-tietjen/id162372493?i=1000808516095"
+    }
+  ]
+}

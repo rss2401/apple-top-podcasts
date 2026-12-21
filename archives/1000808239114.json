@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Anna Engelke, Peter Hornung, Anna Engelke und Peter Hornung",
+      "id": "1000808239114",
+      "name": "Wie wehrhaft ist Polen? (mit Ina Ruck)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/3f/b0/3b3fb032-f815-86e4-7e1b-d2c5fc6c6c22/mza_6632710487207413277.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wie-wehrhaft-ist-polen-mit-ina-ruck/id252792204?i=1000808239114"
+    }
+  ]
+}

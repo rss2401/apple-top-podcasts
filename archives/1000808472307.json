@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "BBC World Service",
+      "id": "1000808472307",
+      "name": "Violent anti-government protests in Israel",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/b6/07/cbb6072c-e4c3-a2f9-1d2a-16ecd67157cf/mza_17887009588500346211.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/violent-anti-government-protests-in-israel/id135067274?i=1000808472307"
+    }
+  ]
+}

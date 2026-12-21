@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "TBS RADIO",
+      "id": "1000808215278",
+      "name": "#38 「永田敬介という後輩」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e9/5f/4d/e95f4d93-a7cf-b650-8f02-0ddf4dc308af/mza_8385754320917406245.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/38-%E6%B0%B8%E7%94%B0%E6%95%AC%E4%BB%8B%E3%81%A8%E3%81%84%E3%81%86%E5%BE%8C%E8%BC%A9/id1887460829?i=1000808215278"
+    }
+  ]
+}

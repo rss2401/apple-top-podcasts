@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Tim Gabel",
+      "id": "1000808507535",
+      "name": "CHRISTIAN HECKER: Warum Deutschland gerade alles verspielt",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9a/2c/da/9a2cdac1-82ba-fb27-6f2b-afe1b7dc7c69/mza_2718286398293543359.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/christian-hecker-warum-deutschland-gerade-alles-verspielt/id1526833054?i=1000808507535"
+    }
+  ]
+}

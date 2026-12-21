@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Le Monde",
+      "id": "1000808464874",
+      "name": "« Dune », le classique maudit de la science-fiction [REDIFF]",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/32/dd/67/32dd678f-363d-4c27-7999-d0f6188483d9/mza_5119838184956023355.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/dune-le-classique-maudit-de-la-science-fiction-rediff/id1704984604?i=1000808464874"
+    }
+  ]
+}

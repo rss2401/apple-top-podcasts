@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "ETW Studio",
+      "id": "1000808609103",
+      "name": "#414 梁杰财案背后，少年司法的两难与美国社会的困局",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/fe/fd/34fefd10-2039-380d-7015-dbc28b79f625/mza_7380566725793754773.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/414-%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E8%83%8C%E5%90%8E-%E5%B0%91%E5%B9%B4%E5%8F%B8%E6%B3%95%E7%9A%84%E4%B8%A4%E9%9A%BE%E4%B8%8E%E7%BE%8E%E5%9B%BD%E7%A4%BE%E4%BC%9A%E7%9A%84%E5%9B%B0%E5%B1%80/id1183662640?i=1000808609103"
+    }
+  ]
+}

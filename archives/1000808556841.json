@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "Nikkei Business Publications, Inc.",
+      "id": "1000808556841",
+      "name": "第1003回「令和“ニュー”シニア消費の実態」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/ea/e2/61eae2c5-6c14-0902-e8ea-06927d2262a2/mza_17025096904668109424.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC1003%E5%9B%9E-%E4%BB%A4%E5%92%8C-%E3%83%8B%E3%83%A5%E3%83%BC-%E3%82%B7%E3%83%8B%E3%82%A2%E6%B6%88%E8%B2%BB%E3%81%AE%E5%AE%9F%E6%85%8B/id265250079?i=1000808556841"
+    }
+  ]
+}

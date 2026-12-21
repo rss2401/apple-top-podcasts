@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "漫喜利工作室",
+      "id": "1000808051673",
+      "name": "vol:171 2026有点累，想要随地大小睡",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1e/b3/df/1eb3df00-4e6a-d8f6-a44f-7991a8bbee9b/mza_4316218235139488258.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-171-2026%E6%9C%89%E7%82%B9%E7%B4%AF-%E6%83%B3%E8%A6%81%E9%9A%8F%E5%9C%B0%E5%A4%A7%E5%B0%8F%E7%9D%A1/id1708188846?i=1000808051673"
+    }
+  ]
+}

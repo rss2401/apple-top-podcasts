@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "JustPod",
+      "id": "1000808194467",
+      "name": "525 谁毁灭了镐京：从考古与猜想中探索西周灭亡的背后谜团",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/57/ff/ae/57ffae55-7f91-adfe-b34b-e5621f6a4f75/mza_14365442965271077171.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/525-%E8%B0%81%E6%AF%81%E7%81%AD%E4%BA%86%E9%95%90%E4%BA%AC-%E4%BB%8E%E8%80%83%E5%8F%A4%E4%B8%8E%E7%8C%9C%E6%83%B3%E4%B8%AD%E6%8E%A2%E7%B4%A2%E8%A5%BF%E5%91%A8%E7%81%AD%E4%BA%A1%E7%9A%84%E8%83%8C%E5%90%8E%E8%B0%9C%E5%9B%A2/id1493503146?i=1000808194467"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "声动活泼",
+      "id": "1000808574685",
+      "name": "从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "创业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E4%BB%8E%E6%B7%98%E5%AE%9D%E8%B5%B7%E5%AE%B6%E7%9A%84-twoi-%E6%80%8E%E4%B9%88%E5%B0%B1%E6%88%90%E4%B8%BA%E4%BA%86-%E5%A5%B3%E8%A3%85%E7%95%8C%E7%9A%84%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9/id1573189055?i=1000808574685"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "声动活泼",
+      "id": "1000808574685",
+      "name": "从淘宝起家的 TWOI，怎么就成为了「女装界的泡泡玛特」？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneurship"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/%E4%BB%8E%E6%B7%98%E5%AE%9D%E8%B5%B7%E5%AE%B6%E7%9A%84-twoi-%E6%80%8E%E4%B9%88%E5%B0%B1%E6%88%90%E4%B8%BA%E4%BA%86-%E5%A5%B3%E8%A3%85%E7%95%8C%E7%9A%84%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9/id1573189055?i=1000808574685"
+    }
+  ]
+}

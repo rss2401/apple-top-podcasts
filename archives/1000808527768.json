@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 23,
+      "artistName": "POKOPEA",
+      "id": "1000808527768",
+      "name": "#90 クリスマスのご予定は？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/32/f9/d032f9dc-e042-fd6c-524e-c237a25dca25/mza_7825738791001692436.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ドキュメンタリー"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/90-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E3%81%94%E4%BA%88%E5%AE%9A%E3%81%AF/id1818355288?i=1000808527768"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "rbb",
+      "id": "1000808320367",
+      "name": "Der Todesfotograf - Verabredung mit einem Killer",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/08/5e/35085e61-a057-28cd-6ae1-8f79a18de2e6/mza_3866075637726358565.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/der-todesfotograf-verabredung-mit-einem-killer/id1534270867?i=1000808320367"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000808088392",
+      "name": "新聞は社会を良くする力があるのです　郵政、Ｍ＆Ａ仲介、自衛隊「私的な訓練」問題も #201",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/a2/e8/6da2e856-14d2-b8ab-7272-d68457bba74a/mza_758097447471251432.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ニュース解説"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%96%B0%E8%81%9E%E3%81%AF%E7%A4%BE%E4%BC%9A%E3%82%92%E8%89%AF%E3%81%8F%E3%81%99%E3%82%8B%E5%8A%9B%E3%81%8C%E3%81%82%E3%82%8B%E3%81%AE%E3%81%A7%E3%81%99-%E9%83%B5%E6%94%BF-%EF%BD%8D-%EF%BD%81%E4%BB%B2%E4%BB%8B-%E8%87%AA%E8%A1%9B%E9%9A%8A-%E7%A7%81%E7%9A%84%E3%81%AA%E8%A8%93%E7%B7%B4-%E5%95%8F%E9%A1%8C%E3%82%82-201/id1822960480?i=1000808088392"
+    }
+  ]
+}

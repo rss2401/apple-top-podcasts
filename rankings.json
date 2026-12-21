@@ -292,81 +292,81 @@
   {
     "Name": "cn_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/cn_podcasts_top-podcast-episodes.json",
-    "Length": 77655
+    "Length": 77743
   },
   {
     "Name": "cn_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/cn_podcasts_top-podcasts.json",
-    "Length": 69904
+    "Length": 70193
   },
   {
     "Name": "de_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/de_podcasts_top-podcast-episodes.json",
-    "Length": 65819
+    "Length": 66235
   },
   {
     "Name": "de_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/de_podcasts_top-podcasts.json",
-    "Length": 68780
+    "Length": 69433
   },
   {
     "Name": "fr_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/fr_podcasts_top-podcast-episodes.json",
-    "Length": 67572
+    "Length": 68643
   },
   {
     "Name": "fr_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/fr_podcasts_top-podcasts.json",
-    "Length": 67757
+    "Length": 67934
   },
   {
     "Name": "gb_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/gb_podcasts_top-podcast-episodes.json",
-    "Length": 65268
+    "Length": 65403
   },
   {
     "Name": "gb_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/gb_podcasts_top-podcasts.json",
-    "Length": 69232
+    "Length": 68893
   },
   {
     "Name": "gb_podcasts_top-subscriber-podcast-channels.json",
     "RelativePath": "rankings/202612/gb_podcasts_top-subscriber-podcast-channels.json",
-    "Length": 41673
+    "Length": 41657
   },
   {
     "Name": "gb_podcasts_top-subscriber-podcasts.json",
     "RelativePath": "rankings/202612/gb_podcasts_top-subscriber-podcasts.json",
-    "Length": 71333
+    "Length": 71182
   },
   {
     "Name": "jp_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/jp_podcasts_top-podcast-episodes.json",
-    "Length": 83778
+    "Length": 78752
   },
   {
     "Name": "jp_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/jp_podcasts_top-podcasts.json",
-    "Length": 75302
+    "Length": 75191
   },
   {
     "Name": "us_podcasts_top-podcast-episodes.json",
     "RelativePath": "rankings/202612/us_podcasts_top-podcast-episodes.json",
-    "Length": 65880
+    "Length": 67145
   },
   {
     "Name": "us_podcasts_top-podcasts.json",
     "RelativePath": "rankings/202612/us_podcasts_top-podcasts.json",
-    "Length": 69025
+    "Length": 68921
   },
   {
     "Name": "us_podcasts_top-subscriber-podcast-channels.json",
     "RelativePath": "rankings/202612/us_podcasts_top-subscriber-podcast-channels.json",
-    "Length": 41630
+    "Length": 41545
   },
   {
     "Name": "us_podcasts_top-subscriber-podcasts.json",
     "RelativePath": "rankings/202612/us_podcasts_top-subscriber-podcasts.json",
-    "Length": 70352
+    "Length": 69977
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000808067188",
+      "name": "Seal on the Sofa, Monkey in the Pawn Shop, and the Laughing Llamas",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/80/e9/cd80e981-0e59-11ba-171e-a7c1cfac15b9/mza_6185761825256568095.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/seal-on-the-sofa-monkey-in-the-pawn-shop/id809264944?i=1000808067188"
+    }
+  ]
+}

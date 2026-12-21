@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Laurent Gerra",
+      "id": "1000808492489",
+      "name": "L'INTÉGRALE - Le Best of de Laurent Gerra du 20 décembre 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/72/99/cd/7299cdb7-468b-9d87-7e30-39d0f411ac17/mza_3684888563938141332.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-de-laurent-gerra-du-20-d%C3%A9cembre-2026/id290152576?i=1000808492489"
+    }
+  ]
+}

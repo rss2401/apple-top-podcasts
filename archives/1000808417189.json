@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "The Tim Dillon Show",
+      "id": "1000808417189",
+      "name": "Trump, Epstein, and a QAnon Christmas",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ee/1a/89/ee1a89c1-d0f6-b8c0-2e12-9ad55d8d45ce/mza_1772565410416947565.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trump-epstein-and-a-qanon-christmas/id1135137367?i=1000808417189"
+    }
+  ]
+}

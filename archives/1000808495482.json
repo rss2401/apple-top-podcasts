@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "The Telegraph",
+      "id": "1000808495482",
+      "name": "Christmas behind bars: Why Russell Brand is banned from family visits",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e5/ce/ea/e5ceea57-511f-85c7-fe23-79e93d008b4a/mza_17499441862316925175.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/christmas-behind-bars-why-russell-brand-is-banned-from/id1489612924?i=1000808495482"
+    }
+  ]
+}

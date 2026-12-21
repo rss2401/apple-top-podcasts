@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "Salomé Saqué, Mamadou Dembélé, Mathilde Fontez, Paloma Moritz",
+      "id": "1000808564143",
+      "name": "Tout le monde rit !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/36/3c/12363c30-c2f6-7ad5-d913-2ef4e74c8cf1/mza_12902193722203466429.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nature"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/tout-le-monde-rit/id294060079?i=1000808564143"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "Edeltalk",
+      "id": "1000808535676",
+      "name": "Die große Weihnachtsfolge (#434)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/13/f0/5d/13f05dff-a7d0-59a1-ed18-49130f811942/mza_16157275954797326167.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-gro%C3%9Fe-weihnachtsfolge-434/id1444619566?i=1000808535676"
+    }
+  ]
+}

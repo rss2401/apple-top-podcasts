@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Nathalie Renoux",
+      "id": "1000808132995",
+      "name": "Laurence de Schepper : suicide ou féminicide ? (2/2)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/a6/49/aca649ce-ed1f-1e40-f4fe-d6f2ca8fe30f/mza_15855949148869465402.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laurence-de-schepper-suicide-ou-f%C3%A9minicide-2-2/id1710726263?i=1000808132995"
+    }
+  ]
+}

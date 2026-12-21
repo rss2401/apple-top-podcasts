@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "Yvane Jacob",
+      "id": "1000808538511",
+      "name": "Sonia Rykiel (1930-2016), la liberté à même la peau",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b5/6b/2a/b56b2a52-b0b0-b045-5d29-21c852f60921/mza_3553187958889083766.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Livres"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/sonia-rykiel-1930-2016-la-libert%C3%A9-%C3%A0-m%C3%AAme-la-peau/id391294609?i=1000808538511"
+    }
+  ]
+}

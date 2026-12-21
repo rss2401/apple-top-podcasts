@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "文化有限",
+      "id": "1000807524059",
+      "name": "Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "图书"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-365-%E4%B9%A1%E5%9C%9F%E4%B8%AD%E5%9B%BD-%E5%89%AA%E4%B8%8D%E6%96%AD%E7%90%86%E8%BF%98%E4%B9%B1-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E6%80%BB%E8%A2%AB%E4%BA%BA%E6%83%85%E5%9B%B0%E6%89%B0/id1482731836?i=1000807524059"
+    }
+  ]
+}

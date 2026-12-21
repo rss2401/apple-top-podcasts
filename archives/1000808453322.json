@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "哎哟嚯Radio",
+      "id": "1000808453322",
+      "name": "318 看《后会友期》劝人和好，和朋友打个游戏都能翻脸？「哎哟嚯！沙龙【3】」",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/67/88/aa/6788aaed-3e0b-cb69-8038-e218bafad32e/mza_14306189555095416168.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "喜剧",
+          "url": "https://itunes.apple.com/cn/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/318-%E7%9C%8B-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E5%8A%9D%E4%BA%BA%E5%92%8C%E5%A5%BD-%E5%92%8C%E6%9C%8B%E5%8F%8B%E6%89%93%E4%B8%AA%E6%B8%B8%E6%88%8F%E9%83%BD%E8%83%BD%E7%BF%BB%E8%84%B8-%E5%93%8E%E5%93%9F%E5%9A%AF-%E6%B2%99%E9%BE%99-3/id1543609716?i=1000808453322"
+    }
+  ]
+}

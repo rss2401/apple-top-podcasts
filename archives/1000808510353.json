@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "Der Podcast zur sicherheitspolitischen Lage in Deutschland, Europa und der Welt.",
+      "id": "1000808510353",
+      "name": "#115 Unsere Lehren aus 2026 | Buchempfehlungen",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8e/5d/a4/8e5da49e-37e9-bc4e-d6a2-4825c1d76766/mza_11800756371016357097.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/115-unsere-lehren-aus-2026-buchempfehlungen/id1414833122?i=1000808510353"
+    }
+  ]
+}

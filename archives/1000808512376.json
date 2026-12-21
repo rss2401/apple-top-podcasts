@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "PoliticsJOE",
+      "id": "1000808512376",
+      "name": "Ian Hislop’s 2026 Review: Scandal, Outrage and Political Meltdown",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/07/80/1f/07801fe2-f8d7-b739-3154-1fe000d3e5ae/mza_13102182650481611046.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/ian-hislops-2026-review-scandal-outrage-and-political/id1683091379?i=1000808512376"
+    }
+  ]
+}

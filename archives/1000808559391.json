@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "Radio Nova",
+      "id": "1000808559391",
+      "name": "L'intégrale : \"La dernière\" du 20 décembre 2026 avec Yann Bouvier",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/64/fd/5064fd38-e795-b976-3007-e9707d139f86/mza_16507737464882754227.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-la-derni%C3%A8re-du-20-d%C3%A9cembre-2026-avec-yann/id1766744611?i=1000808559391"
+    }
+  ]
+}

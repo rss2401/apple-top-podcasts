@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "梦妮爱读文献",
+      "id": "1000808515430",
+      "name": "E37 免疫力能提升吗？退烧药吃不吃？过敏是啥？一期播客，看懂免疫",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/60/72/69/607269bc-3f0b-b39a-e3c6-4933d8b0ab5f/mza_8962299827467770359.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "健康与健身",
+          "url": "https://itunes.apple.com/cn/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/e37-%E5%85%8D%E7%96%AB%E5%8A%9B%E8%83%BD%E6%8F%90%E5%8D%87%E5%90%97-%E9%80%80%E7%83%A7%E8%8D%AF%E5%90%83%E4%B8%8D%E5%90%83-%E8%BF%87%E6%95%8F%E6%98%AF%E5%95%A5-%E4%B8%80%E6%9C%9F%E6%92%AD%E5%AE%A2-%E7%9C%8B%E6%87%82%E5%85%8D%E7%96%AB/id1707385930?i=1000808515430"
+    }
+  ]
+}

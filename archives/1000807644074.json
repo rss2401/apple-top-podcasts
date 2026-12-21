@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "不好惹的娃娃脸",
+      "id": "1000807644074",
+      "name": "116 高性价比人生指南｜如何用最少的钱、时间、精力，换最多的寿命、金钱和自由？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/7d/8a/26/7d8a2640-8533-9fe5-04d8-fdba05c1f3aa/mza_12407061289093295446.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "自我完善"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/116-%E9%AB%98%E6%80%A7%E4%BB%B7%E6%AF%94%E4%BA%BA%E7%94%9F%E6%8C%87%E5%8D%97-%E5%A6%82%E4%BD%95%E7%94%A8%E6%9C%80%E5%B0%91%E7%9A%84%E9%92%B1-%E6%97%B6%E9%97%B4-%E7%B2%BE%E5%8A%9B-%E6%8D%A2%E6%9C%80%E5%A4%9A%E7%9A%84%E5%AF%BF%E5%91%BD-%E9%87%91%E9%92%B1%E5%92%8C%E8%87%AA%E7%94%B1/id1726135306?i=1000807644074"
+    }
+  ]
+}

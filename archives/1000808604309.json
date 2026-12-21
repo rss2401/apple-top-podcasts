@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "DER SPIEGEL",
+      "id": "1000808604309",
+      "name": "Netanyahus Strategie der Wut. EU-Ermittler in Serbien. Krise bei Lindt.",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/03/cc/f5/03ccf5ed-82be-8380-be12-7d11c5a95188/mza_756481601237070532.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/netanyahus-strategie-der-wut-eu-ermittler-in-serbien/id1477821441?i=1000808604309"
+    }
+  ]
+}

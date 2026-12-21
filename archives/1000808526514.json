@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "プレジデント社",
+      "id": "1000808526514",
+      "name": "#668　高騰中の野菜だけで｢1日350g｣とる必要はない…管理栄養士が｢野菜の代わりに数えていい｣と勧める\"4つの食材\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/88/5b/7a885ba7-a59b-d0a0-5c02-4e9ffe09b53a/mza_14402382869111542172.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ビジネスニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/668-%E9%AB%98%E9%A8%B0%E4%B8%AD%E3%81%AE%E9%87%8E%E8%8F%9C%E3%81%A0%E3%81%91%E3%81%A7-1%E6%97%A5350g-%E3%81%A8%E3%82%8B%E5%BF%85%E8%A6%81%E3%81%AF%E3%81%AA%E3%81%84-%E7%AE%A1%E7%90%86%E6%A0%84%E9%A4%8A%E5%A3%AB%E3%81%8C-%E9%87%8E%E8%8F%9C%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB%E6%95%B0%E3%81%88%E3%81%A6%E3%81%84%E3%81%84-%E3%81%A8%E5%8B%A7%E3%82%81%E3%82%8B/id1525273315?i=1000808526514"
+    }
+  ]
+}

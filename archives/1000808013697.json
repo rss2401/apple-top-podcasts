@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "Michael Hobbes & Peter Shamshiri",
+      "id": "1000808013697",
+      "name": "Malcolm Gladwell's \"The American Way of Killing\" Part 2: Cops",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e3/d3/48/e3d34893-d1ac-8840-cb95-f753773bc10f/mza_1644670244607841438.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/malcolm-gladwells-the-american-way-of-killing-part-2-cops/id1651876897?i=1000808013697"
+    }
+  ]
+}

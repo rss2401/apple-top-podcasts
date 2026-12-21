@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "有知有行",
+      "id": "1000808587494",
+      "name": "E70 Smart Beta：都说买宽基就好，为什么还需要一个「更聪明」的指数？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f6/69/4b/f6694b0a-3656-d022-8b77-f8d1c8ad7170/mza_4275285412086419569.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "商务",
+          "url": "https://itunes.apple.com/cn/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/e70-smart-beta-%E9%83%BD%E8%AF%B4%E4%B9%B0%E5%AE%BD%E5%9F%BA%E5%B0%B1%E5%A5%BD-%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E9%9C%80%E8%A6%81%E4%B8%80%E4%B8%AA-%E6%9B%B4%E8%81%AA%E6%98%8E-%E7%9A%84%E6%8C%87%E6%95%B0/id1703939182?i=1000808587494"
+    }
+  ]
+}

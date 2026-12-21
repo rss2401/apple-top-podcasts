@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "Nora Hamzawi",
+      "id": "1000807947233",
+      "name": "De Bondoufle à Garnier, les 1001 vies de Panayotis Pascot",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/fd/7e/5dfd7ef6-7e57-734d-dc62-b44b975530b5/mza_1810637071981672133.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/de-bondoufle-%C3%A0-garnier-les-1001-vies-de-panayotis-pascot/id1877628982?i=1000807947233"
+    }
+  ]
+}

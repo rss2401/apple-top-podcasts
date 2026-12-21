@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 2,
+      "artistName": "Guillaume Pley",
+      "id": "1000808502212",
+      "name": "MICHEL NEYRET, N° 2 DE LA PJ DE LYON: BRAQUEURS, FLICS ET CORRUPTION… IL A FINI LUI-MÊME EN PRISON !",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/37/2c/8c372cdc-a4bd-9503-ef18-414001ce4e5b/mza_6519805453993519264.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/michel-neyret-n-2-de-la-pj-de-lyon-braqueurs-flics/id1691740320?i=1000808502212"
+    }
+  ]
+}

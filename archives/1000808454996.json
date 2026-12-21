@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 16,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000808454996",
+      "name": "Affaire Alexandre Verdure : à la recherche de l'inconnue du Frasnois",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/14/92/131492ba-ea3a-4817-57ef-0fb11e903dc4/mza_16958252082505367491.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/affaire-alexandre-verdure-%C3%A0-la-recherche-de/id1593842944?i=1000808454996"
+    }
+  ]
+}

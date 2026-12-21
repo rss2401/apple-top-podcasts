@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Hugo Décrypte",
+      "id": "1000808432064",
+      "name": "L’IA vient de franchir un nouveau cap, qu’en est-il réellement ? (19/12)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/83/98/76/83987636-d255-82f7-78e4-b8f2c7dd6af8/mza_7670603129502854841.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lia-vient-de-franchir-un-nouveau-cap-quen/id1552365367?i=1000808432064"
+    }
+  ]
+}

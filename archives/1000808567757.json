@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "「週刊文春」編集部",
+      "id": "1000808567757",
+      "name": "小泉防衛相が認めた「SPを呼ばなかったのは私の判断」　滝川クリステル事故で発覚した「SP不在」の異常事態《事故翌朝にはスーパーに謝罪へ…》",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/62/16/d7/6216d741-0a5f-77e0-c0a9-1e1aaea1783c/mza_6774381768906548157.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "エンターテインメントニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%E3%81%8C%E8%AA%8D%E3%82%81%E3%81%9F-sp%E3%82%92%E5%91%BC%E3%81%B0%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%AF%E7%A7%81%E3%81%AE%E5%88%A4%E6%96%AD-%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB%E4%BA%8B%E6%95%85%E3%81%A7%E7%99%BA%E8%A6%9A%E3%81%97%E3%81%9F-sp%E4%B8%8D%E5%9C%A8-%E3%81%AE%E7%95%B0%E5%B8%B8%E4%BA%8B%E6%85%8B/id1596679845?i=1000808567757"
+    }
+  ]
+}

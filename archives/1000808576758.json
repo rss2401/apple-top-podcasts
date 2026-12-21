@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Louie Media",
+      "id": "1000808576758",
+      "name": "Vos histoires de cadeaux ratés｜Bonus",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/49/1e/43491ef2-c13a-8942-f3f3-b24b05a1a0e7/mza_17980698020035395889.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Santé mentale"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/vos-histoires-de-cadeaux-rat%C3%A9s-bonus/id1447653027?i=1000808576758"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "思文败类",
+      "id": "1000808043189",
+      "name": "119.交朋友怎么这么难？淡淡女王自有妙招！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b0/3f/41/b03f4104-d296-0f05-3820-605fd2dcc18e/mza_18230755001520899443.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/119-%E4%BA%A4%E6%9C%8B%E5%8F%8B%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E9%9A%BE-%E6%B7%A1%E6%B7%A1%E5%A5%B3%E7%8E%8B%E8%87%AA%E6%9C%89%E5%A6%99%E6%8B%9B/id1682160500?i=1000808043189"
+    }
+  ]
+}

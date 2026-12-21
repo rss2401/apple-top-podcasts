@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "The Square Ball",
+      "id": "1000808444339",
+      "name": "The Match Ball: Leeds United 3-0 Fulham",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a3/42/c4/a342c4cb-21a5-6772-b24f-80a83f6bd06e/mza_1130188897515327926.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-match-ball-leeds-united-3-0-fulham/id349091786?i=1000808444339"
+    }
+  ]
+}

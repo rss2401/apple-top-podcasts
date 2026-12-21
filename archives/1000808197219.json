@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "Guillaume Pley",
+      "id": "1000808197219",
+      "name": "COMMENT DEVENIR MEILLEUR QUE 99 % DES GENS AU TRAVAIL : LES CONSEILS DE CE GRAND PATRON FRANÇAIS",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/a8/dd/39a8dd46-0320-3305-8af6-dc8ca73d4874/mza_13837540159449423799.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/comment-devenir-meilleur-que-99-des-gens-au-travail/id1691740320?i=1000808197219"
+    }
+  ]
+}

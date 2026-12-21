@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "WELT",
+      "id": "1000808606592",
+      "name": "Disneys Doomsday-Risiko und die 5 Tech-Favoriten von Dan Ives",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d0/22/d7/d022d71d-d9ad-2f6c-292f-02989a75ed7c/mza_3387612731772028216.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/disneys-doomsday-risiko-und-die-5-tech-favoriten-von/id1549709271?i=1000808606592"
+    }
+  ]
+}

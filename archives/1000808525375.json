@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 44,
+      "artistName": "Süddeutsche Zeitung",
+      "id": "1000808525375",
+      "name": "US-Vizepräsident JD Vance ausgebuht: Zerfällt die Maga-Bewegung?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/50/eb/ba50ebb9-d546-7c52-ef41-2f4b7b41f004/mza_16171036795382479611.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/us-vizepr%C3%A4sident-jd-vance-ausgebuht-zerf%C3%A4llt-die-maga/id1411449986?i=1000808525375"
+    }
+  ]
+}

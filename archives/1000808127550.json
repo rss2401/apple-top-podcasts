@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "Ranga Bee & Platform Media",
+      "id": "1000808127550",
+      "name": "Titanic Crimes, James Bond Casting & Personalised Skims",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/35/4f/0e/354f0e1a-84a1-ce9d-0889-9717c7d05547/mza_1665212021579280976.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/gb/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/titanic-crimes-james-bond-casting-personalised-skims/id1540826523?i=1000808127550"
+    }
+  ]
+}

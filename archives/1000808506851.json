@@ -1,0 +1,59 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "The New York Times",
+      "id": "1000808506851",
+      "name": "This List Will Make Your Life Better in 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/4b/bf/084bbf5d-6db5-eb3c-81ba-153875f6a20c/mza_16481226938412367018.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851"
+    },
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "The New York Times",
+      "id": "1000808506851",
+      "name": "This List Will Make Your Life Better in 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/4b/bf/084bbf5d-6db5-eb3c-81ba-153875f6a20c/mza_16481226938412367018.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "The New York Times",
+      "id": "1000808506851",
+      "name": "This List Will Make Your Life Better in 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/08/4b/bf/084bbf5d-6db5-eb3c-81ba-153875f6a20c/mza_16481226938412367018.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851"
+    }
+  ]
+}

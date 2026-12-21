@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "SiriusXM",
+      "id": "1000808244800",
+      "name": "Giggling about fedoras, female pilots, and Italian stallions",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4f/5d/14/4f5d1470-104c-250e-7ddf-964cc1f38575/mza_7240939824401274612.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/giggling-about-fedoras-female-pilots-and-italian/id1536352412?i=1000808244800"
+    }
+  ]
+}

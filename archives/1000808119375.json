@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "RTL+ / GEO EPOCHE",
+      "id": "1000808119375",
+      "name": "Mit Kreuz und Schwert: Die Welt der Ritter",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/08/57/75085751-c1ff-63e4-a528-c53fcdbaf1d5/mza_7443825851584655071.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/mit-kreuz-und-schwert-die-welt-der-ritter/id1490247897?i=1000808119375"
+    }
+  ]
+}

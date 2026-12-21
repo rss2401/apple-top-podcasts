@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "NPR",
+      "id": "1000808579199",
+      "name": "A surge of productivity in the Senate, as unified Republican control ends",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/27/d4/4e27d469-45b1-7d33-6e42-aade2b8440f4/mza_10190664327296559711.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/a-surge-of-productivity-in-the-senate/id1503226625?i=1000808579199"
+    }
+  ]
+}

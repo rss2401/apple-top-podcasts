@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "Christine Ockrent",
+      "id": "1000808389218",
+      "name": "Ukraine : le 5ème hiver de la guerre",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/c1/fb/0f/c1fb0fb5-8f82-1134-8567-2910b1c77d89/mza_8766385510833197674.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/ukraine-le-5%C3%A8me-hiver-de-la-guerre/id608884562?i=1000808389218"
+    }
+  ]
+}

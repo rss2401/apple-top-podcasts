@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "日経ビジネス",
+      "id": "1000808556915",
+      "name": "12月21日（月）：中国のペロブスカイト量産に疑問／キオクシアの屋台骨は傍流から／AIは無教養",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0a/18/b1/0a18b146-a3fa-92c7-9eb1-c37ac35fa96d/mza_10965601974259432343.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E4%B8%AD%E5%9B%BD%E3%81%AE%E3%83%9A%E3%83%AD%E3%83%96%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%88%E9%87%8F%E7%94%A3%E3%81%AB%E7%96%91%E5%95%8F-%E3%82%AD%E3%82%AA%E3%82%AF%E3%82%B7%E3%82%A2%E3%81%AE%E5%B1%8B%E5%8F%B0%E9%AA%A8%E3%81%AF%E5%82%8D%E6%B5%81%E3%81%8B%E3%82%89-ai%E3%81%AF%E7%84%A1%E6%95%99%E9%A4%8A/id1786590822?i=1000808556915"
+    }
+  ]
+}

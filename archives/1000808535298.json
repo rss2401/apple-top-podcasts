@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "教主_单口喜剧",
+      "id": "1000808535298",
+      "name": "vol.620 我在电诈园区当卧底：杀猪盘也看《孤注一掷》｜浮世绘",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/f7/18/61f718df-73d5-dba8-5597-935b25f4eb6e/mza_989292471121637717.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-620-%E6%88%91%E5%9C%A8%E7%94%B5%E8%AF%88%E5%9B%AD%E5%8C%BA%E5%BD%93%E5%8D%A7%E5%BA%95-%E6%9D%80%E7%8C%AA%E7%9B%98%E4%B9%9F%E7%9C%8B-%E5%AD%A4%E6%B3%A8%E4%B8%80%E6%8E%B7-%E6%B5%AE%E4%B8%96%E7%BB%98/id1433530822?i=1000808535298"
+    }
+  ]
+}

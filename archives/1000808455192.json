@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 42,
+      "artistName": "Jonathan Langlois",
+      "id": "1000808455192",
+      "name": "Et si les rêves n’étaient pas faits pour être réalisés ? Avec Violette Dorange",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/96/b1/b096b1ec-610d-bf13-4b3b-e6bcc8ecde03/mza_4947230006786758192.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/et-si-les-r%C3%AAves-n%C3%A9taient-pas-faits-pour-%C3%AAtre-r%C3%A9alis%C3%A9s/id1677352708?i=1000808455192"
+    }
+  ]
+}

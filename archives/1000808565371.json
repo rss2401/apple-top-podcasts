@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "BBC World Service",
+      "id": "1000808565371",
+      "name": "What happened to Turkey's 4,000% returns?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/b6/5a/2ab65a41-5ae7-490c-8166-13609771429b/mza_9034421488963942179.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/what-happened-to-turkeys-4-000-returns/id261786876?i=1000808565371"
+    }
+  ]
+}

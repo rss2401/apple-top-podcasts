@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 62,
+      "artistName": "Filipp Piatov",
+      "id": "1000808365193",
+      "name": "ZEITREISE: Der große Irrtum über Hitler und die AfD. Mit Götz Aly",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/5c/6a/e05c6a51-88ee-3aa7-8c2d-14220f0f5ea6/mza_4271355284034941131.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/zeitreise-der-gro%C3%9Fe-irrtum-%C3%BCber-hitler-und-die-afd/id1700432142?i=1000808365193"
+    }
+  ]
+}

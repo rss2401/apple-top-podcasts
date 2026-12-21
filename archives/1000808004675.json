@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "ニッポン放送",
+      "id": "1000808004675",
+      "name": "ep.271 アヒル口",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/2e/c3/c32ec3d2-2df4-121a-cd1e-0fb322c1bf6d/mza_14147648948177877896.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/ep-271-%E3%82%A2%E3%83%92%E3%83%AB%E5%8F%A3/id1588687062?i=1000808004675"
+    }
+  ]
+}

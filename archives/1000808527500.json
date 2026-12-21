@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "邵竞竹",
+      "id": "1000808527500",
+      "name": "119. 好朋友，也可以暂时不那么亲密",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/ba/3b/2b/ba3b2bbc-10f0-ca38-ccf7-dba5f310e9ec/mza_4122945036202059079.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/119-%E5%A5%BD%E6%9C%8B%E5%8F%8B-%E4%B9%9F%E5%8F%AF%E4%BB%A5%E6%9A%82%E6%97%B6%E4%B8%8D%E9%82%A3%E4%B9%88%E4%BA%B2%E5%AF%86/id1644805423?i=1000808527500"
+    }
+  ]
+}

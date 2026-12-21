@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "ラジオ関西",
+      "id": "1000807437689",
+      "name": "#192　ダントツ棒",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/f2/3d/a8f23d94-28a1-75ea-c9ac-f7b30cdd54f8/mza_4860411091282331887.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/192-%E3%83%80%E3%83%B3%E3%83%88%E3%83%84%E6%A3%92/id1681528378?i=1000807437689"
+    }
+  ]
+}

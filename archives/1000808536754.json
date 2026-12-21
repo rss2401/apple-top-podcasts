@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "CBS News",
+      "id": "1000808536754",
+      "name": "Sen. John Kennedy, Sen. Bernie Sanders, Gov. Abigail Spanberger",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/72/89/17728934-9b72-d8bf-262c-6b73a9740217/mza_18296933503023278315.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/sen-john-kennedy-sen-bernie-sanders-gov-abigail-spanberger/id78911087?i=1000808536754"
+    }
+  ]
+}

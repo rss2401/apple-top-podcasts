@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "さむいぼ太郎",
+      "id": "1000808565544",
+      "name": "陸上自衛隊私的訓練◯亡事件、現場に行こうとして行けなかった話",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/3b/bb/883bbb82-b15d-497c-cb6a-4f352350bdb1/mza_8484423395424339883.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "事件／犯罪",
+          "url": "https://itunes.apple.com/jp/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E7%A7%81%E7%9A%84%E8%A8%93%E7%B7%B4-%E4%BA%A1%E4%BA%8B%E4%BB%B6-%E7%8F%BE%E5%A0%B4%E3%81%AB%E8%A1%8C%E3%81%93%E3%81%86%E3%81%A8%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%91%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E8%A9%B1/id1557035427?i=1000808565544"
+    }
+  ]
+}

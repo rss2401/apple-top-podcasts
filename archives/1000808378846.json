@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Clément Viktorovitch",
+      "id": "1000808378846",
+      "name": "Marine Le Pen : la faute, la honte... le début de la chute ? - 18/12/2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c4/db/31/c4db31c8-e1cb-1a36-a4ae-a95d5f96e7ec/mza_15273235601008039642.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/marine-le-pen-la-faute-la-honte-le-d%C3%A9but-de-la-chute-18-12-2026/id1760043242?i=1000808378846"
+    }
+  ]
+}

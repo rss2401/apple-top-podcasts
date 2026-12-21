@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "Kyan Khojandi & Navo",
+      "id": "1000808347161",
+      "name": "Ana Godefroy et Édouard Deloignon inaugurent un nouveau multiblindest (Un Bon Moment, S6-E14)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6f/c3/96/6fc39655-847b-1205-952b-19083fb38e16/mza_15038991706909947205.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/ana-godefroy-et-%C3%A9douard-deloignon-inaugurent-un/id1498725708?i=1000808347161"
+    }
+  ]
+}

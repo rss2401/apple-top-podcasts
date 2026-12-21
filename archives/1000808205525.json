@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "Goalhanger",
+      "id": "1000808205525",
+      "name": "The Epstein Files Might Have Finally Ruined Trump",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/c9/93/8bc9936c-e307-9bc9-2b13-3c9cc055e53d/mza_8366240825075115088.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-epstein-files-might-have-finally-ruined-trump/id1743030473?i=1000808205525"
+    }
+  ]
+}

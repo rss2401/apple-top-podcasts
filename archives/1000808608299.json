@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Finanzfluss",
+      "id": "1000808608299",
+      "name": "Diese (Hidden) Champions fehlen in deinem MSCI World",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/e0/91/48e09185-a6ad-bb43-be97-134770c54f54/mza_702323549405816036.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/diese-hidden-champions-fehlen-in-deinem-msci-world/id1489037467?i=1000808608299"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "The Pioneer",
+      "id": "1000808608725",
+      "name": "Nvidia-Chips: Senat zieht die Notbremse",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5f/61/80/5f618048-40af-b69b-43a2-615057acc661/mza_168524405071807389.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/nvidia-chips-senat-zieht-die-notbremse/id6789546684?i=1000808608725"
+    }
+  ]
+}

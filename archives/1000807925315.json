@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "声动活泼",
+      "id": "1000807925315",
+      "name": "中国消费品牌引发「反向代购」，新国标充电宝价格明显走高",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "创业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E5%93%81%E7%89%8C%E5%BC%95%E5%8F%91-%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD-%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E4%BB%B7%E6%A0%BC%E6%98%8E%E6%98%BE%E8%B5%B0%E9%AB%98/id1573189055?i=1000807925315"
+    }
+  ]
+}

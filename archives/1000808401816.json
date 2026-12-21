@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "ラジオ関西",
+      "id": "1000808401816",
+      "name": "#277　30代を一度も誰かのために生きてないバケモノ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e6/c8/4f/e6c84f83-5158-21fd-a49c-147bcd355ff4/mza_10930069935772373244.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/277-30%E4%BB%A3%E3%82%92%E4%B8%80%E5%BA%A6%E3%82%82%E8%AA%B0%E3%81%8B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%AA%E3%81%84%E3%83%90%E3%82%B1%E3%83%A2%E3%83%8E/id1575465539?i=1000808401816"
+    }
+  ]
+}

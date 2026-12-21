@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 71,
+      "artistName": "Agathe Lecaron",
+      "id": "1000808352353",
+      "name": "6 avril 2025",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/75/05/f7/7505f712-859b-a9f9-8efb-1c8c4e7fa37b/mza_15790825136461511129.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/6-avril-2025/id1678013081?i=1000808352353"
+    }
+  ]
+}

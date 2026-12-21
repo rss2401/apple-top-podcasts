@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Richard Hemmer und Daniel Meßner",
+      "id": "1000807609210",
+      "name": "GAG586: Als Berlin elektrisch essen ging",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/89/d2/fb/89d2fb15-0dbe-bc39-b938-eb9fd60517b7/mza_7647310017873831067.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/gag586-als-berlin-elektrisch-essen-ging/id1044844618?i=1000807609210"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 46,
+      "artistName": "大内密谈",
+      "id": "1000808525253",
+      "name": "vol.1457 小龙的隐秘往事/ 斗法, 授业, 以及地下的offer",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/d5/99/cdd59985-6d65-2b52-a566-2aa969be6465/mza_14921822561319486172.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "表演艺术"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-1457-%E5%B0%8F%E9%BE%99%E7%9A%84%E9%9A%90%E7%A7%98%E5%BE%80%E4%BA%8B-%E6%96%97%E6%B3%95-%E6%8E%88%E4%B8%9A-%E4%BB%A5%E5%8F%8A%E5%9C%B0%E4%B8%8B%E7%9A%84offer/id657765158?i=1000808525253"
+    }
+  ]
+}

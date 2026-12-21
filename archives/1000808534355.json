@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 44,
+      "artistName": "庄尼走路",
+      "id": "1000808534355",
+      "name": "是名王菲：繁兴泡影寂寥，有你便好",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/6e/e8/966ee8f1-58db-9ecf-320a-79a9085c72d9/mza_306093193616257195.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-%E7%B9%81%E5%85%B4%E6%B3%A1%E5%BD%B1%E5%AF%82%E5%AF%A5-%E6%9C%89%E4%BD%A0%E4%BE%BF%E5%A5%BD/id1638932196?i=1000808534355"
+    }
+  ]
+}

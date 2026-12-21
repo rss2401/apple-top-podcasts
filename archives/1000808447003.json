@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000808447003",
+      "name": "INCONTOURNABLE - L'affaire Pierre Goldman : les mystères du boulevard Richard Lenoir",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/30/d1/9830d12c-9fb7-d20f-80e4-1981f0aa26b4/mza_3327452003699407592.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/incontournable-laffaire-pierre-goldman-les-myst%C3%A8res/id389542173?i=1000808447003"
+    }
+  ]
+}

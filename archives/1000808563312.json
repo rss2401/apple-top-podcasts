@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "GLOWDIA podcast",
+      "id": "1000808563312",
+      "name": "#119 アメリカのサンタさんと日本のサンタさん【Q&A】",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/16/ca/f4/16caf419-74f5-9bee-3438-c17ced58c10b/mza_9944710896285114274.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "言語学習"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/119-%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%95%E3%82%93-q-a/id1766277820?i=1000808563312"
+    }
+  ]
+}

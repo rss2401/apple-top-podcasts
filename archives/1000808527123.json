@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "Stéphanie Duncan",
+      "id": "1000808527123",
+      "name": "Comment, Charles, fils de Pépin, est-il devenu Charlemagne ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/08/e5/dc/08e5dc9d-b212-bb8f-e4f6-97551f503e02/mza_14473952674966979919.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/comment-charles-fils-de-p%C3%A9pin-est-il-devenu-charlemagne/id1035249857?i=1000808527123"
+    }
+  ]
+}

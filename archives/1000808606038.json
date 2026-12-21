@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "Europe 1",
+      "id": "1000808606038",
+      "name": "Lydia Gouardo, enfant martyr, le récit [1/2]",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3d/5f/d7/3d5fd7fb-76cb-a969-fd2b-10df0935ae01/mza_1911610631639666560.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lydia-gouardo-enfant-martyr-le-r%C3%A9cit-1-2/id1146402624?i=1000808606038"
+    }
+  ]
+}

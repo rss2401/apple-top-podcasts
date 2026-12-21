@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "日本テレビ",
+      "id": "1000808205090",
+      "name": "#7　三歩で三県まわりたい",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/eb/11/64eb11d7-5d70-c570-90dc-46c793b18bd7/mza_17578347742266741491.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "フード"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/7-%E4%B8%89%E6%AD%A9%E3%81%A7%E4%B8%89%E7%9C%8C%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%9F%E3%81%84/id6829594082?i=1000808205090"
+    }
+  ]
+}

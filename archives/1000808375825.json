@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "TBS RADIO",
+      "id": "1000808375825",
+      "name": "◆293【本編】忍の仕事",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e2/80/f2/e280f2fc-fa68-dceb-ec4d-be61da1ff1f8/mza_18178435469536415384.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/293-%E6%9C%AC%E7%B7%A8-%E5%BF%8D%E3%81%AE%E4%BB%95%E4%BA%8B/id1567028358?i=1000808375825"
+    }
+  ]
+}

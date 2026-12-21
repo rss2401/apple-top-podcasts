@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "Benjamin von Stuckrad-Barre, Podstars by OMR",
+      "id": "1000807947304",
+      "name": "Am Ende von Schönheit und Pflege links – mit Torsten Sträter (#12)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/00/39/4e00391d-d994-c3a1-8689-552881a7c525/mza_14786011361251668759.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/am-ende-von-sch%C3%B6nheit-und-pflege-links-mit-torsten/id6815126083?i=1000807947304"
+    }
+  ]
+}

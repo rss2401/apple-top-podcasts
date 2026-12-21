@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "NPR",
+      "id": "1000807717527",
+      "name": "Mike Schur on the economics of TV comedy",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/bf/66/b3bf662c-322f-a745-e605-25b3a5f2600b/mza_203070332920209383.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/mike-schur-on-the-economics-of-tv-comedy/id1320118593?i=1000807717527"
+    }
+  ]
+}

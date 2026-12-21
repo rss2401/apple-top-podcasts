@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "stand.fm",
+      "id": "1000808194699",
+      "name": "#17 2人の怪物",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/44/ea/9b44ea6a-ea32-0817-87ca-601ffc19b39a/mza_17830757235287145222.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/17-2%E4%BA%BA%E3%81%AE%E6%80%AA%E7%89%A9/id6799056636?i=1000808194699"
+    }
+  ]
+}

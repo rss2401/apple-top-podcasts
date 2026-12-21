@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 11,
+      "artistName": "France Télévisions",
+      "id": "1000808427063",
+      "name": "Epstein, Poutine : Trump hanté par ses fantômes - L'intégrale -",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/d2/d6/48d2d642-9f7c-3f5d-5346-41702f4cd55a/mza_10688187987261156799.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/epstein-poutine-trump-hant%C3%A9-par-ses-fant%C3%B4mes-lint%C3%A9grale/id1438726711?i=1000808427063"
+    }
+  ]
+}

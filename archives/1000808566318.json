@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "ラジオNIKKEI",
+      "id": "1000808566318",
+      "name": "12月21日（月）食品減税で浮くお金「貯蓄」25%、ENEOS パプアニューギニアでLNG開発",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d9/1c/7a/d91c7aae-d9ef-5c3a-b447-06c73d2e59a9/mza_17733967575770143662.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ビジネスニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8821%E6%97%A5-%E6%9C%88-%E9%A3%9F%E5%93%81%E6%B8%9B%E7%A8%8E%E3%81%A7%E6%B5%AE%E3%81%8F%E3%81%8A%E9%87%91-%E8%B2%AF%E8%93%84-25-eneos-%E3%83%91%E3%83%97%E3%82%A2%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AE%E3%83%8B%E3%82%A2%E3%81%A7lng%E9%96%8B%E7%99%BA/id1542073848?i=1000808566318"
+    }
+  ]
+}

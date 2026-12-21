@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "The Ringer",
+      "id": "1000808149132",
+      "name": "‘Avengers: Doomsday’ Instant Reactions! | The Midnight Boys",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/10/49/c7/1049c7d8-c5ec-d571-bd5b-00cf8775e507/mza_6389917686569273271.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV & Film",
+          "url": "https://itunes.apple.com/us/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/avengers-doomsday-instant-reactions-the-midnight-boys/id1558211702?i=1000808149132"
+    }
+  ]
+}

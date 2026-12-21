@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "浪里个浪",
+      "id": "1000808063714",
+      "name": "172. 我能用魔法打败油腻男，却无法忘掉6岁时继母轻蔑的白眼！",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/61/07/d461074f-637c-bd98-d52e-3c48aae90c72/mza_3394536620266535080.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "即兴表演"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/172-%E6%88%91%E8%83%BD%E7%94%A8%E9%AD%94%E6%B3%95%E6%89%93%E8%B4%A5%E6%B2%B9%E8%85%BB%E7%94%B7-%E5%8D%B4%E6%97%A0%E6%B3%95%E5%BF%98%E6%8E%896%E5%B2%81%E6%97%B6%E7%BB%A7%E6%AF%8D%E8%BD%BB%E8%94%91%E7%9A%84%E7%99%BD%E7%9C%BC/id1708845058?i=1000808063714"
+    }
+  ]
+}

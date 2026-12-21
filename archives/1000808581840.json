@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "36氪音频",
+      "id": "1000808581840",
+      "name": "8点1氪 12月21日｜中通快递暂停涉事网点国际业务",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/f0/1a/11/f01a11cb-659f-4cb4-bb52-75e28d00bd12/mza_1283289663695120004.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "商业新闻"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/8%E7%82%B91%E6%B0%AA-12%E6%9C%8821%E6%97%A5-%E4%B8%AD%E9%80%9A%E5%BF%AB%E9%80%92%E6%9A%82%E5%81%9C%E6%B6%89%E4%BA%8B%E7%BD%91%E7%82%B9%E5%9B%BD%E9%99%85%E4%B8%9A%E5%8A%A1/id1554431464?i=1000808581840"
+    }
+  ]
+}

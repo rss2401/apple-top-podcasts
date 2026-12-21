@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "France Télévisions",
+      "id": "1000808479442",
+      "name": "Élizabeth Martichoux - Manifestations, hausse des taxes: Un noël sous tension",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/2f/e9/122fe94a-1c6f-262b-077f-31fbf9c611b1/mza_18294946228056979058.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/%C3%A9lizabeth-martichoux-manifestations-hausse-des-taxes/id1438726711?i=1000808479442"
+    }
+  ]
+}

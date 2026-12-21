@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Chronicle",
+      "id": "1000808434249",
+      "name": "【ニュース小話 #245】中国への半導体密輸問題。ワシントンのパワーバランスが変わる契機に",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/42/d8/53/42d8530f-80cf-d19f-9d53-28831f1a76f5/mza_5890306885876087330.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%B0%8F%E8%A9%B1-245-%E4%B8%AD%E5%9B%BD%E3%81%B8%E3%81%AE%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%AF%86%E8%BC%B8%E5%95%8F%E9%A1%8C-%E3%83%AF%E3%82%B7%E3%83%B3%E3%83%88%E3%83%B3%E3%81%AE%E3%83%91%E3%83%AF%E3%83%BC%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E5%A5%91%E6%A9%9F%E3%81%AB/id1608666340?i=1000808434249"
+    }
+  ]
+}

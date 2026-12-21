@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 29,
+      "artistName": "Tichys Einblick",
+      "id": "1000808578189",
+      "name": "Weihnachts-Debakel & Job-Kahlschlag: Sparkassenchef warnt vor Verarmung - TE Wecker am 21.12.2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/33/5f/88335f29-4041-46b8-b988-9f5f3e5f10c2/mza_8443255180379098261.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/weihnachts-debakel-job-kahlschlag-sparkassenchef-warnt/id1473344115?i=1000808578189"
+    }
+  ]
+}

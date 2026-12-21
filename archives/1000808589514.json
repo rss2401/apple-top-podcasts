@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "Initial Studio",
+      "id": "1000808589514",
+      "name": "[REDIFFUSION] Une enquête dans la peau - De père en fils (1/2)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/7e/d2/0c7ed201-e233-0f2f-3c72-a44758adb3e5/mza_548739923860941570.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediffusion-une-enqu%C3%AAte-dans-la-peau-de-p%C3%A8re-en-fils-1-2/id1571491157?i=1000808589514"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "根号乙，Gold_金龙鱼",
+      "id": "1000807856155",
+      "name": "143.以恶为勋章：韩国至尊派连环杀人案",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/93/b4/84/93b484d8-12a5-c8bf-8c59-0b9a66ebf036/mza_6931191804202650639.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/143-%E4%BB%A5%E6%81%B6%E4%B8%BA%E5%8B%8B%E7%AB%A0-%E9%9F%A9%E5%9B%BD%E8%87%B3%E5%B0%8A%E6%B4%BE%E8%BF%9E%E7%8E%AF%E6%9D%80%E4%BA%BA%E6%A1%88/id1697309319?i=1000807856155"
+    }
+  ]
+}

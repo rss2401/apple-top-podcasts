@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "新羅慎二・菅原あゆみ（ネロリハーブ）",
+      "id": "1000808570555",
+      "name": "植物最高Radio #137『自分の体を知る、40代からの健康習慣』",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d7/43/13/d7431313-74f0-2df3-aecb-aa65250b8784/mza_16389913638731027293.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "医学"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%A4%8D%E7%89%A9%E6%9C%80%E9%AB%98radio-137-%E8%87%AA%E5%88%86%E3%81%AE%E4%BD%93%E3%82%92%E7%9F%A5%E3%82%8B-40%E4%BB%A3%E3%81%8B%E3%82%89%E3%81%AE%E5%81%A5%E5%BA%B7%E7%BF%92%E6%85%A3/id1744241590?i=1000808570555"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "Hugo Décrypte",
+      "id": "1000808539979",
+      "name": "J'ai essayé d'interviewer The Rock et Kevin Hart (VF)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0d/5b/d6/0d5bd6f7-62fd-d820-2396-cb343ba337a7/mza_14927769399189588224.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/jai-essay%C3%A9-dinterviewer-the-rock-et-kevin-hart-vf/id1552365367?i=1000808539979"
+    }
+  ]
+}

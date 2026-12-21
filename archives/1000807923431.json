@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "商业就是这样",
+      "id": "1000807923431",
+      "name": "Vol.286 退市的N种姿势",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/00/a1/8100a107-d5d0-025b-0467-ab14e5e84463/mza_8338424597865304845.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投资"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-286-%E9%80%80%E5%B8%82%E7%9A%84n%E7%A7%8D%E5%A7%BF%E5%8A%BF/id1552904790?i=1000807923431"
+    }
+  ]
+}

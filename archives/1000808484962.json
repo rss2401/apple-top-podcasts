@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "The Guardian",
+      "id": "1000808484962",
+      "name": "Ghana’s never-ending debt trap: the legacy of transatlantic slavery?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/fa/7c/b0fa7c9b-83d4-dab3-55c2-33c0ca4d84b8/mza_7536878053133017742.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/ghanas-never-ending-debt-trap-the-legacy/id1440133626?i=1000808484962"
+    }
+  ]
+}

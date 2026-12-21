@@ -152,21 +152,21 @@
       "country": "us",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 69,
+      "rank": 47,
       "artistName": "Sony Music Entertainment",
       "id": "1578324041",
-      "name": "The Binge: Free Shelley Jensen",
+      "name": "The Binge Crimes | Bad Faith: Fatal Betrayal",
       "kind": "podcasts",
       "contentAdvisoryRating": "Explict",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7c/e4/f5/7ce4f5ec-5a52-3d6e-d357-6a168c150c62/mza_16354447142909432777.jpeg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/26/ea/6c26eaa7-beef-f4bc-d7af-3cdab6d069f0/mza_15002969666816686567.png/100x100bb.png",
       "genres": [
         {
-          "genreId": "1324",
-          "name": "Society & Culture",
-          "url": "https://itunes.apple.com/us/genre/id1324"
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
         }
       ],
-      "url": "https://podcasts.apple.com/us/podcast/the-binge-free-shelley-jensen/id1578324041"
+      "url": "https://podcasts.apple.com/us/podcast/the-binge-crimes-bad-faith-fatal-betrayal/id1578324041"
     }
   ]
 }

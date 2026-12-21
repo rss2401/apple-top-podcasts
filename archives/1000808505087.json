@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "北欧、暮らしの道具店",
+      "id": "1000808505087",
+      "name": "ほっこりも珍事件も。　今年を振り返るロングバージョンをお届け！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/fd/df/d2fddf94-f283-e1f6-14a0-f2933516a845/mza_12044473839532556387.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%BB%E3%81%A3%E3%81%93%E3%82%8A%E3%82%82%E7%8F%8D%E4%BA%8B%E4%BB%B6%E3%82%82-%E4%BB%8A%E5%B9%B4%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B%E3%83%AD%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91/id1388742995?i=1000808505087"
+    }
+  ]
+}

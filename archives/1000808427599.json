@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 71,
+      "artistName": "TBS RADIO",
+      "id": "1000808427599",
+      "name": "深夜#351 本編「情熱大陸の密着」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-351-%E6%9C%AC%E7%B7%A8-%E6%83%85%E7%86%B1%E5%A4%A7%E9%99%B8%E3%81%AE%E5%AF%86%E7%9D%80/id1646957712?i=1000808427599"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "Paul Ronzheimer",
+      "id": "1000808464185",
+      "name": "Greift Putin uns früher an als gedacht? Mit Sönke Neitzel",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0b/86/25/0b8625be-84a6-0878-deeb-6fc190c1835e/mza_12834582997342875290.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/greift-putin-uns-fr%C3%BCher-an-als-gedacht-mit-s%C3%B6nke-neitzel/id1700432142?i=1000808464185"
+    }
+  ]
+}

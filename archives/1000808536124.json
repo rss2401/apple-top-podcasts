@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Tim Vollert & Maximilian Bensinger",
+      "id": "1000808536124",
+      "name": "Könnten wir auf der Venus leben?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b6/78/fa/b678fa11-2141-3c5b-f0dd-0274a799e172/mza_6727536117811135568.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/k%C3%B6nnten-wir-auf-der-venus-leben/id1721330197?i=1000808536124"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "Lex Fridman",
+      "id": "1000808571920",
+      "name": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technology",
+          "url": "https://itunes.apple.com/gb/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "Lex Fridman",
+      "id": "1000808571920",
+      "name": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technology",
+          "url": "https://itunes.apple.com/us/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920"
+    }
+  ]
+}

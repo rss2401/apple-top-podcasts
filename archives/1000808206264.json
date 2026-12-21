@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "Ramsey Network",
+      "id": "1000808206264",
+      "name": "The Annual Giving Show: Sharing Stories of Radical Generosity",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/04/ef/72/04ef72eb-2b76-f68c-d7b1-fb30a83fd0b8/mza_82144129399121594.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-annual-giving-show-sharing-stories-of/id77001367?i=1000808206264"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "Nizar und Shayan",
+      "id": "1000808536563",
+      "name": "So krank ist die Hetze im Netz wirklich! | Tim Mälzer",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b2/51/99/b2519937-0d49-b301-41fd-5cd9ef4195c9/mza_3238550452973006862.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/so-krank-ist-die-hetze-im-netz-wirklich-tim-m%C3%A4lzer/id1469653179?i=1000808536563"
+    }
+  ]
+}

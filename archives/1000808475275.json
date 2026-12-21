@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "Burkhard Hupe",
+      "id": "1000808475275",
+      "name": "Ballinstadt: Die letzte Station vor der Neuen Welt",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/67/92/a66792c0-eecc-85fc-479a-1ea3ec64d950/mza_7220169195134603624.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/ballinstadt-die-letzte-station-vor-der-neuen-welt/id206817194?i=1000808475275"
+    }
+  ]
+}

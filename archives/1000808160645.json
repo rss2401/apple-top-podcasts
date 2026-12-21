@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 71,
+      "artistName": "barba radio, Barbara Schöneberger",
+      "id": "1000808160645",
+      "name": "Jan Sosniok",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/6f/8f/336f8fb5-9aea-a4e9-f2eb-100d3d774616/mza_5734641194971151750.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/jan-sosniok/id1481054140?i=1000808160645"
+    }
+  ]
+}

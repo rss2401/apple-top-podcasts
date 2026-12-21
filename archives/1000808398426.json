@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 31,
+      "artistName": "France Télévisions",
+      "id": "1000808398426",
+      "name": "[Rediffusion] \"C'est à Noël que la vérité a éclaté !\" - L'intégrale -",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/97/c5/e4/97c5e4b3-5c67-5ac3-011c-59225bf1503e/mza_14105012406143936302.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediffusion-cest-%C3%A0-no%C3%ABl-que-la-v%C3%A9rit%C3%A9-a-%C3%A9clat%C3%A9-lint%C3%A9grale/id1561370616?i=1000808398426"
+    }
+  ]
+}

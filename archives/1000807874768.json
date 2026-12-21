@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "Ben Berndt",
+      "id": "1000807874768",
+      "name": "#364 - Unsichtbare Mächte wollen den Krieg - niemand weiß wer",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d3/9c/1e/d39c1e5f-63e2-aaee-c8eb-3640d1546f95/mza_4982678091695804334.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Selbstverwirklichung"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/364-unsichtbare-m%C3%A4chte-wollen-den-krieg-niemand-wei%C3%9F-wer/id1623077169?i=1000807874768"
+    }
+  ]
+}

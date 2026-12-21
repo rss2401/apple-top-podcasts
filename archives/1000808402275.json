@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "看理想新媒体部",
+      "id": "1000808402275",
+      "name": "Vol.247 年终消费盘点！我的钱是如何被大风刮走的？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/12/01/d5/1201d5a0-5f11-0418-ed6a-eed80112d34a/mza_1890058868784318750.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-247-%E5%B9%B4%E7%BB%88%E6%B6%88%E8%B4%B9%E7%9B%98%E7%82%B9-%E6%88%91%E7%9A%84%E9%92%B1%E6%98%AF%E5%A6%82%E4%BD%95%E8%A2%AB%E5%A4%A7%E9%A3%8E%E5%88%AE%E8%B5%B0%E7%9A%84/id1494093522?i=1000808402275"
+    }
+  ]
+}

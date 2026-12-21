@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "Micky Beisenherz & Studio Bummens",
+      "id": "1000808470496",
+      "name": "Heimspiel: Morgens, 7:00 Uhr, in Deutschland (mit Eva-Maria Lemke)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/4b/c3/4a4bc398-cd73-2372-6124-9e56f4029904/mza_12985462848465186217.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/heimspiel-morgens-7-00-uhr-in-deutschland-mit-eva-maria/id1505993848?i=1000808470496"
+    }
+  ]
+}

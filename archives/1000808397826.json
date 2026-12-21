@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "Philippe Collin",
+      "id": "1000808397826",
+      "name": "Les Résistantes    9/10 : Sur un champ de ruines",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/29/d5/2e/29d52ec7-3135-9f5b-58ec-a4463abbb062/mza_5946273309768415457.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/les-r%C3%A9sistantes-9-10-sur-un-champ-de-ruines/id1688993204?i=1000808397826"
+    }
+  ]
+}

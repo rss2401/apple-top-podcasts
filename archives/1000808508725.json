@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "François-Régis Gaudry",
+      "id": "1000808508725",
+      "name": "Réveillons le réveillon",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/20/aa/51/20aa518e-4c2e-24fc-acd8-3e9ae646f2fe/mza_3343729014971899806.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Gastronomie"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/r%C3%A9veillons-le-r%C3%A9veillon/id382262093?i=1000808508725"
+    }
+  ]
+}

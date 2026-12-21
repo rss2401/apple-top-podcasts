@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 27,
+      "artistName": "Bastian Bielendorfer und Reinhard Remfort",
+      "id": "1000808447091",
+      "name": "AAA411 - \"Geklontes Geständnis\"",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2c/8e/f3/2c8ef31a-5740-a7d7-47bc-5a239a0c7d44/mza_9769801255838452120.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Stand-Up-Comedy"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/aaa411-geklontes-gest%C3%A4ndnis/id1425596102?i=1000808447091"
+    }
+  ]
+}

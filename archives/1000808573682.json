@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "商业就是这样",
+      "id": "1000808573682",
+      "name": "商业小样55 | A股为什么有午休？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/00/a1/8100a107-d5d0-025b-0467-ab14e5e84463/mza_8338424597865304845.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投资"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%95%86%E4%B8%9A%E5%B0%8F%E6%A0%B755-a%E8%82%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E5%8D%88%E4%BC%91/id1552904790?i=1000808573682"
+    }
+  ]
+}

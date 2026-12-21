@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 36,
+      "artistName": "Mitteldeutscher Rundfunk",
+      "id": "1000808361202",
+      "name": "Der Anschlag von Magdeburg: Ermittlungen, Fehler, Folgen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/bd/6e/7fbd6eef-43a5-2417-8015-dfafa37ca2d2/mza_10866590422284874767.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/der-anschlag-von-magdeburg-ermittlungen-fehler-folgen/id1472201014?i=1000808361202"
+    }
+  ]
+}

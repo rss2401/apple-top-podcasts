@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "英语口语家森Jason",
+      "id": "1000808571201",
+      "name": "(5458期)汽车颜色重要吗Do you think car colors are important",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/1b/68/811b68d8-7b43-5508-67ff-93baa7c66fb4/mza_11679124413381731618.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "语言学习"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/5458%E6%9C%9F-%E6%B1%BD%E8%BD%A6%E9%A2%9C%E8%89%B2%E9%87%8D%E8%A6%81%E5%90%97do-you-think-car-colors-are-important/id1463141074?i=1000808571201"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "BBC World Service",
+      "id": "1000808556871",
+      "name": "The Global Story: Why the US is betting on a controversial cancer test",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d1/f0/8a/d1f08a6e-5225-fab6-f129-496de0216489/mza_16101935992699629300.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-global-story-why-the-us-is-betting-on/id135067274?i=1000808556871"
+    },
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "BBC World Service",
+      "id": "1000808556871",
+      "name": "The Global Story: Why the US is betting on a controversial cancer test",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d1/f0/8a/d1f08a6e-5225-fab6-f129-496de0216489/mza_16101935992699629300.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/the-global-story-why-the-us-is-betting-on/id135067274?i=1000808556871"
+    }
+  ]
+}

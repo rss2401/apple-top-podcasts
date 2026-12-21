@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Florian Freistetter",
+      "id": "1000808167723",
+      "name": "Sternengeschichten Folge 734: Patroclus und die Entstehung des Sonnensystems",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/c0/4b/fbc04b9f-850e-3982-2031-e4ee51942bc7/mza_3760723331069746174.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/sternengeschichten-folge-734-patroclus-und-die-entstehung/id583344780?i=1000808167723"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "涨乐全球通",
+      "id": "1000808584288",
+      "name": "美光化身印钞机 却是存储最后一舞？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/1a/0a/391a0a66-9afa-9179-8db1-1a4ae518b8b4/mza_4439337499766010325.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "商务",
+          "url": "https://itunes.apple.com/cn/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E7%BE%8E%E5%85%89%E5%8C%96%E8%BA%AB%E5%8D%B0%E9%92%9E%E6%9C%BA-%E5%8D%B4%E6%98%AF%E5%AD%98%E5%82%A8%E6%9C%80%E5%90%8E%E4%B8%80%E8%88%9E/id1581562566?i=1000808584288"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "COTEN inc.",
+      "id": "1000808562938",
+      "name": "【特別編】タブーから成長産業へ！軍事を変える防衛テックの現在【COTEN RADIO ピーター・ティール編9】",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d1/87/24/d18724d9-b127-6ce7-7509-5470452cd39d/mza_12852102549981234033.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E7%B7%A8-%E3%82%BF%E3%83%96%E3%83%BC%E3%81%8B%E3%82%89%E6%88%90%E9%95%B7%E7%94%A3%E6%A5%AD%E3%81%B8-%E8%BB%8D%E4%BA%8B%E3%82%92%E5%A4%89%E3%81%88%E3%82%8B%E9%98%B2%E8%A1%9B%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E7%8F%BE%E5%9C%A8-coten-radio-%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB%E7%B7%A89/id1450522865?i=1000808562938"
+    }
+  ]
+}

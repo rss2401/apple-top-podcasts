@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "鬼鬼祟祟的树",
+      "id": "1000807871555",
+      "name": "388-2026年美国政治呈现出什么总体大趋势？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/63/6a/b7636ad3-adb7-0d2e-5521-f37864be12c9/mza_7719655896981493939.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/388-2026%E5%B9%B4%E7%BE%8E%E5%9B%BD%E6%94%BF%E6%B2%BB%E5%91%88%E7%8E%B0%E5%87%BA%E4%BB%80%E4%B9%88%E6%80%BB%E4%BD%93%E5%A4%A7%E8%B6%8B%E5%8A%BF/id1711052890?i=1000807871555"
+    }
+  ]
+}

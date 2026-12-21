@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 41,
+      "artistName": "Radio Nova",
+      "id": "1000808555094",
+      "name": "Marine 2027 ! - La chronique de Pierre-Emmanuel Barré",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/16/97/01169724-2f52-a187-bd2c-c8be23ce8468/mza_10144202790004453487.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/marine-2027-la-chronique-de-pierre-emmanuel-barr%C3%A9/id1766755265?i=1000808555094"
+    }
+  ]
+}

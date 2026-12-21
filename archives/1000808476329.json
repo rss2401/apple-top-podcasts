@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 67,
+      "artistName": "Dr. Daniel Stelter",
+      "id": "1000808476329",
+      "name": "Was für ein Jahr 2026 (1)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/be/4e/0ebe4eb4-8ebf-2f4a-472f-855d744ea269/mza_12499257529301059193.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/was-f%C3%BCr-ein-jahr-2026-1/id1561142763?i=1000808476329"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 31,
+      "artistName": "Jacqueline Belle, Dr. Alexander Stevens",
+      "id": "1000808120073",
+      "name": "#62 Macht GTA dich zum Mörder?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/49/db/cc/49dbccb5-98d9-ecf1-73df-b5d8ad9cee28/mza_9084137680715302873.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/62-macht-gta-dich-zum-m%C3%B6rder/id1837481313?i=1000808120073"
+    }
+  ]
+}

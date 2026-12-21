@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "Hank Smith & John Bytheway",
+      "id": "1000807850935",
+      "name": "Christmas • Lisa Valentine Clark • Dec 21–27 • Come, Follow Me 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/df/06/bfdf060c-658c-0e73-1867-2d539548c53b/mza_17086918246626404581.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Christianity"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/christmas-lisa-valentine-clark-dec-21-27-come-follow-me-2026/id1545433056?i=1000807850935"
+    }
+  ]
+}

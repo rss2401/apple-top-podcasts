@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "张春酷酷酷",
+      "id": "1000807611479",
+      "name": "051｜我见到了“鬼”",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/30/6a/3c/306a3ca7-3748-4a35-4685-9af289b305ea/mza_10541695701742959527.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/051-%E6%88%91%E8%A7%81%E5%88%B0%E4%BA%86-%E9%AC%BC/id1652672960?i=1000807611479"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "JAPAN FM NETWORK",
+      "id": "1000808498640",
+      "name": "#21 「好きになったら付き合えない♡」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/30/53/13305377-8b28-8a11-6f8b-5487c3eab121/mza_5574247707559824397.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/21-%E5%A5%BD%E3%81%8D%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E4%BB%98%E3%81%8D%E5%90%88%E3%81%88%E3%81%AA%E3%81%84/id6795033465?i=1000808498640"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 40,
+      "artistName": "霓达播台NidaMedia",
+      "id": "1000808135516",
+      "name": "165-2. 番外|我怎么看这个案子里的那些八卦消息？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/31/20/de/3120de83-d957-83de-8224-092c98de7189/mza_18215723817537101746.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/165-2-%E7%95%AA%E5%A4%96-%E6%88%91%E6%80%8E%E4%B9%88%E7%9C%8B%E8%BF%99%E4%B8%AA%E6%A1%88%E5%AD%90%E9%87%8C%E7%9A%84%E9%82%A3%E4%BA%9B%E5%85%AB%E5%8D%A6%E6%B6%88%E6%81%AF/id1668626930?i=1000808135516"
+    }
+  ]
+}
