@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "HBO Max",
+      "id": "1000809361963",
+      "name": "Ep.1: “The Boy Who Lived” with Mark Mylod, Francesca Gardiner, Bel Powley and Daniel Rigby",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/dc/80/c8dc80ec-3a46-b491-20e8-6e5b600dee9c/mza_2062232799642552673.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV & Film",
+          "url": "https://itunes.apple.com/us/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep-1-the-boy-who-lived-with-mark-mylod-francesca/id1896297259?i=1000809361963"
+    }
+  ]
+}

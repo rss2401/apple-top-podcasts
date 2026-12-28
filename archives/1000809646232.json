@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "Radio Nova",
+      "id": "1000809646232",
+      "name": "L'intégrale : \"La dernière\" du 27 décembre 2026 - Best Of",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/99/5e/e7995e9a-f5cd-6567-c251-1b3985cc9268/mza_15441724373087491709.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-la-derni%C3%A8re-du-27-d%C3%A9cembre-2026-best-of/id1766744611?i=1000809646232"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000809690698",
+      "name": "Jean Bastouill : à la mémoire de ma fille",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/70/45/37/704537ee-37ac-e746-00bc-e87e18cc228d/mza_14709995232170393121.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/jean-bastouill-%C3%A0-la-m%C3%A9moire-de-ma-fille/id1593842944?i=1000809690698"
+    }
+  ]
+}

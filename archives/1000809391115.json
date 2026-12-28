@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000809391115",
+      "name": "L'INTÉGRALE - Jim Morisson : dernière nuit à Paris",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ae/71/57/ae71571e-dee3-5ba2-8a9d-9f6eaeb74c88/mza_12658058633560860500.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-jim-morisson-derni%C3%A8re-nuit-%C3%A0-paris/id389542173?i=1000809391115"
+    }
+  ]
+}

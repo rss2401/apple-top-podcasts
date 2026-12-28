@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Bababam",
+      "id": "1000809334708",
+      "name": "L’affaire Joël Lévêque, les quatre épouses disparues",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bf/75/58/bf75586b-6049-5dc8-1968-ce7ac023e382/mza_10615099622093292370.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-jo%C3%ABl-l%C3%A9v%C3%AAque-les-quatre-%C3%A9pouses-disparues/id1546899313?i=1000809334708"
+    }
+  ]
+}

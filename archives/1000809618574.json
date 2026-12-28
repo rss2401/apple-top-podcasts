@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "ゆとたわ",
+      "id": "1000809618574",
+      "name": "S4第117回「2026総括ベストバイ」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/82/4a/d5/824ad539-2599-c5dd-e530-87f58ed06bee/mza_15138748943199808018.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ドキュメンタリー"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/s4%E7%AC%AC117%E5%9B%9E-2026%E7%B7%8F%E6%8B%AC%E3%83%99%E3%82%B9%E3%83%88%E3%83%90%E3%82%A4/id1329291626?i=1000809618574"
+    }
+  ]
+}

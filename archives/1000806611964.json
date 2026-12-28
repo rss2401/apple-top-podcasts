@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000806611964",
+      "name": "The Hammersmith Ghost",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b9/95/32/b9953273-6130-5e73-5ecf-98b4328f94b1/mza_2923743697198343287.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-hammersmith-ghost/id809264944?i=1000806611964"
+    }
+  ]
+}

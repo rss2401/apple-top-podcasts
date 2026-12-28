@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 40,
+      "artistName": "漫喜利工作室",
+      "id": "1000809321076",
+      "name": "vol:172 昨夜平安夜，没有人被爱！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e0/b0/00/e0b000a3-a4ee-2646-f60b-7518dc8dc1df/mza_9004982321386390096.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-172-%E6%98%A8%E5%A4%9C%E5%B9%B3%E5%AE%89%E5%A4%9C-%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%A2%AB%E7%88%B1/id1708188846?i=1000809321076"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "声动活泼",
+      "id": "1000809307168",
+      "name": "咖啡豆｜国内家具消费市场趋冷，为何这个品牌还能加速开店？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/3b/f3/243bf3c5-a10a-325f-ba6f-cdbdccb6aaf2/mza_17189101248563895832.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "创业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%92%96%E5%95%A1%E8%B1%86-%E5%9B%BD%E5%86%85%E5%AE%B6%E5%85%B7%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E8%B6%8B%E5%86%B7-%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B8%AA%E5%93%81%E7%89%8C%E8%BF%98%E8%83%BD%E5%8A%A0%E9%80%9F%E5%BC%80%E5%BA%97/id1573189055?i=1000809307168"
+    }
+  ]
+}

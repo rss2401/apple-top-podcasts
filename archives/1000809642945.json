@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Kevin Sheehan, Blue Wire",
+      "id": "1000809642945",
+      "name": "Still Kicking After 17-10 Win Over Vikings",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/7c/2e/4c7c2e6f-04e0-0379-c7ea-bb7d9b60abc7/mza_6608765637697471956.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/still-kicking-after-17-10-win-over-vikings/id1435515037?i=1000809642945"
+    }
+  ]
+}

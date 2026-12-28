@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Europe 1",
+      "id": "1000809457459",
+      "name": "TOP 5 : 2ème place - Bérenger Brouns, le charcutier du marché St- Martin",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/18/d0/3418d0c3-d72a-5f5d-bb04-97f16117dd77/mza_13494382602894442663.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/top-5-2%C3%A8me-place-b%C3%A9renger-brouns-le-charcutier-du-march%C3%A9/id1146402624?i=1000809457459"
+    }
+  ]
+}

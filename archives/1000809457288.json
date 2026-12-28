@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "Europe 1",
+      "id": "1000809457288",
+      "name": "TOP 5 : 4ème place -  Lionel Cardon, la traque",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/89/b7/5c/89b75c02-9fcf-15c8-dcfb-36f891fe87a3/mza_3676284290977276622.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/top-5-4%C3%A8me-place-lionel-cardon-la-traque/id1146402624?i=1000809457288"
+    }
+  ]
+}

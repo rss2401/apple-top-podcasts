@@ -46,7 +46,7 @@
       "country": "cn",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 73,
+      "rank": 58,
       "artistName": "半条鱼儿",
       "id": "1871106970",
       "name": "毛选",
@@ -57,6 +57,11 @@
           "genreId": "1304",
           "name": "教育",
           "url": "https://itunes.apple.com/cn/genre/id1304"
+        },
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
         }
       ],
       "url": "https://podcasts.apple.com/cn/podcast/%E6%AF%9B%E9%80%89/id1871106970"

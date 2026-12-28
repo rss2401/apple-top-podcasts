@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "Jun Senesac | Hapa英会話",
+      "id": "1000809662711",
+      "name": "What a Tough Year Taught Me｜人生で最も大変だった年が教えてくれたこと【全編英語】（#671）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/8b/27/9b8b27ef-2e08-5c7a-66eb-3a50a57b302d/mza_15480281442584885799.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "言語学習"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/what-a-tough-year-taught-me-%E4%BA%BA%E7%94%9F%E3%81%A7%E6%9C%80%E3%82%82%E5%A4%A7%E5%A4%89%E3%81%A0%E3%81%A3%E3%81%9F%E5%B9%B4%E3%81%8C%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%9F%E3%81%93%E3%81%A8-%E5%85%A8%E7%B7%A8%E8%8B%B1%E8%AA%9E-671/id814040014?i=1000809662711"
+    }
+  ]
+}

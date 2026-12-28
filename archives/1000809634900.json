@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Anne Girard Esposito",
+      "id": "1000809634900",
+      "name": "Ella Fitzgerald (1917–1996), chanteuse étoile",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b5/6b/2a/b56b2a52-b0b0-b045-5d29-21c852f60921/mza_3553187958889083766.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Livres"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/ella-fitzgerald-1917-1996-chanteuse-%C3%A9toile/id391294609?i=1000809634900"
+    }
+  ]
+}

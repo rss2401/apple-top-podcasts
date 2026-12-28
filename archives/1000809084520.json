@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "TBS RADIO",
+      "id": "1000809084520",
+      "name": "#505【アフタートーク】Ｍ－１煽りＶのニシムー",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/8c/2a/1d8c2ab2-d5f7-0056-491a-47a60cdc2725/mza_4529205469626092349.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/505-%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF-%EF%BD%8D-%EF%BC%91%E7%85%BD%E3%82%8A%EF%BD%96%E3%81%AE%E3%83%8B%E3%82%B7%E3%83%A0%E3%83%BC/id1651795950?i=1000809084520"
+    }
+  ]
+}

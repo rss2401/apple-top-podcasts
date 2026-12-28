@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "WNYC Studios",
+      "id": "1000809315070",
+      "name": "A Mother's Face",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/82/f4/ca/82f4cad1-253f-8e6d-1466-34144fac34fb/mza_7654598638697713954.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Natural Sciences"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/a-mothers-face/id152249110?i=1000809315070"
+    }
+  ]
+}

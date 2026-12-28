@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "元証券マン　しんさん",
+      "id": "1000809601545",
+      "name": "1万円札が消えた？紙幣70年ぶり減少、タンス預金に異変？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/37/78/eb377824-6a35-1c00-85ba-f55f73a8ce8f/mza_16563277299036622063.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投資"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/1%E4%B8%87%E5%86%86%E6%9C%AD%E3%81%8C%E6%B6%88%E3%81%88%E3%81%9F-%E7%B4%99%E5%B9%A370%E5%B9%B4%E3%81%B6%E3%82%8A%E6%B8%9B%E5%B0%91-%E3%82%BF%E3%83%B3%E3%82%B9%E9%A0%90%E9%87%91%E3%81%AB%E7%95%B0%E5%A4%89/id1775130625?i=1000809601545"
+    }
+  ]
+}

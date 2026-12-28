@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "さむいぼ太郎",
+      "id": "1000809666530",
+      "name": "さむデミー賞 前編、2026年上半期に観てよかった映画ベスト3＆注目作29本まとめ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1e/d0/76/1ed07682-c653-136f-468b-ee7d245d0706/mza_6989750996801893394.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "事件／犯罪",
+          "url": "https://itunes.apple.com/jp/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%95%E3%82%80%E3%83%87%E3%83%9F%E3%83%BC%E8%B3%9E-%E5%89%8D%E7%B7%A8-2026%E5%B9%B4%E4%B8%8A%E5%8D%8A%E6%9C%9F%E3%81%AB%E8%A6%B3%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F%E6%98%A0%E7%94%BB%E3%83%99%E3%82%B9%E3%83%883-%E6%B3%A8%E7%9B%AE%E4%BD%9C29%E6%9C%AC%E3%81%BE%E3%81%A8%E3%82%81/id1557035427?i=1000809666530"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Philippe Lefébure",
+      "id": "1000809467946",
+      "name": "Mes frères schizophrènes",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/8f/54/3a8f540f-c6cf-a38f-04e2-2c369833c025/mza_2269458107587452479.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/mes-fr%C3%A8res-schizophr%C3%A8nes/id136642067?i=1000809467946"
+    }
+  ]
+}

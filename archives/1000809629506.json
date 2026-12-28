@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "SKOR North",
+      "id": "1000809629506",
+      "name": "Minnesota Vikings HOTTEST TAKES after loss to Washington Commanders",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d6/24/f5/d624f57e-03a1-ccf0-c5e7-5cc368a3b1d1/mza_7239751455415046094.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/minnesota-vikings-hottest-takes-after-loss-to-washington/id923544550?i=1000809629506"
+    }
+  ]
+}

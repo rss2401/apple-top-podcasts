@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Anne Ghesquière",
+      "id": "1000809445612",
+      "name": "10 questions puissantes pour faire son bilan de l’année, avec Alexandre Dana",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f6/d8/bf/f6d8bf66-371c-9b57-1df0-9f623c8a9ce0/mza_17839531182659973749.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "Forme et santé",
+          "url": "https://itunes.apple.com/fr/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/10-questions-puissantes-pour-faire-son-bilan-de/id1448632119?i=1000809445612"
+    }
+  ]
+}

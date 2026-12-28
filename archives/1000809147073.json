@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "声动活泼",
+      "id": "1000809147073",
+      "name": "小红书计划上线众筹功能，耐克考虑与当家球星解约",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/3a/4e/f53a4e30-2f98-9762-eea3-b0ff27728a9d/mza_17649315178800746303.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "创业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%B0%8F%E7%BA%A2%E4%B9%A6%E8%AE%A1%E5%88%92%E4%B8%8A%E7%BA%BF%E4%BC%97%E7%AD%B9%E5%8A%9F%E8%83%BD-%E8%80%90%E5%85%8B%E8%80%83%E8%99%91%E4%B8%8E%E5%BD%93%E5%AE%B6%E7%90%83%E6%98%9F%E8%A7%A3%E7%BA%A6/id1573189055?i=1000809147073"
+    }
+  ]
+}

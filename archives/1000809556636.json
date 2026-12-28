@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "Jacques Pradel",
+      "id": "1000809556636",
+      "name": "Andreï Tchikatilo, le monstre de Rostov",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7b/19/51/7b195102-15b3-44b1-4fca-9fbcc7a13497/mza_8428214041884904228.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/andre%C3%AF-tchikatilo-le-monstre-de-rostov/id1616146073?i=1000809556636"
+    }
+  ]
+}

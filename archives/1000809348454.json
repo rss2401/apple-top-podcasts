@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "Alexandre Jubelin / Binge Audio",
+      "id": "1000809348454",
+      "name": "La grande draft de la lose militaire [Le Fil de l'épée #66]",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a9/72/ae/a972aeb1-b884-ebf7-12bb-fca218a69db0/mza_14910726077549746322.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité : analyses"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-grande-draft-de-la-lose-militaire-le-fil-de-l%C3%A9p%C3%A9e-66/id1449461859?i=1000809348454"
+    }
+  ]
+}

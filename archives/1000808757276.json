@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "文化有限",
+      "id": "1000808757276",
+      "name": "Vol.366 冬日特辑：幸好还有这些东西可以喜欢",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/9d/72/809d724d-e1f2-bb68-3da7-cfb4f821ddf9/mza_869025148758774393.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "图书"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-366-%E5%86%AC%E6%97%A5%E7%89%B9%E8%BE%91-%E5%B9%B8%E5%A5%BD%E8%BF%98%E6%9C%89%E8%BF%99%E4%BA%9B%E4%B8%9C%E8%A5%BF%E5%8F%AF%E4%BB%A5%E5%96%9C%E6%AC%A2/id1482731836?i=1000808757276"
+    }
+  ]
+}

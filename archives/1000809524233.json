@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "TBS RADIO",
+      "id": "1000809524233",
+      "name": "深夜#352 本編「滑川とM-1」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-352-%E6%9C%AC%E7%B7%A8-%E6%BB%91%E5%B7%9D%E3%81%A8m-1/id1646957712?i=1000809524233"
+    }
+  ]
+}

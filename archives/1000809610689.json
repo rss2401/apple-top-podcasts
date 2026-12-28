@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "Faustine Bollaert",
+      "id": "1000809610689",
+      "name": "Jean-Michel : il a réussi à se libérer d'une thérapie de conversion",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f6/7c/a2/f67ca22f-c13e-33e2-834a-f16edf710daa/mza_14484744472001972814.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/jean-michel-il-a-r%C3%A9ussi-%C3%A0-se-lib%C3%A9rer-dune/id459464113?i=1000809610689"
+    }
+  ]
+}

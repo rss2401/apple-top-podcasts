@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 41,
+      "artistName": "看理想新媒体部",
+      "id": "1000809504952",
+      "name": "Vol.248 给2027：天宽地阔，没有多少必须要做的事",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/12/01/d5/1201d5a0-5f11-0418-ed6a-eed80112d34a/mza_1890058868784318750.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-248-%E7%BB%992027-%E5%A4%A9%E5%AE%BD%E5%9C%B0%E9%98%94-%E6%B2%A1%E6%9C%89%E5%A4%9A%E5%B0%91%E5%BF%85%E9%A1%BB%E8%A6%81%E5%81%9A%E7%9A%84%E4%BA%8B/id1494093522?i=1000809504952"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "Keep It Light Media",
+      "id": "1000809569597",
+      "name": "S6 EP16: Lloyd Griffith",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/f9/22/9bf92221-0353-c326-095b-0fe93b5c8332/mza_336989946515394824.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/gb/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/s6-ep16-lloyd-griffith/id1765600990?i=1000809569597"
+    }
+  ]
+}

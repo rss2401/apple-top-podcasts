@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "ゆるコンピュータ科学ラジオ",
+      "id": "1000809560436",
+      "name": "PHPの脆弱性って、結局なんだったの？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/70/22/c6702206-8355-b6d2-2d67-2ab38f13f4bb/mza_7133077595795094349.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "テクノロジー",
+          "url": "https://itunes.apple.com/jp/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/php%E3%81%AE%E8%84%86%E5%BC%B1%E6%80%A7%E3%81%A3%E3%81%A6-%E7%B5%90%E5%B1%80%E3%81%AA%E3%82%93%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE/id1604353315?i=1000809560436"
+    }
+  ]
+}

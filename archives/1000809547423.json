@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "ラジオNIKKEI",
+      "id": "1000809547423",
+      "name": "12月27日（日） NATO 日本に防衛装備調達の新条約提案、ドンキからポイント4500万円不正取得か",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/f3/2d/6cf32dbf-7c87-f936-792b-5ccfac343864/mza_12698989723712464214.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8827%E6%97%A5-%E6%97%A5-nato-%E6%97%A5%E6%9C%AC%E3%81%AB%E9%98%B2%E8%A1%9B%E8%A3%85%E5%82%99%E8%AA%BF%E9%81%94%E3%81%AE%E6%96%B0%E6%9D%A1%E7%B4%84%E6%8F%90%E6%A1%88-%E3%83%89%E3%83%B3%E3%82%AD%E3%81%8B%E3%82%89%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%884500%E4%B8%87%E5%86%86%E4%B8%8D%E6%AD%A3%E5%8F%96%E5%BE%97%E3%81%8B/id1627014612?i=1000809547423"
+    }
+  ]
+}

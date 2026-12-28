@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "The Joe Budden Network",
+      "id": "1000809002558",
+      "name": "Episode 992 | \"The Miseducation of Nick Cannon\"",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/ae/94/1cae948f-69bf-f213-8acd-2139bfbe5191/mza_6366586583514625644.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-992-the-miseducation-of-nick-cannon/id1535809341?i=1000809002558"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "NPR",
+      "id": "1000809265210",
+      "name": "One more gift under the tree from Wait Wait…Don’t Tell Me!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/d9/2d/64d92d4f-6713-9291-ec59-49bbf59033ac/mza_12419128369384950338.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/one-more-gift-under-the-tree-from-wait-wait-dont-tell-me/id121493804?i=1000809265210"
+    }
+  ]
+}

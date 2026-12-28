@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "Dylan Gemelli",
+      "id": "1000808082734",
+      "name": "Episode #196: Ms. Fitness Olympia: What Men Don't Understand About Menopause - Featuring Monica Brant",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/1c/8c/7b1c8ca9-cadb-3ba4-eb8c-5d7979358be7/mza_17500056020884468352.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Alternative Health"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-196-ms-fitness-olympia-what-men-dont-understand/id1780873400?i=1000808082734"
+    }
+  ]
+}

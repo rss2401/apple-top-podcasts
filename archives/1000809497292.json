@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "ゆる哲学ラジオ",
+      "id": "1000809497292",
+      "name": "民主主義は、多数決なのか？ #205",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/c4/dc/68c4dc19-11ee-2b88-7c6e-cda3ca12d73a/mza_4307489191253582265.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "哲学"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%B0%91%E4%B8%BB%E4%B8%BB%E7%BE%A9%E3%81%AF-%E5%A4%9A%E6%95%B0%E6%B1%BA%E3%81%AA%E3%81%AE%E3%81%8B-205/id1697687442?i=1000809497292"
+    }
+  ]
+}

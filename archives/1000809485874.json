@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 3,
+      "artistName": "TBS RADIO",
+      "id": "1000809485874",
+      "name": "◆294【本編】優勝する資格無し",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/43/54/cd435496-cb5c-e4e7-7e43-9781d37dd8d3/mza_11785418552606652025.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/294-%E6%9C%AC%E7%B7%A8-%E5%84%AA%E5%8B%9D%E3%81%99%E3%82%8B%E8%B3%87%E6%A0%BC%E7%84%A1%E3%81%97/id1567028358?i=1000809485874"
+    }
+  ]
+}

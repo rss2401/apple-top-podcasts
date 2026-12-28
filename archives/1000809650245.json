@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "黄海、Rio",
+      "id": "1000809650245",
+      "name": "小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/e8/d8/8e/e8d88ed9-b12c-b8d9-5e5d-25682f72c182/mza_4966428153200416701.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "商务",
+          "url": "https://itunes.apple.com/cn/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%B0%8F%E5%A4%A9%E6%89%8D%E5%B0%8F%E5%9C%88%E5%B1%82%E5%B9%B4%E5%85%A5%E7%99%BE%E4%BA%BF-%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%E7%A0%B4%E5%9C%88%E5%BE%92%E5%A2%9E%E7%83%A6%E6%81%BC/id1088178402?i=1000809650245"
+    }
+  ]
+}

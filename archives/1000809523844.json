@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "Victor Davis Hanson | The Daily Signal",
+      "id": "1000809523844",
+      "name": "AmericaFest Exposed JD Vance’s 2028 Dilemma | Victor Davis Hanson",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/americafest-exposed-jd-vances-2028-dilemma-victor-davis/id1566731706?i=1000809523844"
+    }
+  ]
+}

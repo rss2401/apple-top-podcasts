@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 9,
   "results": [
     {
       "month": "202607",
@@ -149,16 +149,58 @@
     },
     {
       "month": "202612",
-      "country": "us",
+      "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 47,
+      "rank": 93,
       "artistName": "Sony Music Entertainment",
       "id": "1578324041",
       "name": "The Binge Crimes | Bad Faith: Fatal Betrayal",
       "kind": "podcasts",
       "contentAdvisoryRating": "Explict",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/26/ea/6c26eaa7-beef-f4bc-d7af-3cdab6d069f0/mza_15002969666816686567.png/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/b6/0e/12b60ec9-3084-d9b0-7fe6-8ec77fef99c8/mza_590619130551816719.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/gb/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-binge-crimes-bad-faith-fatal-betrayal/id1578324041"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 56,
+      "artistName": "Sony Music Entertainment",
+      "id": "1578324041",
+      "name": "The Binge Crimes | Bad Faith: Fatal Betrayal",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/b6/0e/12b60ec9-3084-d9b0-7fe6-8ec77fef99c8/mza_590619130551816719.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-binge-crimes-bad-faith-fatal-betrayal/id1578324041"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 30,
+      "artistName": "Sony Music Entertainment",
+      "id": "1578324041",
+      "name": "The Binge Crimes | Bad Faith: Fatal Betrayal",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/b6/0e/12b60ec9-3084-d9b0-7fe6-8ec77fef99c8/mza_590619130551816719.png/100x100bb.png",
       "genres": [
         {
           "genreId": "1488",

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "百々千晴",
+      "id": "1000809485132",
+      "name": "【dodo on air#71】乳酸菌に選ばれた男・中村仁さんカムバ！nagisaと腸内細菌のお話",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/48/c4/7d48c411-88a5-90e6-443c-5794198b50a4/mza_187104487472108432.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ファッション／美容"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/dodo-on-air-71-%E4%B9%B3%E9%85%B8%E8%8F%8C%E3%81%AB%E9%81%B8%E3%81%B0%E3%82%8C%E3%81%9F%E7%94%B7-%E4%B8%AD%E6%9D%91%E4%BB%81%E3%81%95%E3%82%93%E3%82%AB%E3%83%A0%E3%83%90-nagisa%E3%81%A8%E8%85%B8%E5%86%85%E7%B4%B0%E8%8F%8C%E3%81%AE%E3%81%8A%E8%A9%B1/id1832239473?i=1000809485132"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "Europe1",
+      "id": "1000809569848",
+      "name": "Le mythe de Christophe Colomb - Rediffusion",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ae/50/23/ae502332-396e-93a1-9c96-4672b1559a58/mza_4895416241880069989.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-mythe-de-christophe-colomb-rediffusion/id423534806?i=1000809569848"
+    }
+  ]
+}

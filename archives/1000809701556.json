@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "新闻酸菜馆",
+      "id": "1000809701556",
+      "name": "738 2026年度听众故事投稿",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/89/77/45/8977454b-a9ea-795c-b523-6a265eeb3dfc/mza_5275775323967294664.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "幽默对谈"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/738-2026%E5%B9%B4%E5%BA%A6%E5%90%AC%E4%BC%97%E6%95%85%E4%BA%8B%E6%8A%95%E7%A8%BF/id473501583?i=1000809701556"
+    }
+  ]
+}

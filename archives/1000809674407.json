@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "TBS RADIO",
+      "id": "1000809674407",
+      "name": "2027年に流行るもの【ゲスト：TaiTanさん】：カニカマとGTA6「本気の偽物」にある安心感とは？ #コムギコ #109",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/bb/50/fbbb504b-218b-15bf-5bcd-4b5a8772dca1/mza_14999025671446438692.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2027%E5%B9%B4%E3%81%AB%E6%B5%81%E8%A1%8C%E3%82%8B%E3%82%82%E3%81%AE-%E3%82%B2%E3%82%B9%E3%83%88-taitan%E3%81%95%E3%82%93-%E3%82%AB%E3%83%8B%E3%82%AB%E3%83%9E%E3%81%A8gta6-%E6%9C%AC%E6%B0%97%E3%81%AE%E5%81%BD%E7%89%A9-%E3%81%AB%E3%81%82%E3%82%8B%E5%AE%89%E5%BF%83%E6%84%9F%E3%81%A8%E3%81%AF-%E3%82%B3%E3%83%A0%E3%82%AE%E3%82%B3/id1824333971?i=1000809674407"
+    }
+  ]
+}

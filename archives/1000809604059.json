@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Benjamin Brillaud",
+      "id": "1000809604059",
+      "name": "Quand la France des Lumières espionnait la Chine - Avec Sébastien Pautet - ENTRETIEN",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/04/a3/3a04a3f0-6b25-7ab8-03f3-b63489951192/mza_818079300198036517.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/quand-la-france-des-lumi%C3%A8res-espionnait-la-chine-avec/id1573434643?i=1000809604059"
+    }
+  ]
+}

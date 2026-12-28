@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "李映熳",
+      "id": "1000809638670",
+      "name": "160.丁未2027！闭嘴不言，只一味变美又攒钱",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0d/1b/62/0d1b629d-731e-212e-328f-cd959090086f/mza_1430272132685554412.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/160-%E4%B8%81%E6%9C%AA2027-%E9%97%AD%E5%98%B4%E4%B8%8D%E8%A8%80-%E5%8F%AA%E4%B8%80%E5%91%B3%E5%8F%98%E7%BE%8E%E5%8F%88%E6%94%92%E9%92%B1/id1689033110?i=1000809638670"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 4,
+      "artistName": "Goalhanger",
+      "id": "1000808038113",
+      "name": "The Moments That Turned America Against Trump",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/51/8d/cb518d81-25ed-e25c-b067-98b73ce1acef/mza_13261183140048233909.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-moments-that-turned-america-against-trump/id1743030473?i=1000808038113"
+    }
+  ]
+}

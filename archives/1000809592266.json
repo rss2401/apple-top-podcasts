@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "Radio Classique",
+      "id": "1000809592266",
+      "name": "L'exil de Paul Morand : l'écrivain s'est réfugié en Suisse pour échapper à l'épuration",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4e/99/8b/4e998bce-bf4a-053a-5763-ef6301a6489d/mza_15193049516272310652.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lexil-de-paul-morand-l%C3%A9crivain-sest-r%C3%A9fugi%C3%A9-en/id1434297164?i=1000809592266"
+    }
+  ]
+}

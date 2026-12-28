@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "Konbini",
+      "id": "1000809511790",
+      "name": "The Rock, Jack Black,  Kevin Hart, & Karen Gillan : Hollywood débarque dans Small Talk",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/36/7d/fd367dad-0ab1-0818-7ade-1f36821e8589/mza_16201851188909750528.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/the-rock-jack-black-kevin-hart-karen-gillan-hollywood/id1644493181?i=1000809511790"
+    }
+  ]
+}

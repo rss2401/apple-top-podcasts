@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "BBC Radio 4",
+      "id": "1000808663104",
+      "name": "Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3f/af/20/3faf2029-7bcd-f9d3-70aa-8a89a2c1d242/mza_16017915598317273366.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/gb/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/dead-ringers-christmas-specials-2026-ep-1-ding-dong/id265307784?i=1000808663104"
+    }
+  ]
+}

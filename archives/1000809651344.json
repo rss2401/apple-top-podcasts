@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 4,
+      "artistName": "Radio Classique",
+      "id": "1000809651344",
+      "name": "1951, le Bal du siècle",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/55/8b/d0558b9a-b100-ccc6-25e0-a7b00f636ca7/mza_10861524144226354569.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/1951-le-bal-du-si%C3%A8cle/id1434297164?i=1000809651344"
+    }
+  ]
+}

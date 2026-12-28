@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202607",
@@ -37,6 +37,31 @@
       "name": "IMPERIUM",
       "kind": "podcasts",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/75/38/9c/75389c54-a972-66ff-a212-ac605ac0e2fa/mza_4994067263860752961.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        },
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/imperium/id1846550899"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 86,
+      "artistName": "Studio Jot",
+      "id": "1846550899",
+      "name": "IMPERIUM",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/a4/eb/4da4ebf0-c1a2-9cd9-b5d4-79c333620532/mza_1250419885543214157.png/100x100bb.png",
       "genres": [
         {
           "genreId": "1321",

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "NPR",
+      "id": "1000809667027",
+      "name": "What is the Trump administration planning next for Cuba?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/47/36/e047364d-4542-2650-9fb4-2205b62d9f68/mza_1374891134668720671.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/what-is-the-trump-administration-planning-next-for-cuba/id1503226625?i=1000809667027"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "RTL",
+      "id": "1000809557105",
+      "name": "ARCHIVE - La chronique du 25 mai 2021",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/c4/b9/f9c4b906-ff1a-c961-9581-4692e9d4938b/mza_6047015861109104744.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/archive-la-chronique-du-25-mai-2021/id1477882043?i=1000809557105"
+    }
+  ]
+}

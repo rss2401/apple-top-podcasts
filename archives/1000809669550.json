@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "NewsPicks",
+      "id": "1000809669550",
+      "name": "【12月28日】2027年の「テックトレンド」4選　ほか",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/d9/69/cad969b8-57b5-fbf7-7b41-176b364bff3c/mza_13042477685771916129.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ビジネスニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8828%E6%97%A5-2027%E5%B9%B4%E3%81%AE-%E3%83%86%E3%83%83%E3%82%AF%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89-4%E9%81%B8-%E3%81%BB%E3%81%8B/id1567108964?i=1000809669550"
+    }
+  ]
+}

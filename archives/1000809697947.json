@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "Anne Ghesquière",
+      "id": "1000809697947",
+      "name": "Inverser le mal, le pouvoir du bien, avec Didier van Cauwelaert",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/83/e1/5983e11c-668b-e585-869f-cea7601483a0/mza_10003028792061780209.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "Forme et santé",
+          "url": "https://itunes.apple.com/fr/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/inverser-le-mal-le-pouvoir-du-bien-avec-didier-van/id1448632119?i=1000809697947"
+    }
+  ]
+}

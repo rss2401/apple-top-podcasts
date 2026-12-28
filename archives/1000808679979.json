@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "令和ロマン",
+      "id": "1000808679979",
+      "name": "シーズン22-21「ごミキ」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/f9/93/8df9934b-3bd2-8ee7-4333-de7efff4cc4d/mza_13608643993908166032.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B322-21-%E3%81%94%E3%83%9F%E3%82%AD/id1718438247?i=1000808679979"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "TBS RADIO",
+      "id": "1000809679132",
+      "name": "政治の劣化を感じた１年。日本の国力は落ちたのか。",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/6b/dd/e86bdd16-d87b-c9ad-4e42-a1698147ac11/mza_17997555377437389610.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "ニュース",
+          "url": "https://itunes.apple.com/jp/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%94%BF%E6%B2%BB%E3%81%AE%E5%8A%A3%E5%8C%96%E3%82%92%E6%84%9F%E3%81%98%E3%81%9F%EF%BC%91%E5%B9%B4-%E6%97%A5%E6%9C%AC%E3%81%AE%E5%9B%BD%E5%8A%9B%E3%81%AF%E8%90%BD%E3%81%A1%E3%81%9F%E3%81%AE%E3%81%8B/id1647162435?i=1000809679132"
+    }
+  ]
+}

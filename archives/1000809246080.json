@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "霓达播客NidaMedia",
+      "id": "1000809246080",
+      "name": "47. 我想要一只可以飞的“鸟”",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/84/6e/55846ecb-3e55-5df7-64e7-9b145093791d/mza_8614761248266095024.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/47-%E6%88%91%E6%83%B3%E8%A6%81%E4%B8%80%E5%8F%AA%E5%8F%AF%E4%BB%A5%E9%A3%9E%E7%9A%84-%E9%B8%9F/id1675204249?i=1000809246080"
+    }
+  ]
+}

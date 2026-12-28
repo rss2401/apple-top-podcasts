@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "Sasquatch Chronicles - Bigfoot Encounters",
+      "id": "1000809552152",
+      "name": "SC EP:1317 Memorable Encounters",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/bf/4c/04/bf4c0485-bed0-3206-ce8b-3332433433c0/mza_849656122803846986.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Natural Sciences"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/sc-ep-1317-memorable-encounters/id604656349?i=1000809552152"
+    }
+  ]
+}

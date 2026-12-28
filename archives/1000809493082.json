@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 57,
+      "artistName": "The New York Times",
+      "id": "1000809493082",
+      "name": "Lena Dunham Is Still Trying to Figure Out Why People Hated Her So Much [Re-Run]",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/59/95/55599502-65f5-5fb9-1f98-0699acebe5c3/mza_15019599771209755488.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/lena-dunham-is-still-trying-to-figure-out-why-people/id1200361736?i=1000809493082"
+    }
+  ]
+}

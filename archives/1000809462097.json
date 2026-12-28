@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Have A Word",
+      "id": "1000809462097",
+      "name": "#413 with Gary Hyland - Have A Word w/Adam, Dan & Carl",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/89/d7/3a89d7b6-5670-6baa-4da5-e2dd300b1489/mza_3276446448313598950.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comedy Interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/413-with-gary-hyland-have-a-word-w-adam-dan-carl/id1492053792?i=1000809462097"
+    }
+  ]
+}

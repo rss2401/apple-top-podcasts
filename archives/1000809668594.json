@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "「週刊文春」編集部",
+      "id": "1000809668594",
+      "name": "3等陸尉の「死亡通知」が通常より遅れて発信されていた 亡くなった1週間後の「10月1日に発出しました」《小泉防衛相が答えた》",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/62/16/d7/6216d741-0a5f-77e0-c0a9-1e1aaea1783c/mza_6774381768906548157.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "エンターテインメントニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/3%E7%AD%89%E9%99%B8%E5%B0%89%E3%81%AE-%E6%AD%BB%E4%BA%A1%E9%80%9A%E7%9F%A5-%E3%81%8C%E9%80%9A%E5%B8%B8%E3%82%88%E3%82%8A%E9%81%85%E3%82%8C%E3%81%A6%E7%99%BA%E4%BF%A1%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F-%E4%BA%A1%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F1%E9%80%B1%E9%96%93%E5%BE%8C%E3%81%AE-10%E6%9C%881%E6%97%A5%E3%81%AB%E7%99%BA%E5%87%BA%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/id1596679845?i=1000809668594"
+    }
+  ]
+}

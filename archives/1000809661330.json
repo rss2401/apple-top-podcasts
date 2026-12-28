@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 23,
+      "artistName": "TBS RADIO",
+      "id": "1000809661330",
+      "name": "2027年・ビジネス三大潮流を予測！キーワードは３つの“回帰”(comugi)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/86/8a/12868ab4-c439-edf1-281c-1e9935b5ac45/mza_841526365306913875.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "マーケティング"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2027%E5%B9%B4-%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E4%B8%89%E5%A4%A7%E6%BD%AE%E6%B5%81%E3%82%92%E4%BA%88%E6%B8%AC-%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%81%AF%EF%BC%93%E3%81%A4%E3%81%AE-%E5%9B%9E%E5%B8%B0-comugi/id1697442115?i=1000809661330"
+    }
+  ]
+}

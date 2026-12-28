@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Le Parisien",
+      "id": "1000809468295",
+      "name": "[REDIFF 2/2] Le sidérant complot contre Magali Blandin",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/1a/b9/c91ab94f-35f1-761b-7fe4-ea66532eb1f6/mza_10010346040811969789.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediff-2-2-le-sid%C3%A9rant-complot-contre-magali-blandin/id1658362786?i=1000809468295"
+    }
+  ]
+}

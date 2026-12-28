@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Andy Staples, Ross Dellenger, Steven Godfrey",
+      "id": "1000809652482",
+      "name": "Fiesta Bowl Preview + PCSA Fallout & the \"Lane Kiffin Rule\" + Bill Belichick NFL Rumors",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a4/3f/cb/a43fcb98-4512-bf99-b9d2-da2625fb258f/mza_12170522148473994824.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/fiesta-bowl-preview-pcsa-fallout-the-lane-kiffin-rule/id1423417914?i=1000809652482"
+    }
+  ]
+}

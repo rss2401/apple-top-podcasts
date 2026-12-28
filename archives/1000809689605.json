@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 36,
+      "artistName": "Caroline Dublanche",
+      "id": "1000809689605",
+      "name": "Amour : Maryline se pose des questions sur l'homme qu'elle vient de rencontrer",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/29/07/c2/2907c25d-33ac-dd2f-df9f-a9bf7dacc39d/mza_10213088194299230107.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/amour-maryline-se-pose-des-questions-sur-lhomme-quelle/id1434411118?i=1000809689605"
+    }
+  ]
+}

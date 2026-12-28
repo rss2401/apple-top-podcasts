@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "Laurent Ruquier",
+      "id": "1000808900610",
+      "name": "L'INTÉGRALE - Émission du mardi 22 décembre 2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/8c/f7/bb8cf7a9-7e1e-f560-aa03-0b163268afe0/mza_18372601520493442098.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-%C3%A9mission-du-mardi-22-d%C3%A9cembre-2026/id369369012?i=1000808900610"
+    }
+  ]
+}

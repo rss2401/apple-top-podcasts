@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Chris Williamson",
+      "id": "1000809462542",
+      "name": "How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge - #1194",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dc/8b/f5/dc8bf5af-b535-edb3-7928-3c9cc63873e5/mza_3976538014928450647.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/gb/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/how-to-escape-the-traps-of-a-dopamine-hole/id1347973549?i=1000809462542"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "Chris Williamson",
+      "id": "1000809462542",
+      "name": "How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge - #1194",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dc/8b/f5/dc8bf5af-b535-edb3-7928-3c9cc63873e5/mza_3976538014928450647.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/how-to-escape-the-traps-of-a-dopamine-hole/id1347973549?i=1000809462542"
+    }
+  ]
+}

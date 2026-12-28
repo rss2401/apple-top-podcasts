@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Slumber Studios",
+      "id": "1000809399965",
+      "name": "The Shepherd (Encore)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ef/c3/ff/efc3ff34-4e73-c322-8680-d6b794aac0e3/mza_7588613963031473199.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Alternative Health"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-shepherd-encore/id1487513861?i=1000809399965"
+    }
+  ]
+}

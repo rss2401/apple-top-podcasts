@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 23,
+      "artistName": "Laurent Ruquier",
+      "id": "1000809690923",
+      "name": "LE MEILLEUR DE BOUVARD - Un petit tour en voiture... La blague Carlos",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/c1/10/9fc11053-e6fa-2229-cef9-060e4cd8b06c/mza_1668527034303717065.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-meilleur-de-bouvard-un-petit-tour-en-voiture/id369369012?i=1000809690923"
+    }
+  ]
+}

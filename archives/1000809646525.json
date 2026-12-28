@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000809646525",
+      "name": "特別防衛監察",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8f/ee/50/8fee50cd-c010-a5b9-9f99-9c41163347a7/mza_5396595937125213085.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%89%B9%E5%88%A5%E9%98%B2%E8%A1%9B%E7%9B%A3%E5%AF%9F/id1551595534?i=1000809646525"
+    }
+  ]
+}

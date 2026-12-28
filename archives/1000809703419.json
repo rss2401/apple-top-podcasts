@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "Le Monde",
+      "id": "1000809703419",
+      "name": "« Trump, le début de la fin » (5/7) : Donald Trump, main basse sur la culture",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/a0/19/b0a019af-c210-cf9e-11b2-1b61d2f3c9f1/mza_1731388450011338959.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/trump-le-d%C3%A9but-de-la-fin-5-7-donald-trump-main-basse/id1704984604?i=1000809703419"
+    }
+  ]
+}

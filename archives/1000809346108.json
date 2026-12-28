@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "DOAC",
+      "id": "1000809346108",
+      "name": "Most Replayed Moment: How Will AI Influence Religion and Purpose? Wes Huff",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/6f/e1/5d6fe13f-0efb-b2f2-c2dd-8b2099968c54/mza_2855387134766129442.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/gb/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/most-replayed-moment-how-will-ai-influence-religion/id1291423644?i=1000809346108"
+    }
+  ]
+}

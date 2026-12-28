@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 46,
+      "artistName": "JAPAN FM NETWORK",
+      "id": "1000809596211",
+      "name": "#22 みんなの大不幸スペシャル♡",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/98/6c/09986c31-61b7-ab52-972d-4fd48e98ff71/mza_8711582244682404941.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/22-%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E5%A4%A7%E4%B8%8D%E5%B9%B8%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB/id6795033465?i=1000809596211"
+    }
+  ]
+}

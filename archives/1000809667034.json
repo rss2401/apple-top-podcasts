@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Vibration 歪波音室",
+      "id": "1000809667034",
+      "name": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/31/f4/6531f48b-d96d-2bd8-6d8e-4240fcdc3617/mza_6042209263110887751.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "音乐",
+          "url": "https://itunes.apple.com/cn/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/12%E6%9C%88%E6%96%B0%E6%AD%8C%E6%8E%A8%E8%8D%90%E4%B8%A8a-lin-%E5%BE%90%E4%BD%B3%E8%8E%B9-loco-taeyeon-%E5%B9%B4%E6%9C%AB%E7%88%86%E7%99%BC/id1481229699?i=1000809667034"
+    }
+  ]
+}

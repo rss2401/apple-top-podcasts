@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Barstool Sports",
+      "id": "1000809026093",
+      "name": "NFL Week 16 And Christmas Day Mega Preview, Fantasy Expert Jerry O’Connell’s Exit Interview, Tommy Cutlets And More",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/de/ae/59deae6c-c1ba-2931-abfb-598a16f1f235/mza_776772227297117498.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/nfl-week-16-and-christmas-day-mega-preview-fantasy/id1089022756?i=1000809026093"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "Winamax",
+      "id": "1000809642743",
+      "name": "L'ECHAPPEE - Van Aert, Sparfel : la course de l'année à Namur ? (Cyclo-cross)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/7f/8c/c1/7f8cc193-64c4-e970-c09c-9cad42d778a6/mza_17685683183569163264.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/fr/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lechappee-van-aert-sparfel-la-course-de-lann%C3%A9e-%C3%A0/id1734181531?i=1000809642743"
+    }
+  ]
+}

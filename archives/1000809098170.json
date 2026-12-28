@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "/influx",
+      "id": "1000809098170",
+      "name": "Coloscopie avec Jeanfi Janssens",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/0c/d5/790cd5dc-58e3-a600-2d85-d6a34133953d/mza_5366182532383226065.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/coloscopie-avec-jeanfi-janssens/id1752843346?i=1000809098170"
+    }
+  ]
+}

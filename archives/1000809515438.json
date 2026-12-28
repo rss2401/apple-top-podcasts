@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "苓梂",
+      "id": "1000809515438",
+      "name": "115冬至养生指南：一阳来复，为新一年的身心积蓄能量",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/31/75/9531752e-7aa9-63b9-ba47-5a1f78bc037d/mza_12316813002900509272.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1512",
+          "name": "健康与健身",
+          "url": "https://itunes.apple.com/cn/genre/id1512"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/115%E5%86%AC%E8%87%B3%E5%85%BB%E7%94%9F%E6%8C%87%E5%8D%97-%E4%B8%80%E9%98%B3%E6%9D%A5%E5%A4%8D-%E4%B8%BA%E6%96%B0%E4%B8%80%E5%B9%B4%E7%9A%84%E8%BA%AB%E5%BF%83%E7%A7%AF%E8%93%84%E8%83%BD%E9%87%8F/id1785003997?i=1000809515438"
+    }
+  ]
+}

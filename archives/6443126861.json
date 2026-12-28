@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcast-channels",
+      "rank": 78,
+      "id": "6443126861",
+      "name": "Love and Radio",
+      "kind": "podcast-channels",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource112/v4/ee/9d/aa/ee9daaca-012d-1372-98dc-20c5b6e54973/6aa3f56f-047b-4348-97ee-2f3aac46ca5e.jpg/100x100bb.png",
+      "genres": [],
+      "url": "https://podcasts.apple.com/gb/channel/love-and-radio/id6443126861"
+    }
+  ]
+}

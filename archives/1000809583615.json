@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "RTL",
+      "id": "1000809583615",
+      "name": "INÉDIT - La disparition d'Elisabteth Griffin, la tuerie de Luxiol... Découvrez le programme de la semaine !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/56/63/b4/5663b474-af03-4c3a-2175-ba828feff43e/mza_14414137303136496530.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/in%C3%A9dit-la-disparition-delisabteth-griffin-la-tuerie/id389542173?i=1000809583615"
+    }
+  ]
+}

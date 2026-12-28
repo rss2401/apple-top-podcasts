@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000809646806",
+      "name": "（めくろう #212）ビッグマネーが動く「婚」「薬」　償うための「生」　今年も「礼」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/35/22/8d352255-1797-9f6a-0711-3b156f03b62b/mza_7307092446290745267.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ニュース解説"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%82%81%E3%81%8F%E3%82%8D%E3%81%86-212-%E3%83%93%E3%83%83%E3%82%B0%E3%83%9E%E3%83%8D%E3%83%BC%E3%81%8C%E5%8B%95%E3%81%8F-%E5%A9%9A-%E8%96%AC-%E5%84%9F%E3%81%86%E3%81%9F%E3%82%81%E3%81%AE-%E7%94%9F-%E4%BB%8A%E5%B9%B4%E3%82%82-%E7%A4%BC/id1526773927?i=1000809646806"
+    }
+  ]
+}

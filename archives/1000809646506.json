@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "朝日新聞ポッドキャスト",
+      "id": "1000809646506",
+      "name": "（カロリーオフ）大統領の役目、国によってまちまち問題",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/61/8f/88618f46-584e-c25f-5567-b10e1381d38c/mza_17619326092108551033.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ニュース解説"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%AA%E3%83%95-%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%81%AE%E5%BD%B9%E7%9B%AE-%E5%9B%BD%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%A1%E3%81%BE%E3%81%A1%E5%95%8F%E9%A1%8C/id1822960480?i=1000809646506"
+    }
+  ]
+}

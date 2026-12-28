@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 81,
+      "artistName": "Stefan Schulz und Wolfgang M. Schmitt",
+      "id": "1492969533",
+      "name": "Die Neuen Zwanziger",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/6b/8d/186b8dc4-8cea-6866-bad7-84fd38415cdc/mza_13755267297589697386.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-neuen-zwanziger/id1492969533"
+    }
+  ]
+}

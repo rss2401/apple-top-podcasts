@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 11,
+      "artistName": "不开玩笑JokesAside",
+      "id": "1000809400854",
+      "name": "277.“您太客气了”“那我不客气了”：聊聊客气",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/21/cd/70/21cd70cc-dcfc-92b9-a9ea-4a5157c51492/mza_7676498698769175882.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "幽默对谈"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/277-%E6%82%A8%E5%A4%AA%E5%AE%A2%E6%B0%94%E4%BA%86-%E9%82%A3%E6%88%91%E4%B8%8D%E5%AE%A2%E6%B0%94%E4%BA%86-%E8%81%8A%E8%81%8A%E5%AE%A2%E6%B0%94/id1592646595?i=1000809400854"
+    }
+  ]
+}

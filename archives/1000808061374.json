@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "Audiochuck",
+      "id": "1000808061374",
+      "name": "MISSING: Tristen “Buddy” Myers",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/e6/61/aee66106-136a-3acd-f4b7-6c59fa94f318/mza_11045392500637900543.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/missing-tristen-buddy-myers/id1322200189?i=1000808061374"
+    }
+  ]
+}

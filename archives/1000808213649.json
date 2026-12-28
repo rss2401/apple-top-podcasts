@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Goalhanger",
+      "id": "1000808213649",
+      "name": "2026 BEST OF - Everything!",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/c3/5f/efc35fd9-2199-3eda-c9be-83148296d9d3/mza_4462412688746154802.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV & Film",
+          "url": "https://itunes.apple.com/gb/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/2026-best-of-everything/id1718287198?i=1000808213649"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 16,
+      "artistName": "Chronicle",
+      "id": "1000809652430",
+      "name": "【12月28日】年の瀬のカリブ海に緊張 米艦がキューバ沖に",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/85/b4/c0/85b4c09c-4db3-707e-0a54-c95e60d3bbac/mza_7861046103707665682.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/12%E6%9C%8828%E6%97%A5-%E5%B9%B4%E3%81%AE%E7%80%AC%E3%81%AE%E3%82%AB%E3%83%AA%E3%83%96%E6%B5%B7%E3%81%AB%E7%B7%8A%E5%BC%B5-%E7%B1%B3%E8%89%A6%E3%81%8C%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%90%E6%B2%96%E3%81%AB/id1608666340?i=1000809652430"
+    }
+  ]
+}

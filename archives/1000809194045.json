@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "DOAC",
+      "id": "1000809194045",
+      "name": "Child Psychologist: Are You Raising Kids Who Will Be Too Fragile For Adulthood?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/f8/36/2ef83645-c7a4-5fa2-cef4-f9862a2cd79b/mza_10619585079820833505.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/gb/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/child-psychologist-are-you-raising-kids-who-will-be/id1291423644?i=1000809194045"
+    }
+  ]
+}

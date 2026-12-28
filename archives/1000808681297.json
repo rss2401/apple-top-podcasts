@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "ラジオ関西",
+      "id": "1000808681297",
+      "name": "#242　Ｘなくなれ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/ab/ef/ceabefab-2165-f530-6039-71ceff91a5a9/mza_18039490243933362937.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/242-%EF%BD%98%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8C/id1603390424?i=1000808681297"
+    }
+  ]
+}

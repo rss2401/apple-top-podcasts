@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "单立人喜剧",
+      "id": "1000809042206",
+      "name": "vol.92 以上内容由人类生成，仅供参考",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/63/5b/4e/635b4e6d-e2be-364f-eeaa-de7899c0a6ed/mza_8978952534818963368.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "幽默对谈"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-92-%E4%BB%A5%E4%B8%8A%E5%86%85%E5%AE%B9%E7%94%B1%E4%BA%BA%E7%B1%BB%E7%94%9F%E6%88%90-%E4%BB%85%E4%BE%9B%E5%8F%82%E8%80%83/id1488080680?i=1000809042206"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "BetRivers Network",
+      "id": "1000809668201",
+      "name": "New York Jets Annihilate Patriots 34-0 | Glenn's Job Saved? (Mike Francesa Reacts)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/25/3f/5d253fc2-b09c-ebbe-4d2e-f641571e6cdb/mza_11825296636168294859.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/new-york-jets-annihilate-patriots-34-0-glenns-job-saved/id1615588712?i=1000809668201"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "TBS RADIO",
+      "id": "1000809524362",
+      "name": "深夜#352 おまけ「柴田商店」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a0/db/49a0db95-7042-f059-c1dd-a1c72fc67dcc/mza_15463751647939584462.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%B7%B1%E5%A4%9C-352-%E3%81%8A%E3%81%BE%E3%81%91-%E6%9F%B4%E7%94%B0%E5%95%86%E5%BA%97/id1646957712?i=1000809524362"
+    }
+  ]
+}

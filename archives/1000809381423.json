@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "日本テレビ",
+      "id": "1000809381423",
+      "name": "#8　クリスマスを楽しみたい",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6c/c2/dd/6cc2dd17-cb4e-c587-ffdb-e9e43cc7228f/mza_12619526636385865616.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "フード"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/8-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%92%E6%A5%BD%E3%81%97%E3%81%BF%E3%81%9F%E3%81%84/id6829594082?i=1000809381423"
+    }
+  ]
+}

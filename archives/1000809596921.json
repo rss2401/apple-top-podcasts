@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "MSW Media",
+      "id": "1000809596921",
+      "name": "Questions and Answers",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/af/b4/64afb412-c371-c9ad-c7ab-4ae4a9b70c52/mza_6344059910084574061.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/questions-and-answers/id1317481380?i=1000809596921"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 25,
+      "artistName": "Jonathan Langlois",
+      "id": "1000809557081",
+      "name": "Pourquoi s’accroche-t-on à une vie qui ne nous ressemble plus ? Avec Blanche de Richemont",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b1/d2/82/b1d28272-bfdf-4ebf-345b-7cdad2ec05cd/mza_2792415978376174380.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/pourquoi-saccroche-t-on-%C3%A0-une-vie-qui-ne-nous-ressemble/id1677352708?i=1000809557081"
+    }
+  ]
+}

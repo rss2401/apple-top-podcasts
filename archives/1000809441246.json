@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "André Dussollier, Isabelle Choquet",
+      "id": "1000809441246",
+      "name": "Harry Potter, le conte de fée de J.K. Rowling",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/a9/f7/e8a9f773-ae8e-5f35-8f9a-66adac2a7367/mza_15750539758955971930.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/harry-potter-le-conte-de-f%C3%A9e-de-j-k-rowling/id1834670628?i=1000809441246"
+    }
+  ]
+}

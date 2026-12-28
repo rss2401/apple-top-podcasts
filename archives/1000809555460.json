@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "哎哟嚯Radio",
+      "id": "1000809555460",
+      "name": "319 原味鸡奥利奥？最高分凤梨酥！还有负分零食都来了！？网红零食小赏【7】",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/97/ac/30/97ac3094-6e2e-dba3-1eba-d348e470ea3b/mza_12604203445122902800.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "喜剧",
+          "url": "https://itunes.apple.com/cn/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/319-%E5%8E%9F%E5%91%B3%E9%B8%A1%E5%A5%A5%E5%88%A9%E5%A5%A5-%E6%9C%80%E9%AB%98%E5%88%86%E5%87%A4%E6%A2%A8%E9%85%A5-%E8%BF%98%E6%9C%89%E8%B4%9F%E5%88%86%E9%9B%B6%E9%A3%9F%E9%83%BD%E6%9D%A5%E4%BA%86-%E7%BD%91%E7%BA%A2%E9%9B%B6%E9%A3%9F%E5%B0%8F%E8%B5%8F-7/id1543609716?i=1000809555460"
+    }
+  ]
+}

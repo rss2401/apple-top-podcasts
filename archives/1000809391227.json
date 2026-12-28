@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "stand.fm",
+      "id": "1000809391227",
+      "name": "#18 差し入れの圧力",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/44/ea/9b44ea6a-ea32-0817-87ca-601ffc19b39a/mza_17830757235287145222.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/18-%E5%B7%AE%E3%81%97%E5%85%A5%E3%82%8C%E3%81%AE%E5%9C%A7%E5%8A%9B/id6799056636?i=1000809391227"
+    }
+  ]
+}

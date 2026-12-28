@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "Rebecca Manzoni",
+      "id": "1000809599873",
+      "name": "\"Alice\", \"Un jour on fera l'amour\", \"Orgueil et préjugés\"... Quelles sont les séries à voir selon Le Masque ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/86/6a/d5866aa5-71c2-7221-754d-a85bf5ec71c0/mza_6821152934086922497.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/alice-un-jour-on-fera-lamour-orgueil-et-pr%C3%A9jug%C3%A9s/id115156841?i=1000809599873"
+    }
+  ]
+}

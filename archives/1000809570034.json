@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 40,
+      "artistName": "Bababam",
+      "id": "1000809570034",
+      "name": "BABABAM ORIGINALS | L’affaire Méchinaud ou les disparus de Noël",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/db/26/36db26b2-1d8a-ea72-925c-32cae678ce21/mza_2583902554214167772.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/bababam-originals-laffaire-m%C3%A9chinaud-ou-les-disparus/id1675024215?i=1000809570034"
+    }
+  ]
+}

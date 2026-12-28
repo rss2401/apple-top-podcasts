@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 2,
+      "artistName": "ラジオ関西",
+      "id": "1000809504737",
+      "name": "#278　ﾜﾀｼﾆﾜﾄﾞｳｽﾙｺﾄﾓﾃﾞｷﾅｲ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/b5/d5/0cb5d533-e848-cce1-3677-90e6a1f24f1c/mza_8443718209267808310.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/278-%EF%BE%9C%EF%BE%80%EF%BD%BC%EF%BE%86%EF%BE%9C%EF%BE%84%EF%BE%9E%EF%BD%B3%EF%BD%BD%EF%BE%99%EF%BD%BA%EF%BE%84%EF%BE%93%EF%BE%83%EF%BE%9E%EF%BD%B7%EF%BE%85%EF%BD%B2/id1575465539?i=1000809504737"
+    }
+  ]
+}

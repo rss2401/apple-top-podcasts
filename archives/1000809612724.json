@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 40,
+      "artistName": "TBS GLOWDIA",
+      "id": "1000809612724",
+      "name": "＃１２０「アフター５で肉バル行く女」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/7b/86/e07b8661-c5cd-dee6-dabe-e752ae911cbd/mza_15588913136361297069.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%EF%BC%91%EF%BC%92%EF%BC%90-%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%EF%BC%95%E3%81%A7%E8%82%89%E3%83%90%E3%83%AB%E8%A1%8C%E3%81%8F%E5%A5%B3/id1767285829?i=1000809612724"
+    }
+  ]
+}

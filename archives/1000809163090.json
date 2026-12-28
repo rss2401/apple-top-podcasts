@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Heather McDonald",
+      "id": "1000809163090",
+      "name": "A Very Bravo Christmas with Julie Goldman & Brandy Howard",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/6f/9d/926f9d45-ca74-b3ff-baf5-79a01704f439/mza_11959639842944480947.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comedy Interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/a-very-bravo-christmas-with-julie-goldman-brandy-howard/id1135332109?i=1000809163090"
+    }
+  ]
+}

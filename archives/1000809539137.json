@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "Arcadian Vanguard",
+      "id": "1000809539137",
+      "name": "Episode 475: Jim Reviews AEW Worlds End 2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/a3/89/4da389c3-0e17-2d3c-626a-f0338f79bb5d/mza_11728911392548136762.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Wrestling"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-475-jim-reviews-aew-worlds-end-2026/id1208276423?i=1000809539137"
+    }
+  ]
+}

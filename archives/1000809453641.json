@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "Bababam",
+      "id": "1000809453641",
+      "name": "BABABAM ORIGINALS | Le tueur du Zodiaque, le meurtrier en série le plus énigmatique des États-Unis",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/56/45/70/564570eb-a9d8-005d-ea84-fa4e01ab8ac8/mza_10600384767991039145.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/bababam-originals-le-tueur-du-zodiaque-le-meurtrier/id1546899313?i=1000809453641"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "Jean-Noël Jeanneney",
+      "id": "1000809471672",
+      "name": "Joie décrétée, joie détournée : la fête au XVIIIe siècle",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/5c/f9/c3/5cf9c355-40ba-b57e-1516-8f02544c08ee/mza_7962307351878769112.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/joie-d%C3%A9cr%C3%A9t%C3%A9e-joie-d%C3%A9tourn%C3%A9e-la-f%C3%AAte-au-xviiie-si%C3%A8cle/id114879499?i=1000809471672"
+    }
+  ]
+}

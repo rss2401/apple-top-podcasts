@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 16,
+      "artistName": "Hugo Décrypte",
+      "id": "1000809520270",
+      "name": "Si vous avez utilisé l’IA en 2026, vous n’êtes pas prêts pour 2027 (26/12)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/8d/ec/698dec91-8fc7-961b-354a-ac34eb0cbd3e/mza_12097168629716082185.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/si-vous-avez-utilis%C3%A9-lia-en-2026-vous-n%C3%AAtes-pas-pr%C3%AAts/id1552365367?i=1000809520270"
+    }
+  ]
+}

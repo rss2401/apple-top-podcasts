@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "BBC World Service",
+      "id": "1000809575637",
+      "name": "Cuban president vows not to surrender to US aggression",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/53/f7/8a53f7ec-3cfb-665a-6097-22bdfe9ca95f/mza_3239530164502902642.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "今日のニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/cuban-president-vows-not-to-surrender-to-us-aggression/id135067274?i=1000809575637"
+    }
+  ]
+}

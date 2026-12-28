@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 46,
+      "artistName": "The Telegraph",
+      "id": "1000809593987",
+      "name": "The Best of The Daily T’s Sunday Showdown 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0b/dd/d0/0bddd0de-e114-75bc-c922-6a53cfa52ebc/mza_2460007420293918052.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/the-best-of-the-daily-ts-sunday-showdown-2026/id1489612924?i=1000809593987"
+    }
+  ]
+}

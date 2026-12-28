@@ -1,5 +1,5 @@
 {
-  "resultCount": 6,
+  "resultCount": 7,
   "results": [
     {
       "month": "202607",
@@ -86,7 +86,7 @@
       "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-podcasts",
-      "rank": 60,
+      "rank": 48,
       "artistName": "History Hit",
       "id": "1564113869",
       "name": "Not Just the Tudors",
@@ -106,7 +106,7 @@
       "country": "gb",
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
-      "rank": 26,
+      "rank": 20,
       "artistName": "History Hit",
       "id": "1564113869",
       "name": "Not Just the Tudors",
@@ -120,6 +120,26 @@
         }
       ],
       "url": "https://podcasts.apple.com/gb/podcast/not-just-the-tudors/id1564113869"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 100,
+      "artistName": "History Hit",
+      "id": "1564113869",
+      "name": "Not Just the Tudors",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/19/17/0f191786-19eb-52f1-0606-e457bc28a57d/mza_5528472837959313121.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/us/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/not-just-the-tudors/id1564113869"
     }
   ]
 }

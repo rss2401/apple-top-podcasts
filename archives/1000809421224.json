@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "鬼鬼祟祟的树",
+      "id": "1000809421224",
+      "name": "389-当今硅谷的人工智能政治分为哪些派系？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/dc/8c/7a/dc8c7ac3-9cea-dbc0-14c7-8b04b05fed13/mza_14960815463586591377.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/389-%E5%BD%93%E4%BB%8A%E7%A1%85%E8%B0%B7%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%94%BF%E6%B2%BB%E5%88%86%E4%B8%BA%E5%93%AA%E4%BA%9B%E6%B4%BE%E7%B3%BB/id1711052890?i=1000809421224"
+    }
+  ]
+}

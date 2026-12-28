@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Yuru Minzokugaku Radio",
+      "id": "1000809607220",
+      "name": "人柱って、本当にあったの？#211",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/af/56/3caf56cc-2c8e-845b-cfd5-3c77814b6c12/mza_558564308927369558.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "コース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E4%BA%BA%E6%9F%B1%E3%81%A3%E3%81%A6-%E6%9C%AC%E5%BD%93%E3%81%AB%E3%81%82%E3%81%A3%E3%81%9F%E3%81%AE-211/id1669005447?i=1000809607220"
+    }
+  ]
+}

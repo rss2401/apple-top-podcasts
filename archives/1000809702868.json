@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "The Guardian",
+      "id": "1000809702868",
+      "name": "Black Box: The Chatbots | Spirals | Ep 1",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1e/04/56/1e0456ee-fbef-269c-4f6d-b8edeb8a959d/mza_15803106122751732890.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/black-box-the-chatbots-spirals-ep-1/id1440133626?i=1000809702868"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "The Tim Dillon Show",
+      "id": "1000809519021",
+      "name": "Timothée Chalamet, Erika Kirk, & A Look Back From Outer Space",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/36/a2/04/36a20404-9d09-70d9-69b5-b5340a3b0c1a/mza_9968184436256410459.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/timoth%C3%A9e-chalamet-erika-kirk-a-look-back-from-outer-space/id1135137367?i=1000809519021"
+    }
+  ]
+}

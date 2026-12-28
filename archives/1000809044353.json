@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "Guillaume Pley",
+      "id": "1000809044353",
+      "name": "ENFANTS MAL ÉLEVÉS, BIEN-PENSANCE, MANQUE D’AUTORITÉ : UNE PHILOSOPHE TIRE LA SONNETTE D’ALARME !",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bd/79/f4/bd79f4ae-bf68-cb91-db24-ee4482aa98f0/mza_6057040758403189280.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/enfants-mal-%C3%A9lev%C3%A9s-bien-pensance-manque-dautorit%C3%A9-une/id1691740320?i=1000809044353"
+    }
+  ]
+}

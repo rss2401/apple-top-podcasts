@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "First Team",
+      "id": "1000809588291",
+      "name": "MARINE JOHANNÈS, L’ENTRETIEN : STEPH CURRY, SON TIR À 1 PIED, LES CRITIQUES, L’ÉQUIPE DE FRANCE",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0b/b4/18/0bb4186f-305c-23b9-8b98-fba8176c4a24/mza_9492842379296807592.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/fr/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/marine-johann%C3%A8s-lentretien-steph-curry-son-tir-%C3%A0-1/id1686408209?i=1000809588291"
+    }
+  ]
+}

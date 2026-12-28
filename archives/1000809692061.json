@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "Initial Studio",
+      "id": "1000809692061",
+      "name": "[REDIFFUSION] Une enquête dans la peau - Le Bébé Fantôme (1/2)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/94/83/91/94839199-1440-1fd1-4585-e48c824566da/mza_9209795814427329789.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediffusion-une-enqu%C3%AAte-dans-la-peau-le-b%C3%A9b%C3%A9-fant%C3%B4me-1-2/id1571491157?i=1000809692061"
+    }
+  ]
+}

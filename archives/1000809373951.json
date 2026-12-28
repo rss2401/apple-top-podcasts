@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "EXITPODCAST",
+      "id": "1000809373951",
+      "name": "空白的五个小时：瑞士豪门平安夜疑案？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/35/0a/a3/350aa3fe-9dfb-704a-5abc-5b082a03a4cc/mza_5681863429850411627.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "犯罪纪实",
+          "url": "https://itunes.apple.com/cn/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E7%A9%BA%E7%99%BD%E7%9A%84%E4%BA%94%E4%B8%AA%E5%B0%8F%E6%97%B6-%E7%91%9E%E5%A3%AB%E8%B1%AA%E9%97%A8%E5%B9%B3%E5%AE%89%E5%A4%9C%E7%96%91%E6%A1%88/id1708535393?i=1000809373951"
+    }
+  ]
+}

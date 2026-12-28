@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 44,
+      "artistName": "寇爱哲",
+      "id": "1000809257358",
+      "name": "E921.那时候，你有喜欢过我吗？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/9e/d4/5d9ed4a8-2111-93d4-1e89-59bd3313ef1e/mza_11084494342120209063.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/e921-%E9%82%A3%E6%97%B6%E5%80%99-%E4%BD%A0%E6%9C%89%E5%96%9C%E6%AC%A2%E8%BF%87%E6%88%91%E5%90%97/id1256399960?i=1000809257358"
+    }
+  ]
+}

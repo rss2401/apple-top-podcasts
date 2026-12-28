@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "TBS RADIO",
+      "id": "1000809016848",
+      "name": "#190　東京０３飯塚さんを迎えて、『M-1　2026』を振り返り！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/c3/55/e8c355d6-6387-3358-2738-004b44d43379/mza_17842316252041581672.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/190-%E6%9D%B1%E4%BA%AC%EF%BC%90%EF%BC%93%E9%A3%AF%E5%A1%9A%E3%81%95%E3%82%93%E3%82%92%E8%BF%8E%E3%81%88%E3%81%A6-m-1-2026-%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A/id1681035454?i=1000809016848"
+    }
+  ]
+}

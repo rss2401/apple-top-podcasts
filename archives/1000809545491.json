@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "Hank Smith & John Bytheway",
+      "id": "1000809545491",
+      "name": "Matthew 1; Luke 1 • Dr. Richard Holzapfel • Dec 28–Jan 3 • Come, Follow Me 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/20/3a/d5/203ad5c2-9e03-440d-d520-10e747e0a9b6/mza_2691834443635883435.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Christianity"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/matthew-1-luke-1-dr-richard-holzapfel-dec-28-jan-3/id1545433056?i=1000809545491"
+    }
+  ]
+}

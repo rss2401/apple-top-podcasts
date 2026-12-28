@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "Alexandre Mars",
+      "id": "1000809628817",
+      "name": "Yvan Attal : de vendeur de jeans à acteur chez Spielberg, un destin inattendu",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9d/82/4b/9d824bb7-5d0f-d154-d690-77142886e77b/mza_2964250845619600241.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/yvan-attal-de-vendeur-de-jeans-%C3%A0-acteur-chez/id1449979526?i=1000809628817"
+    }
+  ]
+}

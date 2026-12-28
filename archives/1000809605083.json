@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "Bérengère Bonte",
+      "id": "1000809605083",
+      "name": "Peut-on vraiment protéger nos sociétés hyperconnectées et nos démocraties contre les cyberattaques ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/30/9c/48/309c4822-b56b-a5d3-31e0-d90bb9d2039b/mza_2777989454552736795.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/peut-on-vraiment-prot%C3%A9ger-nos-soci%C3%A9t%C3%A9s-hyperconnect%C3%A9es/id114880097?i=1000809605083"
+    }
+  ]
+}

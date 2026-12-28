@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "TBS RADIO",
+      "id": "1000809471617",
+      "name": "性的技能向上はぬ〜ん合宿",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/62/0b/69620b26-b9a4-d295-6bb6-b20c52cf95a0/mza_16303464997215541275.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%80%A7%E7%9A%84%E6%8A%80%E8%83%BD%E5%90%91%E4%B8%8A%E3%81%AF%E3%81%AC-%E3%82%93%E5%90%88%E5%AE%BF/id1572229955?i=1000809471617"
+    }
+  ]
+}

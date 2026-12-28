@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "J-WAVE",
+      "id": "1000809652417",
+      "name": "平野のMVF72026！フレンチ食べたい2026！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/a5/93/8ba593f8-0c4c-3830-f57e-57835566db2f/mza_18397280052365579161.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "フード"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E5%B9%B3%E9%87%8E%E3%81%AEmvf72026-%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81%E9%A3%9F%E3%81%B9%E3%81%9F%E3%81%842026/id1805510525?i=1000809652417"
+    }
+  ]
+}

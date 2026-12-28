@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "TBS RADIO",
+      "id": "1000809587834",
+      "name": "2026.12. 27「2026年 総集編」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/04/da/0104da6a-58e9-956d-c199-3733d9e010ad/mza_7573759602444866541.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "レジャー",
+          "url": "https://itunes.apple.com/jp/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2026-12-27-2026%E5%B9%B4-%E7%B7%8F%E9%9B%86%E7%B7%A8/id1647482386?i=1000809587834"
+    }
+  ]
+}

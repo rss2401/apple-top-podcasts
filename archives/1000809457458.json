@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 76,
+      "artistName": "Europe 1",
+      "id": "1000809457458",
+      "name": "TOP 5 : 3ème place - Badre Fakir, vengeance familiale",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/e7/bb/94e7bb52-33f5-4f31-51f8-9a3625a412ea/mza_8478580221432037081.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/top-5-3%C3%A8me-place-badre-fakir-vengeance-familiale/id1146402624?i=1000809457458"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "Drop Dead Serious With Ashleigh Banfield",
+      "id": "1000809629040",
+      "name": "College Romance Turns Deadly: Ole Miss Student Found Dead at a Secluded Lake | Ally Kostial",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d3/d4/02/d3d40217-ecd2-0f77-36c6-68996ced6bd8/mza_17447963891807331980.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/college-romance-turns-deadly-ole-miss-student-found/id1749169659?i=1000809629040"
+    }
+  ]
+}

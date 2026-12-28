@@ -1,0 +1,41 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "WNYC Studios and The New Yorker",
+      "id": "1000809603972",
+      "name": "America at 250: A View from Britain, with “The Rest Is History”",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/21/2b/57212bb1-c69b-0464-aa4e-aeaadc5a68cb/mza_17903608456161515995.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/america-at-250-a-view-from-britain-with-the-rest-is-history/id1050430296?i=1000809603972"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "WNYC Studios and The New Yorker",
+      "id": "1000809603972",
+      "name": "America at 250: A View from Britain, with “The Rest Is History”",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/21/2b/57212bb1-c69b-0464-aa4e-aeaadc5a68cb/mza_17903608456161515995.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/america-at-250-a-view-from-britain-with-the-rest-is-history/id1050430296?i=1000809603972"
+    }
+  ]
+}

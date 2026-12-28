@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "商业就是这样",
+      "id": "1000809674597",
+      "name": "城市就是这样 23 | 高崎机场搬走之后，厦门还能变多大？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/00/a1/8100a107-d5d0-025b-0467-ab14e5e84463/mza_8338424597865304845.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投资"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%9F%8E%E5%B8%82%E5%B0%B1%E6%98%AF%E8%BF%99%E6%A0%B7-23-%E9%AB%98%E5%B4%8E%E6%9C%BA%E5%9C%BA%E6%90%AC%E8%B5%B0%E4%B9%8B%E5%90%8E-%E5%8E%A6%E9%97%A8%E8%BF%98%E8%83%BD%E5%8F%98%E5%A4%9A%E5%A4%A7/id1552904790?i=1000809674597"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "大观天下志",
+      "id": "1000809045133",
+      "name": "Vol.299｜施展×窦文涛：我们都是远道而来的人",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/45/55/88455527-b38c-59ed-d77b-377334c36376/mza_908018786144137451.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "历史",
+          "url": "https://itunes.apple.com/cn/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-299-%E6%96%BD%E5%B1%95-%E7%AA%A6%E6%96%87%E6%B6%9B-%E6%88%91%E4%BB%AC%E9%83%BD%E6%98%AF%E8%BF%9C%E9%81%93%E8%80%8C%E6%9D%A5%E7%9A%84%E4%BA%BA/id1533768416?i=1000809045133"
+    }
+  ]
+}

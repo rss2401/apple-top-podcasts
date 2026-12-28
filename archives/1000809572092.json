@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "The Daily Beast, Joanna Coles",
+      "id": "1000809572092",
+      "name": "I Know Truth Behind Trump’s Delusional Christmas",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/05/12/ca051298-3776-edd2-c4bd-707aa505b938/mza_2247227844897792755.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/i-know-truth-behind-trumps-delusional-christmas/id1508202790?i=1000809572092"
+    }
+  ]
+}

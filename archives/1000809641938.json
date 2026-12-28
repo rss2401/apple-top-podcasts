@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Mamamia Podcasts",
+      "id": "1000809641938",
+      "name": "Joe Was Sitting On A Bali Beach When The Bomb Detonated Beside Him",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ed/d4/91/edd4910a-3355-c32e-120c-c9f278d8bd8d/mza_6994046313604016997.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/gb/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/joe-was-sitting-on-a-bali-beach-when-the-bomb/id1469153910?i=1000809641938"
+    }
+  ]
+}
