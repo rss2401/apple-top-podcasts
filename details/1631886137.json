@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1631886137,
+      "trackId": 1631886137,
+      "artistName": "RMC Crime",
+      "collectionName": "Faites entrer l'accusé",
+      "trackName": "Faites entrer l'accusé",
+      "collectionCensoredName": "Faites entrer l'accusé",
+      "trackCensoredName": "Faites entrer l'accusé",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/faites-entrer-laccus%C3%A9/id1631886137?uo=4",
+      "feedUrl": "https://feeds.simplecast.com/qyoua0GI",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/faites-entrer-laccus%C3%A9/id1631886137?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/5e/1a/205e1a8a-c4c3-449c-c70b-621869ccb907/mza_14112288925394124836.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/5e/1a/205e1a8a-c4c3-449c-c70b-621869ccb907/mza_14112288925394124836.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/5e/1a/205e1a8a-c4c3-449c-c70b-621869ccb907/mza_14112288925394124836.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2024-07-17T10:10:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 137,
+      "trackTimeMillis": 1694,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Criminologie",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/5e/1a/205e1a8a-c4c3-449c-c70b-621869ccb907/mza_14112288925394124836.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1488",
+        "26",
+        "1487"
+      ],
+      "genres": [
+        "Criminologie",
+        "Podcasts",
+        "Histoire"
+      ]
+    }
+  ]
+}

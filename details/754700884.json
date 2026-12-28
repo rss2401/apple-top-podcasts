@@ -1,0 +1,51 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 338832138,
+      "collectionId": 754700884,
+      "trackId": 754700884,
+      "artistName": "Sky Sports",
+      "collectionName": "Sky Sports Cricket Podcast",
+      "trackName": "Sky Sports Cricket Podcast",
+      "collectionCensoredName": "Sky Sports Cricket Podcast",
+      "trackCensoredName": "Sky Sports Cricket Podcast",
+      "artistViewUrl": "https://podcasts.apple.com/gb/artist/sky-sports/338832138?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/sky-sports-cricket-podcast/id754700884?uo=4",
+      "feedUrl": "https://feeds.captivate.fm/sky-sports-cricket/",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/sky-sports-cricket-podcast/id754700884?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/70/99/a67099a7-246c-4658-a36a-6576129cf473/mza_12941816727354318443.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/70/99/a67099a7-246c-4658-a36a-6576129cf473/mza_12941816727354318443.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/70/99/a67099a7-246c-4658-a36a-6576129cf473/mza_12941816727354318443.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-27T16:15:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 899,
+      "trackTimeMillis": 1053,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Cricket",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/70/99/a67099a7-246c-4658-a36a-6576129cf473/mza_12941816727354318443.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1554",
+        "26",
+        "1545",
+        "1489",
+        "1529"
+      ],
+      "genres": [
+        "Cricket",
+        "Podcasts",
+        "Sport",
+        "News",
+        "Sports News"
+      ]
+    }
+  ]
+}

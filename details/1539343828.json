@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1539343828,
+      "trackId": 1539343828,
+      "artistName": "Stuart Blues",
+      "collectionName": "British Murders with Stuart Blues",
+      "trackName": "British Murders with Stuart Blues",
+      "collectionCensoredName": "British Murders with Stuart Blues",
+      "trackCensoredName": "British Murders with Stuart Blues",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/british-murders-with-stuart-blues/id1539343828?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/67c198ecc003bff532f5476d",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/british-murders-with-stuart-blues/id1539343828?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/03/11/be031173-b48c-9b32-5943-559143348793/mza_15661434579759229870.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/03/11/be031173-b48c-9b32-5943-559143348793/mza_15661434579759229870.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/03/11/be031173-b48c-9b32-5943-559143348793/mza_15661434579759229870.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-28T00:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 437,
+      "trackTimeMillis": 1244,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "True Crime",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/be/03/11/be031173-b48c-9b32-5943-559143348793/mza_15661434579759229870.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1488",
+        "26",
+        "1487"
+      ],
+      "genres": [
+        "True Crime",
+        "Podcasts",
+        "History"
+      ]
+    }
+  ]
+}

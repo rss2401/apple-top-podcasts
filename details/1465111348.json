@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "artistId": 140150150,
+      "collectionId": 1465111348,
+      "trackId": 1465111348,
+      "artistName": "RTL",
+      "collectionName": "Les voix du crime",
+      "trackName": "Les voix du crime",
+      "collectionCensoredName": "Les voix du crime",
+      "trackCensoredName": "Les voix du crime",
+      "artistViewUrl": "https://podcasts.apple.com/fr/artist/rtl/140150150?uo=4",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/les-voix-du-crime/id1465111348?uo=4",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/ff5d679f-7715-44f3-840a-08858189e727.xml",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/les-voix-du-crime/id1465111348?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ed/38/51/ed38510d-8f70-4d6c-4d07-96a2bfc6035c/mza_11865040766657440296.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ed/38/51/ed38510d-8f70-4d6c-4d07-96a2bfc6035c/mza_11865040766657440296.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ed/38/51/ed38510d-8f70-4d6c-4d07-96a2bfc6035c/mza_11865040766657440296.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-24T01:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 101,
+      "trackTimeMillis": 2150,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Criminologie",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ed/38/51/ed38510d-8f70-4d6c-4d07-96a2bfc6035c/mza_11865040766657440296.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1488",
+        "26"
+      ],
+      "genres": [
+        "Criminologie",
+        "Podcasts"
+      ]
+    }
+  ]
+}

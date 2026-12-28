@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 6841024093,
+      "trackId": 6841024093,
+      "artistName": "ARD",
+      "collectionName": "Machtmotive",
+      "trackName": "Machtmotive",
+      "collectionCensoredName": "Machtmotive",
+      "trackCensoredName": "Machtmotive",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/machtmotive/id6841024093?uo=4",
+      "feedUrl": "https://www.inforadio.de/podcast/feeds/machtmotive/machtmotive.xml/feed=podcast.xml",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/machtmotive/id6841024093?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/b1/e7/5ab1e7c9-8e94-c8be-a424-c3a16c998be2/mza_1649225155616445944.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/b1/e7/5ab1e7c9-8e94-c8be-a424-c3a16c998be2/mza_1649225155616445944.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/b1/e7/5ab1e7c9-8e94-c8be-a424-c3a16c998be2/mza_1649225155616445944.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-20T23:05:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 6,
+      "trackTimeMillis": 2558,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Politik",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/b1/e7/5ab1e7c9-8e94-c8be-a424-c3a16c998be2/mza_1649225155616445944.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1527",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "Politik",
+        "Podcasts",
+        "Nachrichten"
+      ]
+    }
+  ]
+}

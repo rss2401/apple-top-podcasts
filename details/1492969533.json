@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1492969533,
+      "trackId": 1492969533,
+      "artistName": "Stefan Schulz und Wolfgang M. Schmitt",
+      "collectionName": "Die Neuen Zwanziger",
+      "trackName": "Die Neuen Zwanziger",
+      "collectionCensoredName": "Die Neuen Zwanziger",
+      "trackCensoredName": "Die Neuen Zwanziger",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/die-neuen-zwanziger/id1492969533?uo=4",
+      "feedUrl": "https://anchor.fm/s/11a9b9a54/podcast/rss",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/die-neuen-zwanziger/id1492969533?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/6b/8d/186b8dc4-8cea-6866-bad7-84fd38415cdc/mza_13755267297589697386.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/6b/8d/186b8dc4-8cea-6866-bad7-84fd38415cdc/mza_13755267297589697386.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/6b/8d/186b8dc4-8cea-6866-bad7-84fd38415cdc/mza_13755267297589697386.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-27T05:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 295,
+      "trackTimeMillis": 16709,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Kommentare",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/6b/8d/186b8dc4-8cea-6866-bad7-84fd38415cdc/mza_13755267297589697386.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1530",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "Kommentare",
+        "Podcasts",
+        "Nachrichten"
+      ]
+    }
+  ]
+}

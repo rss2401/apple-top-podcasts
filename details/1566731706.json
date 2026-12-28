@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1566731706,
+      "trackId": 1566731706,
+      "artistName": "Victor Davis Hanson | The Daily Signal",
+      "collectionName": "Victor Davis Hanson: In His Own Words",
+      "trackName": "Victor Davis Hanson: In His Own Words",
+      "collectionCensoredName": "Victor Davis Hanson: In His Own Words",
+      "trackCensoredName": "Victor Davis Hanson: In His Own Words",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/victor-davis-hanson-in-his-own-words/id1566731706?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/THEDAILYSIGNAL2043100319",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/victor-davis-hanson-in-his-own-words/id1566731706?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-25T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 392,
+      "trackTimeMillis": 4286,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "News Commentary",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1530",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "News Commentary",
+        "Podcasts",
+        "News"
+      ]
+    }
+  ]
+}
