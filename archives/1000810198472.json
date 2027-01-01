@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "商业就是这样",
+      "id": "1000810198472",
+      "name": "Vol.288 2026失意大公司·全球篇",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/00/a1/8100a107-d5d0-025b-0467-ab14e5e84463/mza_8338424597865304845.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投资"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-288-2026%E5%A4%B1%E6%84%8F%E5%A4%A7%E5%85%AC%E5%8F%B8-%E5%85%A8%E7%90%83%E7%AF%87/id1552904790?i=1000810198472"
+    }
+  ]
+}

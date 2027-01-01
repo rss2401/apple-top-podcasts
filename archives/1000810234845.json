@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "Thomas Pfaff",
+      "id": "1000810234845",
+      "name": "Wie war das Leben vor 200 Jahren? Die Welt im Jahr 1826",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/50/62/fb506202-f13f-8998-d250-52addfe3c695/mza_12374648018820027190.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wie-war-das-leben-vor-200-jahren-die-welt-im-jahr-1826/id206817194?i=1000810234845"
+    }
+  ]
+}

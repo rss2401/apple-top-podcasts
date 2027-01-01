@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 4,
+      "artistName": "Guillaume Pley",
+      "id": "1000810097153",
+      "name": "BRUNO LE MAIRE, L’ANCIEN MINISTRE DE L’ÉCONOMIE, BALANCE TOUT : S*XE, MANIGANCES ET TRAHISONS…",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/ea/43/10ea4307-7b3e-5b9e-ad01-7005caf69a5f/mza_5735938819504065342.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/bruno-le-maire-lancien-ministre-de-l%C3%A9conomie-balance/id1691740320?i=1000810097153"
+    }
+  ]
+}

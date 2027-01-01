@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "Andy Frisella",
+      "id": "1000809936522",
+      "name": "1090. Andy & DJ CTI: Trump Announces 'Precision Strike' On Cuba, Deadly Shooting At California Sikh Temple & California Blames Trump's Immigration Crackdown For Population Loss",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/55/21/67/55216775-731a-1a0b-6c2a-81923902f058/mza_11706571282358600140.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Entrepreneurship"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/1090-andy-dj-cti-trump-announces-precision-strike-on/id1012570406?i=1000809936522"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202607",
@@ -13,6 +13,19 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource115/v4/c4/f8/42/c4f842c8-3cab-f12c-036c-cd03fede0a80/358587ff-4f90-47ce-be78-b61687c01213.jpg/100x100bb.png",
       "genres": [],
       "url": "https://podcasts.apple.com/gb/channel/dr-hyman/id6442583425"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcast-channels",
+      "rank": 99,
+      "id": "6442583425",
+      "name": "Dr. Hyman+",
+      "kind": "podcast-channels",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource115/v4/c4/f8/42/c4f842c8-3cab-f12c-036c-cd03fede0a80/358587ff-4f90-47ce-be78-b61687c01213.jpg/100x100bb.png",
+      "genres": [],
+      "url": "https://podcasts.apple.com/us/channel/dr-hyman/id6442583425"
     }
   ]
 }

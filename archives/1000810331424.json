@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 77,
+      "artistName": "Rei Ueda",
+      "id": "1000810331424",
+      "name": "#343　年末年始の駅伝注目ポイント（ニューイヤー駅伝編）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/73/e4/6d/73e46d3f-c958-b7c2-523e-cf69a80444e6/mza_446991818802659201.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ランニング"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/343-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E9%A7%85%E4%BC%9D%E6%B3%A8%E7%9B%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88-%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%A4%E3%83%BC%E9%A7%85%E4%BC%9D%E7%B7%A8/id1521664487?i=1000810331424"
+    }
+  ]
+}

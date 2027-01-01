@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Bababam",
+      "id": "1000804004826",
+      "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (1/4) : un appel qui fait basculer le destin",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/03/6c/9f036cff-66db-a7be-5949-b827b536f02a/mza_10312917169995733543.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804004826"
+    }
+  ]
+}

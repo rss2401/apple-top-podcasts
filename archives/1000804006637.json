@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 46,
+      "artistName": "Bababam",
+      "id": "1000804006637",
+      "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (4/4) : avouer l’inavouable ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/8f/53/b08f5335-275e-9ec2-d420-a8fc0d2f5026/mza_11602165080319898247.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804006637"
+    }
+  ]
+}

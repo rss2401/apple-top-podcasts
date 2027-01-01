@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 11,
+      "artistName": "BFM",
+      "id": "1000810338253",
+      "name": "L'intégrale de L'After Foot du jeudi 31 décembre 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/62/36/1b6236c8-db2b-0fa7-8530-b1691607962a/mza_8114194240759444394.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-de-lafter-foot-du-jeudi-31-d%C3%A9cembre-2026/id140644703?i=1000810338253"
+    }
+  ]
+}

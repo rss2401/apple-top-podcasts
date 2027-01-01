@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 57,
+      "artistName": "TBS RADIO",
+      "id": "1000810130741",
+      "name": "★143【ＡＴ】内村さんと草野球",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/8f/d0/7f8fd054-b279-75ad-958b-03f409f72d71/mza_12303180954735712109.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/143-%EF%BD%81%EF%BD%94-%E5%86%85%E6%9D%91%E3%81%95%E3%82%93%E3%81%A8%E8%8D%89%E9%87%8E%E7%90%83/id1679747605?i=1000810130741"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 67,
+      "artistName": "Benjamin Brillaud",
+      "id": "1000810272822",
+      "name": "Les ambitieuses conquêtes islamiques - NOTA BENE",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9d/c3/58/9dc35859-a297-cd95-4cd3-0f3c5d87c64b/mza_14136099889031166422.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/les-ambitieuses-conqu%C3%AAtes-islamiques-nota-bene/id1573434643?i=1000810272822"
+    }
+  ]
+}

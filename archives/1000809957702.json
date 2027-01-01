@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "History Hit",
+      "id": "1000809957702",
+      "name": "Why Can't The U.S Leave Cuba Alone?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/b9/b3/b4b9b3f4-404d-d551-377f-15d430d6ae7f/mza_13081581426279820752.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "History",
+          "url": "https://itunes.apple.com/gb/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/why-cant-the-u-s-leave-cuba-alone/id1042631089?i=1000809957702"
+    }
+  ]
+}

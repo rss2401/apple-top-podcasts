@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 96,
+      "artistName": "ラジオNIKKEI",
+      "id": "1752041501",
+      "name": "NIKKEIで深読み 中国経済の真相",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "ニュース",
+          "url": "https://itunes.apple.com/jp/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/nikkei%E3%81%A7%E6%B7%B1%E8%AA%AD%E3%81%BF-%E4%B8%AD%E5%9B%BD%E7%B5%8C%E6%B8%88%E3%81%AE%E7%9C%9F%E7%9B%B8/id1752041501"
+    }
+  ]
+}

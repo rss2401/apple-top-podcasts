@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "Brose, Maximilian; Metz, Moritz",
+      "id": "1000810284258",
+      "name": "Kritik und Hack: KI auf dem 40. Chaos Communication Congress",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/f4/4f/36f44fb1-ae39-c5c7-9662-020e8193b729/mza_7815842258554622700.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/kritik-und-hack-ki-auf-dem-40-chaos-communication-congress/id1697851853?i=1000810284258"
+    }
+  ]
+}

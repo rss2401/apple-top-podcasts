@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Les Echos",
+      "id": "1000810300850",
+      "name": "« La France à Macron » (4/5) - Tibo Inshape ou la politique à l'ère des réseaux sociaux",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/47/3a/a6473a7e-7491-ec3c-e36c-9261c7458f7c/mza_13520862772263775290.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-france-%C3%A0-macron-4-5-tibo-inshape-ou-la-politique/id1460685072?i=1000810300850"
+    }
+  ]
+}

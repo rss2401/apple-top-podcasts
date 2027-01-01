@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "Radio Classique",
+      "id": "1000810122656",
+      "name": "Le prince impérial, fils de Napoléon III et Eugénie, enfant choyé puis malmené par l'histoire",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/87/90/97/8790979f-0e94-4daf-9795-b9dcca0c575c/mza_9214942121276263556.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-prince-imp%C3%A9rial-fils-de-napol%C3%A9on-iii-et-eug%C3%A9nie/id1434297164?i=1000810122656"
+    }
+  ]
+}

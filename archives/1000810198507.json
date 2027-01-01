@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "Tanina Rottmann & Peter Gellner",
+      "id": "1000810198507",
+      "name": "Tatort Krankenhaus - der Holzsplitter",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/c2/0e/68c20ed1-fcc9-82f8-a292-ef59590f749c/mza_3417164512852754729.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Medizin"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/tatort-krankenhaus-der-holzsplitter/id1734632250?i=1000810198507"
+    }
+  ]
+}

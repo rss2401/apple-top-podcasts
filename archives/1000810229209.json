@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 6,
+      "artistName": "Micky Beisenherz & Studio Bummens",
+      "id": "1000810229209",
+      "name": "What the PhuQuoc? (Traumschiff Spezial mit Jakob Lundt)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/85/71/988571d5-dcd4-7064-cb9d-dd3cfd10aa5c/mza_2508937546802048575.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/what-the-phuquoc-traumschiff-spezial-mit-jakob-lundt/id1505993848?i=1000810229209"
+    }
+  ]
+}

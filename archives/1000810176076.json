@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "All-In Podcast, LLC",
+      "id": "1000810176076",
+      "name": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/8f/9b/5c8f9bca-318d-8b55-5cbb-6a176585c991/mza_7123923344196400994.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1318",
+          "name": "Technology",
+          "url": "https://itunes.apple.com/us/genre/id1318"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/all-ins-2026-bestie-awards-and-reactions-to-the/id1502871393?i=1000810176076"
+    }
+  ]
+}

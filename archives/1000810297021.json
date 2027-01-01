@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "Achim Bogdahn",
+      "id": "1000810297021",
+      "name": "Heike Cleve, Inselpolizistin: Lieber schwimmen als Disco",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/17/9a/ac179afa-7913-9d2d-1ad9-91cce7bc2dfb/mza_18330429271478312663.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Tagebücher"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/heike-cleve-inselpolizistin-lieber-schwimmen-als-disco/id275135319?i=1000810297021"
+    }
+  ]
+}

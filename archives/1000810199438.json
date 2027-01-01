@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "Adrian Franke & Christoph Kröger / RTL +",
+      "id": "1000810199438",
+      "name": "NFL WEEK 17 PREVIEW",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b8/0b/e7/b80be708-72a0-6d19-472b-596defb62a13/mza_12568157574222275722.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "American Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/nfl-week-17-preview/id1373513615?i=1000810199438"
+    }
+  ]
+}

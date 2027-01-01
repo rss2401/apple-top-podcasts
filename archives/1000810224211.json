@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "Julep Studios True Crime",
+      "id": "1000810224211",
+      "name": "#18 Die Dachluke öffnet sich jede Nacht von allein - Der Spuk lässt Jackie nicht los",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/80/02/df800250-020b-c7d8-0cb7-74aba6ef77c4/mza_15621174411144400320.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/18-die-dachluke-%C3%B6ffnet-sich-jede-nacht-von-allein-der/id1512453641?i=1000810224211"
+    }
+  ]
+}

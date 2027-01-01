@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 94,
+      "artistName": "三好坏男孩",
+      "id": "1448447486",
+      "name": "三好坏男孩",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4d/9a/56/4d9a564d-b446-9cbc-3754-8beb94e192c1/mza_9526442514678537825.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "喜剧",
+          "url": "https://itunes.apple.com/cn/genre/id1303"
+        },
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%89%E5%A5%BD%E5%9D%8F%E7%94%B7%E5%AD%A9/id1448447486"
+    }
+  ]
+}

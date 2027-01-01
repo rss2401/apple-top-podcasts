@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "Barstool Sports",
+      "id": "1000810070623",
+      "name": "Week 17 Picks And Preview, Lions Win MNF, Tom Fornelli In Studio Talking CFP + Jerry Jones Has Lost It",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/19/e7/56/19e756c7-5cc3-1145-41e7-c2cff35055f4/mza_1774548079410697319.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/week-17-picks-and-preview-lions-win-mnf-tom-fornelli/id1089022756?i=1000810070623"
+    }
+  ]
+}

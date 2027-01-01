@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "The Pioneer",
+      "id": "1000810216868",
+      "name": "Die 20 Köpfe des Jahres 2026",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b9/34/af/b934af80-78b2-0ce5-dcea-5c56e46326f4/mza_5474662132698424789.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Nachrichten des Tages"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-20-k%C3%B6pfe-des-jahres-2026/id1428670057?i=1000810216868"
+    }
+  ]
+}

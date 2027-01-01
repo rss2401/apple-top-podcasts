@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "France Télévisions",
+      "id": "1000810330738",
+      "name": "Impôts, banques, élections… La France frappée par les cyberattaques - Vos questions sms -",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/a4/26/fca42617-991f-ba0f-47b7-af9baa40aaae/mza_12731049941472125456.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/imp%C3%B4ts-banques-%C3%A9lections-la-france-frapp%C3%A9e-par-les/id1438726711?i=1000810330738"
+    }
+  ]
+}

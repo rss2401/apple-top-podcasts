@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Marketplace",
+      "id": "1000810352531",
+      "name": "New year, new tariff",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ee/44/0d/ee440d7c-887b-38f1-63c0-cd234b1421ca/mza_4355850067548659770.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/new-year-new-tariff/id201853034?i=1000810352531"
+    }
+  ]
+}

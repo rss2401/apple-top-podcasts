@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 46,
+      "artistName": "Robert Hofmann, David Hain",
+      "id": "1000810278294",
+      "name": "FIN - #293",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b8/68/0e/b8680ee0-e190-625f-c49d-e5ec3a1ab5ed/mza_14219104284183571722.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Filmrezensionen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/fin-293/id1550591470?i=1000810278294"
+    }
+  ]
+}

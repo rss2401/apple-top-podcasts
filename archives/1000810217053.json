@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "Nora Hamzawi",
+      "id": "1000810217053",
+      "name": "Episode spécial fêtes avec Jérémy Ferrari et Tristan Lopin 2/2",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/75/be/5d75be32-60f9-97c2-30f8-51164e06d344/mza_14770211033331005652.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/episode-sp%C3%A9cial-f%C3%AAtes-avec-j%C3%A9r%C3%A9my-ferrari-et-tristan/id1877628982?i=1000810217053"
+    }
+  ]
+}

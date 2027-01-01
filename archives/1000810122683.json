@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 81,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000810122683",
+      "name": "L'INTÉGRALE - Marcel Petiot : le docteur Satan",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/d7/8d/abd78d1a-7139-a00d-260b-f2e6a2bf268c/mza_11834049147519694921.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-marcel-petiot-le-docteur-satan/id389542173?i=1000810122683"
+    }
+  ]
+}

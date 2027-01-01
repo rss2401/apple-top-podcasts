@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 8,
   "results": [
     {
       "month": "202604",
@@ -127,6 +127,26 @@
       "mediaType": "podcasts",
       "feed": "top-podcasts",
       "rank": 34,
+      "artistName": "Jenny",
+      "id": "520986449",
+      "name": "潘吉Jenny告诉你|学英语聊美国",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ea/b1/6e/eab16e05-bf61-45bc-aaac-9f28bb409f75/mza_4277471578573431327.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1304",
+          "name": "教育",
+          "url": "https://itunes.apple.com/cn/genre/id1304"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E6%BD%98%E5%90%89jenny%E5%91%8A%E8%AF%89%E4%BD%A0-%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%81%8A%E7%BE%8E%E5%9B%BD/id520986449"
+    },
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 39,
       "artistName": "Jenny",
       "id": "520986449",
       "name": "潘吉Jenny告诉你|学英语聊美国",

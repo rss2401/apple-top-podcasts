@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "TED",
+      "id": "1000810304477",
+      "name": "How I set myself free | Keke Palmer (re-release)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/71/c1/e571c173-1318-97e9-b58c-4b1761d915ff/mza_17705537765446860808.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/how-i-set-myself-free-keke-palmer-re-release/id160904630?i=1000810304477"
+    }
+  ]
+}

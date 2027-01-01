@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 2,
+      "artistName": "声动活泼",
+      "id": "1000810198116",
+      "name": "手机将退出 2027 年「国补」，古驰母公司 CEO 将大客户比作奶牛",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "创业"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E6%89%8B%E6%9C%BA%E5%B0%86%E9%80%80%E5%87%BA-2027-%E5%B9%B4-%E5%9B%BD%E8%A1%A5-%E5%8F%A4%E9%A9%B0%E6%AF%8D%E5%85%AC%E5%8F%B8-ceo-%E5%B0%86%E5%A4%A7%E5%AE%A2%E6%88%B7%E6%AF%94%E4%BD%9C%E5%A5%B6%E7%89%9B/id1573189055?i=1000810198116"
+    }
+  ]
+}

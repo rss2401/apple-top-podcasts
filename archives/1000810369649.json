@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "TRIPLEONE",
+      "id": "1000810369649",
+      "name": "番外編「2027年、新春おしゃべり回！」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/1b/ca/4f1bca6a-c796-74a4-951e-19914851f757/mza_8957331240476697220.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%95%AA%E5%A4%96%E7%B7%A8-2027%E5%B9%B4-%E6%96%B0%E6%98%A5%E3%81%8A%E3%81%97%E3%82%83%E3%81%B9%E3%82%8A%E5%9B%9E/id1652596456?i=1000810369649"
+    }
+  ]
+}

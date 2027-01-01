@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 36,
+      "artistName": "TBS RADIO",
+      "id": "1000810090819",
+      "name": "メールNO.1グランプリ2026開幕！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/3d/29/cd3d29df-ed94-3651-a062-ee1c415eb07c/mza_2088997298461643394.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%83%A1%E3%83%BC%E3%83%ABno-1%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA2026%E9%96%8B%E5%B9%95/id1651794945?i=1000810090819"
+    }
+  ]
+}

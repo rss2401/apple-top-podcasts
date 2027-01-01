@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "Plosive",
+      "id": "1000809886817",
+      "name": "Best of 2026: Part 1",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d5/6c/80/d56c8000-80fa-088d-696e-547f2eef78e8/mza_13163656003013048597.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comedy Interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/best-of-2026-part-1/id1442950743?i=1000809886817"
+    }
+  ]
+}

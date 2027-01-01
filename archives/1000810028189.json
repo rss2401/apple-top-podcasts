@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Louie Media",
+      "id": "1000810028189",
+      "name": "Amoureuse de l’amour",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/d4/f0/7ad4f0af-1d47-cb80-4ac1-78740780d1f4/mza_1989414946329178212.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Documentaire"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/amoureuse-de-lamour/id1534412600?i=1000810028189"
+    }
+  ]
+}

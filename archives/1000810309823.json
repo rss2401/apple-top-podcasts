@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Array",
+      "id": "1000810309823",
+      "name": "Weg zum Erfolg - Geduld, die lernbare Superkraft",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/7e/a3/5d7ea312-df7b-272e-a9e8-3681a27ab231/mza_17856136290425808668.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1304",
+          "name": "Bildung",
+          "url": "https://itunes.apple.com/de/genre/id1304"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/weg-zum-erfolg-geduld-die-lernbare-superkraft/id828868503?i=1000810309823"
+    }
+  ]
+}

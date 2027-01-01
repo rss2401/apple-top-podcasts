@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "お笑いラジオアプリGERA",
+      "id": "1000810272527",
+      "name": "#344 705熱海旅行",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/7d/00/c07d0081-3437-9016-a773-6b66abfadd63/mza_18110984219562165589.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/344-705%E7%86%B1%E6%B5%B7%E6%97%85%E8%A1%8C/id1786080582?i=1000810272527"
+    }
+  ]
+}

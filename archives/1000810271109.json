@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000810271109",
+      "name": "【青木理/タブレット純】2026年12月31日　JR秋葉原駅ホームのミルクスタンド 70年超の歴史に終止符",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7d/01/30/7d013026-d33e-2022-37b6-637d6d3ce347/mza_15663561777322726592.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E9%9D%92%E6%9C%A8%E7%90%86-%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E7%B4%94-2026%E5%B9%B412%E6%9C%8831%E6%97%A5-jr%E7%A7%8B%E8%91%89%E5%8E%9F%E9%A7%85%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%AE%E3%83%9F%E3%83%AB%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89-70%E5%B9%B4%E8%B6%85%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%AB%E7%B5%82%E6%AD%A2%E7%AC%A6/id1623140336?i=1000810271109"
+    }
+  ]
+}

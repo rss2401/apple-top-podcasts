@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "Ash Kelley & Alaina Urquhart",
+      "id": "1000810181902",
+      "name": "Episode Revisit: The Mysterious Murder of Julia Wallace (Parts 1, 2 & 3)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/gb/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/episode-revisit-the-mysterious-murder-of-julia/id1379959217?i=1000810181902"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 3,
+      "artistName": "Ash Kelley & Alaina Urquhart",
+      "id": "1000810181902",
+      "name": "Episode Revisit: The Mysterious Murder of Julia Wallace (Parts 1, 2 & 3)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-revisit-the-mysterious-murder-of-julia/id1379959217?i=1000810181902"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 47,
+      "artistName": "Financial Times",
+      "id": "1000810335743",
+      "name": "Brace yourselves for 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fe/d9/f2/fed9f2fc-6f96-d135-a361-5878698ca3c4/mza_1172847971990761957.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Investing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/brace-yourselves-for-2027/id1691284824?i=1000810335743"
+    }
+  ]
+}

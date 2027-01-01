@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "Gottwald",
+      "id": "1000810210714",
+      "name": "Silvester-Tipp: Todesschüsse von Brackwede",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f2/f9/7e/f2f97e8d-ecfd-d00c-daab-4086d7032fb2/mza_11146113855441136472.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/silvester-tipp-todessch%C3%BCsse-von-brackwede/id1652695876?i=1000810210714"
+    }
+  ]
+}

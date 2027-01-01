@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "Laurent Ruquier",
+      "id": "1000809812645",
+      "name": "L'INTÉGRALE - Le Best of du lundi 28 décembre 2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/e4/36/8ae436c2-4500-4aa6-c224-c15df80c30f4/mza_5870154843379716036.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actualité du divertissement"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-du-lundi-28-d%C3%A9cembre-2026/id369369012?i=1000809812645"
+    }
+  ]
+}

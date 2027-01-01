@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "WELT",
+      "id": "1000810227457",
+      "name": "Die Börsen-Hunde für 2027 und eine Schutz-Option für Euer Depot",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/ec/2a/abec2afb-88a0-3984-cd7b-d3f0ee700abe/mza_6539265140099686086.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-b%C3%B6rsen-hunde-f%C3%BCr-2027-und-eine-schutz-option-f%C3%BCr/id1549709271?i=1000810227457"
+    }
+  ]
+}

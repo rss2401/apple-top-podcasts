@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 97,
+      "artistName": "MEDITERRACE",
+      "id": "1000810342809",
+      "name": "【解説】2027年 運を引き寄せる3つの習慣！ 今年の運勢に乗る生き方とは？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4d/f4/1c/4df41ced-9ee4-cf4f-4f4b-232fb9997a35/mza_3858553269264455230.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "自己啓発"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E8%A7%A3%E8%AA%AC-2027%E5%B9%B4-%E9%81%8B%E3%82%92%E5%BC%95%E3%81%8D%E5%AF%84%E3%81%9B%E3%82%8B3%E3%81%A4%E3%81%AE%E7%BF%92%E6%85%A3-%E4%BB%8A%E5%B9%B4%E3%81%AE%E9%81%8B%E5%8B%A2%E3%81%AB%E4%B9%97%E3%82%8B%E7%94%9F%E3%81%8D%E6%96%B9%E3%81%A8%E3%81%AF/id1562207410?i=1000810342809"
+    }
+  ]
+}

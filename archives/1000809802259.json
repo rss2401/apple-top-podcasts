@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "Goalhanger",
+      "id": "1000809802259",
+      "name": "TRUMP STRIKES CUBA: What Happens Next?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/53/1a/29/531a2976-0236-e081-c2e9-af98cd4f0485/mza_17238438660105690910.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/trump-strikes-cuba-what-happens-next/id1743030473?i=1000809802259"
+    }
+  ]
+}

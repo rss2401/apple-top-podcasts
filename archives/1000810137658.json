@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "Matze Hielscher & Mit Vergnügen",
+      "id": "1000810137658",
+      "name": "Eure Lieblingsfolge 2026 – Verhandlungsexperte Matthias Schranner – Was ist die Kunst des Verhandelns?",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/de/9b/c6de9b74-d03c-92e2-910f-e06edd80a6ca/mza_8440273950696171226.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/eure-lieblingsfolge-2026-verhandlungsexperte-matthias/id1168045239?i=1000810137658"
+    }
+  ]
+}

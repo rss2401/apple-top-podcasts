@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 71,
+      "artistName": "Benoît Collombat, Cellule investigation de Radio France",
+      "id": "1000810229670",
+      "name": "Soupçons de management brutal à l'UNESCO / Comment l'aviation compte aggraver son bilan carbone",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/cd/e7/b5cde7e5-2ea7-73ca-c0b8-d99ed9e7c2e5/mza_2453432929797971904.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/soup%C3%A7ons-de-management-brutal-%C3%A0-lunesco-comment/id914113485?i=1000810229670"
+    }
+  ]
+}

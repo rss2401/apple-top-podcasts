@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 36,
+      "artistName": "Runaway Country with Alex Wagner",
+      "id": "1000808338284",
+      "name": "Alex Answers Anything and Everything (w. Ben Rhodes)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/f0/83/1ff083c5-9b07-9f82-776f-2fdeb06a2e14/mza_3067723768692309306.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/alex-answers-anything-and-everything-w-ben-rhodes/id1408796715?i=1000808338284"
+    }
+  ]
+}

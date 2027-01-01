@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "Paul Ronzheimer",
+      "id": "1000810222348",
+      "name": "Deutschlands Unterwelt brodelt. Mit Thomas Heise",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/18/38/8d18382b-b882-0be5-14d5-d013d15ae2f8/mza_5803350356731816557.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/deutschlands-unterwelt-brodelt-mit-thomas-heise/id1700432142?i=1000810222348"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 32,
+      "artistName": "Europe1",
+      "id": "1000810228630",
+      "name": "Marc Antoine, l'homme qui défia Rome - Rediffusion",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/26/13/0d/26130db9-826b-740e-25b0-f90cbc0d034a/mza_5882606674237931957.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/marc-antoine-lhomme-qui-d%C3%A9fia-rome-rediffusion/id423534806?i=1000810228630"
+    }
+  ]
+}

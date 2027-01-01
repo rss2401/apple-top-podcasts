@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "Sonia Kronlund",
+      "id": "1000810287156",
+      "name": "Entartages, l’humour comme \"arme de destruction massive\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/07/c2/c5/07c2c58f-7afb-eaa5-df93-7f06371a8318/mza_8186126405134833214.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/entartages-lhumour-comme-arme-de-destruction-massive/id160879442?i=1000810287156"
+    }
+  ]
+}

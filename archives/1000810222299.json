@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "J-WAVE",
+      "id": "1000810222299",
+      "name": "ケッキョク・チンジメ・2026！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/99/3d/cd/993dcdef-7bd8-c106-303e-49c1c00f3081/mza_17498050287006440943.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B1%E3%83%83%E3%82%AD%E3%83%A7%E3%82%AF-%E3%83%81%E3%83%B3%E3%82%B8%E3%83%A1-2026/id1738894910?i=1000810222299"
+    }
+  ]
+}

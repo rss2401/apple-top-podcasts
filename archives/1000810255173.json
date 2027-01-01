@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Guy Raz | Vox Media",
+      "id": "1000810255173",
+      "name": "Cotopaxi: Davis Smith. Two Llamas and a Brand Built to Give Back (2020)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/96/f6/1596f64d-347f-87b6-b5f2-04dcc079a598/mza_10725073278164213531.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/cotopaxi-davis-smith-two-llamas-and-a-brand-built/id1150510297?i=1000810255173"
+    }
+  ]
+}

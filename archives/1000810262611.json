@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "JAPAN FM NETWORK",
+      "id": "1000810262611",
+      "name": "◯14時台 『蓮見翔のラジオ流行ってない！？2026』",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d5/0a/53/d50a5338-eca0-2b33-818f-b69fd9f0a240/mza_3061736885329249436.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/14%E6%99%82%E5%8F%B0-%E8%93%AE%E8%A6%8B%E7%BF%94%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E6%B5%81%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84-2026/id1890383723?i=1000810262611"
+    }
+  ]
+}

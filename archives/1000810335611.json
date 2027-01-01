@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "Tanguy Pastureau",
+      "id": "1000810335611",
+      "name": "\"Réveillon 80\" : Tanguy Pastureau et ses invités finissent l'année 2026 sur RTL",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/3c/d4/543cd41b-6ef8-9d5c-7ee9-0711a55832d8/mza_15303775569072470204.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/r%C3%A9veillon-80-tanguy-pastureau-et-ses-invit%C3%A9s-finissent/id6804624781?i=1000810335611"
+    }
+  ]
+}

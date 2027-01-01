@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,31 @@
       "mediaType": "podcasts",
       "feed": "top-podcasts",
       "rank": 93,
+      "artistName": "Solveig Gode, Nicole Bastian, Anis Mičijević, Ben Mendelson, Aileen Bunte, Alex Möthe, Tami Holderried",
+      "id": "1527603577",
+      "name": "Handelsblatt Today – Der Finanzpodcast mit News zu Börse, Aktien und Geldanlage",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a1/ba/0d/a1ba0de5-4498-f430-b4c9-1ba3eab6afa7/mza_6549718415882804995.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        },
+        {
+          "genreId": "1321",
+          "name": "Wirtschaft",
+          "url": "https://itunes.apple.com/de/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/handelsblatt-today-der-finanzpodcast-mit-news-zu-b%C3%B6rse/id1527603577"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 67,
       "artistName": "Solveig Gode, Nicole Bastian, Anis Mičijević, Ben Mendelson, Aileen Bunte, Alex Möthe, Tami Holderried",
       "id": "1527603577",
       "name": "Handelsblatt Today – Der Finanzpodcast mit News zu Börse, Aktien und Geldanlage",

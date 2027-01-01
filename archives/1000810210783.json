@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 44,
+      "artistName": "Philippe Bouvard",
+      "id": "1000810210783",
+      "name": "L'intégrale du 11 novembre 1996",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/18/79/5a187965-0553-b8e8-25be-d9ebe3c1bc67/mza_16000641159695035738.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-du-11-novembre-1996/id1653946628?i=1000810210783"
+    }
+  ]
+}

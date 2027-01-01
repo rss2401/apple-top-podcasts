@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "Felix Lobrecht & Tommi Schmitt",
+      "id": "1000810027918",
+      "name": "#377 VORFREUDE",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/08/95/2b0895af-8e4e-7c5c-2e5e-aa34c5d84d4b/mza_14935254412836159024.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/377-vorfreude/id1292709842?i=1000810027918"
+    }
+  ]
+}

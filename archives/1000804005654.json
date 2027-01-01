@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 85,
+      "artistName": "Bababam",
+      "id": "1000804005654",
+      "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (2/4) : l’impensable découverte",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/2e/38/a02e38f0-fbd1-eb92-c5de-45ed94a98a09/mza_3841279711980817602.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804005654"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 20,
+      "artistName": "Morgan Absher",
+      "id": "1000810305010",
+      "name": "Best Reddit Stories of 2026!",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/af/bc/6dafbc6a-0e0c-923d-545c-119a9899012a/mza_445966818589895211.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/best-reddit-stories-of-2026/id1553199104?i=1000810305010"
+    }
+  ]
+}

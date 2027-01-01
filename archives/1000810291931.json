@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "Winamax",
+      "id": "1000810291931",
+      "name": "WFC -  LDC, CAN, Europe : les prédictions 2027 du WFC",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/cf/cd/fd/cfcdfdd1-0f1f-ce55-b4de-35b4b8371f43/mza_15510037799317435524.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/wfc-ldc-can-europe-les-pr%C3%A9dictions-2027-du-wfc/id1531278198?i=1000810291931"
+    }
+  ]
+}

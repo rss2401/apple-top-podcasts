@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 73,
+      "artistName": "Alex",
+      "id": "1000810195567",
+      "name": "#265 Bonusfolge: Der Feind im eigenen Haus X Puppies And Crime #02",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/52/59/da52598a-9feb-c1a7-3131-390afaa4b4d0/mza_4506016896837347881.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/265-bonusfolge-der-feind-im-eigenen-haus-x-puppies/id1440757388?i=1000810195567"
+    }
+  ]
+}

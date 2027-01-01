@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 76,
+      "artistName": "stern / Steffen Gassel, Moritz Gathmann, Christian Mölling",
+      "id": "1000810196972",
+      "name": "Das Jahr der US-Interventionen: \"Trump hat die eigene Militärmacht 2026 massiv überschätzt\"",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/e7/4c/8ae74cee-e3d2-b5a7-23cf-baa48f82475b/mza_160316165315674559.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/das-jahr-der-us-interventionen-trump-hat-die-eigene/id1613173261?i=1000810196972"
+    }
+  ]
+}

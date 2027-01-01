@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "Elena Gruschka & Lars Tönsfeuerborn",
+      "id": "1000810347552",
+      "name": "Jenny Pop - Verliebt in Pedro Pascal! Und: Love is Blind, Ayto, Promi Büßen und Vibes - find your fire.",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/74/5b/f9/745bf93a-5d79-ce0d-0288-734fc5bd05ae/mza_17449263005659715784.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/jenny-pop-verliebt-in-pedro-pascal-und-love-is-blind/id1214550333?i=1000810347552"
+    }
+  ]
+}

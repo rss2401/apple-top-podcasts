@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "Melanie Amann",
+      "id": "1000810232625",
+      "name": "Verbreiten Sie linke Propaganda über die Öffentlich-Rechtlichen, Georg Restle?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/43/2a/92/432a923a-19cf-acb5-a4bc-1c8d8210396e/mza_6426171711475134370.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/verbreiten-sie-linke-propaganda-%C3%BCber-die-%C3%B6ffentlich/id1896584907?i=1000810232625"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Netflix Japan",
+      "id": "1000810112128",
+      "name": "徳井義実 × 森本しんたろう × こたけ正義感 | ポッドフリックス -秘密の発信局- | Netflix Japan",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource221/v4/f6/6e/de/f66ede9f-788c-435d-4519-a352739d2322/88984d68-4673-4663-a006-915a2158d9f2.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "テレビ番組／映画",
+          "url": "https://itunes.apple.com/jp/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E5%BE%B3%E4%BA%95%E7%BE%A9%E5%AE%9F-%E6%A3%AE%E6%9C%AC%E3%81%97%E3%82%93%E3%81%9F%E3%82%8D%E3%81%86-%E3%81%93%E3%81%9F%E3%81%91%E6%AD%A3%E7%BE%A9%E6%84%9F-%E3%83%9D%E3%83%83%E3%83%89%E3%83%95%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9-%E7%A7%98%E5%AF%86%E3%81%AE%E7%99%BA%E4%BF%A1%E5%B1%80-netflix-japan/id1895688428?i=1000810112128"
+    }
+  ]
+}

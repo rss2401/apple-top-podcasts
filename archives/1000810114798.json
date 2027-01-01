@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 48,
+      "artistName": "刘飞&潇磊",
+      "id": "1000810114798",
+      "name": "No.59 年终震楼机｜中奖引发摩擦、AI 能演能骂、冷门生意开花、千年故人仍牵挂",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/91/d8/7b91d8f0-3e9f-6ffc-049d-884a839e6153/mza_6269877101523052423.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "商务",
+          "url": "https://itunes.apple.com/cn/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/no-59-%E5%B9%B4%E7%BB%88%E9%9C%87%E6%A5%BC%E6%9C%BA-%E4%B8%AD%E5%A5%96%E5%BC%95%E5%8F%91%E6%91%A9%E6%93%A6-ai-%E8%83%BD%E6%BC%94%E8%83%BD%E9%AA%82-%E5%86%B7%E9%97%A8%E7%94%9F%E6%84%8F%E5%BC%80%E8%8A%B1-%E5%8D%83%E5%B9%B4%E6%95%85%E4%BA%BA%E4%BB%8D%E7%89%B5%E6%8C%82/id1815654713?i=1000810114798"
+    }
+  ]
+}

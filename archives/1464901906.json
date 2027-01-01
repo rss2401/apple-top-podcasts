@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 100,
+      "artistName": "Hessischer Rundfunk",
+      "id": "1464901906",
+      "name": "Verurteilt! Der Gerichtspodcast",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/73/0a/1d730a1f-7c4e-8114-06ae-9f0dc283f0cb/mza_4277362665515920301.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/verurteilt-der-gerichtspodcast/id1464901906"
+    }
+  ]
+}

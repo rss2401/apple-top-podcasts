@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "Richard Hemmer und Daniel Meßner",
+      "id": "1000810076594",
+      "name": "GAG588: Die Katastrophe am Tay",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/92/c0/a492c0c3-c723-5391-ac2e-797f76d3b9bd/mza_2064188240608300321.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/gag588-die-katastrophe-am-tay/id1044844618?i=1000810076594"
+    }
+  ]
+}

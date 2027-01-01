@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 96,
+      "artistName": "iHeartPodcasts and Sports Talk 790 (WKRD-AM)",
+      "id": "1251078708",
+      "name": "KSR",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/us/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ksr/id1251078708"
+    }
+  ]
+}

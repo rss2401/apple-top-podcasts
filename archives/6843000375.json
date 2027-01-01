@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 4,
   "results": [
     {
       "month": "202612",
@@ -27,6 +27,46 @@
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
       "rank": 9,
+      "artistName": "NBC News",
+      "id": "6843000375",
+      "name": "The Jeweler",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/40/fb/e240fbba-06f9-0203-bb7a-eced0aea5c4e/mza_16072294333759836244.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-jeweler/id6843000375"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 21,
+      "artistName": "NBC News",
+      "id": "6843000375",
+      "name": "The Jeweler",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/40/fb/e240fbba-06f9-0203-bb7a-eced0aea5c4e/mza_16072294333759836244.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-jeweler/id6843000375"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 12,
       "artistName": "NBC News",
       "id": "6843000375",
       "name": "The Jeweler",

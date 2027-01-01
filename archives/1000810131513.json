@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 67,
+      "artistName": "Heike Borufka, Basti Red",
+      "id": "1000810131513",
+      "name": "Verurteilt! Rosenkrieg um Diamanten",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/4c/b8/234cb808-48e7-5022-d607-1249746ca53e/mza_247042108632800419.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/verurteilt-rosenkrieg-um-diamanten/id1464901906?i=1000810131513"
+    }
+  ]
+}

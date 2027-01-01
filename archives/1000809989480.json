@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "SiriusXM",
+      "id": "1000809989480",
+      "name": "Giggling about short nails, spelling bees, and shrimp cocktail",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/23/c6/bb23c6f7-828c-a0d5-aa5d-cb43f8b5fd92/mza_4344509202083157043.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/giggling-about-short-nails-spelling-bees-and-shrimp/id1536352412?i=1000809989480"
+    }
+  ]
+}

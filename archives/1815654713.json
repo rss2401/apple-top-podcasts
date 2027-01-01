@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 81,
+      "artistName": "刘飞&潇磊",
+      "id": "1815654713",
+      "name": "半拿铁·周刊",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/91/d8/7b91d8f0-3e9f-6ffc-049d-884a839e6153/mza_6269877101523052423.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "商务",
+          "url": "https://itunes.apple.com/cn/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%8D%8A%E6%8B%BF%E9%93%81-%E5%91%A8%E5%88%8A/id1815654713"
+    }
+  ]
+}

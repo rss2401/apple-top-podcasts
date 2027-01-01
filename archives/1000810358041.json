@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "MeidasTouch Network",
+      "id": "1000810358041",
+      "name": "Trump Just Bled It Dry...",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/0b/a3/630ba327-a210-caaf-860d-6ab142a19fa8/mza_12386377300668195667.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/us/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/trump-just-bled-it-dry/id1510240831?i=1000810358041"
+    }
+  ]
+}

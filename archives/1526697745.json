@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 94,
+      "artistName": "Patrick Bet David",
+      "id": "1526697745",
+      "name": "PBD Podcast",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/pbd-podcast/id1526697745"
+    }
+  ]
+}

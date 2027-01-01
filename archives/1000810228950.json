@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "France Télévisions",
+      "id": "1000810228950",
+      "name": "[Rediffusion] Intelligence Artificielle : faut-il croire à l’IApocalypse ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/b4/f7/c9b4f7f4-49c1-d064-5951-917212ceca7f/mza_6121735809895966224.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediffusion-intelligence-artificielle-faut-il-croire/id1591633548?i=1000810228950"
+    }
+  ]
+}

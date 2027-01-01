@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 35,
+      "artistName": "SWR",
+      "id": "1000743161547",
+      "name": "Feuerwerk – Zwischen Spektakel und Böllerverbot",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0b/e3/03/0be30374-147f-4132-0a09-ca1b2d76ccc5/mza_9045923029090268081.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/feuerwerk-zwischen-spektakel-und-b%C3%B6llerverbot/id104913043?i=1000743161547"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "Nukular Netzwerk",
+      "id": "1000810207805",
+      "name": "Episode 282: Jahresrückblick 2006 Teil 2 (Games + Top 100)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/2d/98/4e2d98a4-f463-9638-7b14-4ef6754d0d11/mza_18317598926728598640.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/episode-282-jahresr%C3%BCckblick-2006-teil-2-games-top-100/id902428743?i=1000810207805"
+    }
+  ]
+}

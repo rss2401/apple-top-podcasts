@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 97,
+      "artistName": "Gardé, Dominicus, Zaal",
+      "id": "1351207963",
+      "name": "Podcast ohne richtigen Namen",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        },
+        {
+          "genreId": "1502",
+          "name": "Freizeit",
+          "url": "https://itunes.apple.com/de/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/podcast-ohne-richtigen-namen/id1351207963"
+    }
+  ]
+}

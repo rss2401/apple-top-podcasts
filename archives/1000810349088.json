@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "Marinic, Jagoda",
+      "id": "1000810349088",
+      "name": "Giovanni di Lorenzo – Den Rechten nicht die Themen überlassen",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/e4/b0/4fe4b095-739c-4fbb-fa77-405993be86c2/mza_9861802987472967041.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/giovanni-di-lorenzo-den-rechten-nicht-die-themen-%C3%BCberlassen/id1565825200?i=1000810349088"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "Radio Classique",
+      "id": "1000810289260",
+      "name": "Vatel, le cuisinier qui s’est donné la mort pour n’avoir pas pu satisfaire Louis XIV",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/57/96/c557969b-dee8-338f-22ba-a7f7aa9e4268/mza_18411919017459470866.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/vatel-le-cuisinier-qui-sest-donn%C3%A9-la-mort-pour-navoir/id1434297164?i=1000810289260"
+    }
+  ]
+}

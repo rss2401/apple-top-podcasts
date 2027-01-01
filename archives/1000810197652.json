@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 7,
+      "artistName": "ARD",
+      "id": "1000810197652",
+      "name": "Die unheimliche Nacht und Der falsche Mann. Krimi-Podcast mit Bastian Pastewka",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/76/9e/51769e14-9b12-cc71-5ff9-f1a59c4ec092/mza_14042245128536257609.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1483",
+          "name": "Fiktion",
+          "url": "https://itunes.apple.com/de/genre/id1483"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-unheimliche-nacht-und-der-falsche-mann-krimi-podcast/id1519501827?i=1000810197652"
+    }
+  ]
+}

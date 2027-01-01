@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "France Culture",
+      "id": "1000810348571",
+      "name": "[DÉCOUVERTE 🔎] Guillaume le Conquérant, une histoire de la violence au Moyen Âge | 1/5 · L’héritage des vikings",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/12/19/c812197b-02e8-4f25-8322-f0e03a8e8d4a/mza_9809900823850443782.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/d%C3%A9couverte-guillaume-le-conqu%C3%A9rant-une-histoire-de/id390164336?i=1000810348571"
+    }
+  ]
+}

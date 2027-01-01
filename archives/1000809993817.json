@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "General a.D. Erhard Bühler",
+      "id": "1000809993817",
+      "name": "#397 Angriff auf Kuba: Hat Trump jedes Maß verloren?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/ef/0d/92ef0df3-ad3a-7c0f-f90c-b3fd8833cca7/mza_8683252781173884483.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/397-angriff-auf-kuba-hat-trump-jedes-ma%C3%9F-verloren/id1613697151?i=1000809993817"
+    }
+  ]
+}

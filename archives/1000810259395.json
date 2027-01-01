@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 63,
+      "artistName": "Leslye Granaud",
+      "id": "1000810259395",
+      "name": "Ils et elles ont arrêté de chercher l'amour. Voici ce qui s'est passé",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/1e/72/ce1e7224-2b2e-d492-1118-3ad70d34f383/mza_14248792193860555283.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Relations"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/ils-et-elles-ont-arr%C3%AAt%C3%A9-de-chercher-lamour-voici-ce/id1705375570?i=1000810259395"
+    }
+  ]
+}

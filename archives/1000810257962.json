@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "TBS RADIO",
+      "id": "1000810257962",
+      "name": "#15 2026年総くくり「山とお金と幽霊と」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c1/f9/07/c1f907e6-313f-4bee-28bd-d2e3b891d931/mza_2374647273458078573.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "キャリア"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/15-2026%E5%B9%B4%E7%B7%8F%E3%81%8F%E3%81%8F%E3%82%8A-%E5%B1%B1%E3%81%A8%E3%81%8A%E9%87%91%E3%81%A8%E5%B9%BD%E9%9C%8A%E3%81%A8/id6791393274?i=1000810257962"
+    }
+  ]
+}

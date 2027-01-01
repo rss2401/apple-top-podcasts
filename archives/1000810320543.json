@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "Hugo Décrypte",
+      "id": "1000810320543",
+      "name": "Vous avez loupé ces 7 actualités en 2026. (31/12)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/22/b0/c822b08a-059a-29d1-b161-dd99a07aab50/mza_6456604112673584263.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/vous-avez-loup%C3%A9-ces-7-actualit%C3%A9s-en-2026-31-12/id1552365367?i=1000810320543"
+    }
+  ]
+}

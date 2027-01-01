@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "松岡茉優＆伊藤沙莉",
+      "id": "1000810083468",
+      "name": "第68回「もしプロデュースするなら、誰にどんな曲を歌ってほしい？」「地球滅亡の日、最後に食べたいもの」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/6c/be/006cbe44-6bc5-a810-69a6-d1e8566fdff4/mza_13853841602896827126.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC68%E5%9B%9E-%E3%82%82%E3%81%97%E3%83%97%E3%83%AD%E3%83%87%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%99%E3%82%8B%E3%81%AA%E3%82%89-%E8%AA%B0%E3%81%AB%E3%81%A9%E3%82%93%E3%81%AA%E6%9B%B2%E3%82%92%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BB%E3%81%97%E3%81%84-%E5%9C%B0%E7%90%83%E6%BB%85%E4%BA%A1%E3%81%AE%E6%97%A5-%E6%9C%80%E5%BE%8C%E3%81%AB%E9%A3%9F%E3%81%B9%E3%81%9F%E3%81%84%E3%82%82%E3%81%AE/id1712263313?i=1000810083468"
+    }
+  ]
+}

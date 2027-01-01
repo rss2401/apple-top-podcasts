@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Anna-Maria und Anis Ferchichi, RTL+",
+      "id": "1000810347292",
+      "name": "Die Illusion einer Großfamilie",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/bf/06/2ebf067a-f624-44e7-14ec-8f581f03f389/mza_2773418661461468632.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Beziehungen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/die-illusion-einer-gro%C3%9Ffamilie/id1663815410?i=1000810347292"
+    }
+  ]
+}

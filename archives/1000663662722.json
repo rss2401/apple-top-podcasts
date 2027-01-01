@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 31,
+      "artistName": "Veronika Bräse",
+      "id": "1000663662722",
+      "name": "Placeboeffekt - Wie wirksam er wirklich ist",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/8c/ab/008cabc3-96c2-3351-7c1b-e327943c45ce/mza_1423417446465150472.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1533",
+          "name": "Wissenschaft",
+          "url": "https://itunes.apple.com/de/genre/id1533"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/placeboeffekt-wie-wirksam-er-wirklich-ist/id257719552?i=1000663662722"
+    }
+  ]
+}

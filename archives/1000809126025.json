@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "NBC News",
+      "id": "1000809126025",
+      "name": "Cases to watch in 2027: Lindsay Clancy, Barry Morphew and more.",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/65/fe/3965fea4-3f36-b9b9-6778-33dbfc3d3f49/mza_5569719897078948994.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/cases-to-watch-in-2027-lindsay-clancy-barry-morphew-and-more/id1464919521?i=1000809126025"
+    }
+  ]
+}

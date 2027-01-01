@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Philippe Caverivière",
+      "id": "1000810243673",
+      "name": "Best-of : spécial vie de star de Philippe Caverivière",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/b7/93/8ab7930b-79a2-c606-df14-5d1e1175db5c/mza_1944616932373562596.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/best-of-sp%C3%A9cial-vie-de-star-de-philippe-caverivi%C3%A8re/id1477882043?i=1000810243673"
+    }
+  ]
+}

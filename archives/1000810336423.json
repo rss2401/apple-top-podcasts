@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 65,
+      "artistName": "ネコニスズ",
+      "id": "1000810336423",
+      "name": "#133 ナイスバロウ YAMAGEN POW",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/ce/b8/d3/ceb8d3bb-5a2d-3eda-fb32-1b74f6391cc0/2a8cfe62-5abc-4e2e-8673-12a3464ba087.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/133-%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%90%E3%83%AD%E3%82%A6-yamagen-pow/id1749034414?i=1000810336423"
+    }
+  ]
+}

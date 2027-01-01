@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "Caroline Dublanche",
+      "id": "1000810357632",
+      "name": "Rupture : Marie regrette encore sa rupture 10 ans après",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1f/2a/00/1f2a0080-3962-5650-1e75-e8c458d10bba/mza_9716360635539146456.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rupture-marie-regrette-encore-sa-rupture-10-ans-apr%C3%A8s/id1434411118?i=1000810357632"
+    }
+  ]
+}

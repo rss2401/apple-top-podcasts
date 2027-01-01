@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 41,
+      "artistName": "Vox Media Podcast Network",
+      "id": "1000810290804",
+      "name": "2026 IN REVIEW: Trump's Worst Year Yet, Democrats' Blue Wave & 2027 Predictions",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/82/4b/5c/824b5c4f-cf16-1cd9-86cf-8b26d4c599ae/mza_11146040043952464505.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/2026-in-review-trumps-worst-year-yet-democrats-blue/id1774505095?i=1000810290804"
+    }
+  ]
+}

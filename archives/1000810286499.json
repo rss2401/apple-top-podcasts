@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "Stéphanie Duncan",
+      "id": "1000810286499",
+      "name": "La Commune de Paris : page maudite ou page glorieuse de l'Histoire ? (L'intégrale)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/7a/66/247a6681-882d-a6ef-4b53-6ffb935ba1e5/mza_15631715236844147376.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-commune-de-paris-page-maudite-ou-page-glorieuse/id1035249857?i=1000810286499"
+    }
+  ]
+}

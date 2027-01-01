@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 64,
+      "artistName": "Katharina Adick & Martin Rütter",
+      "id": "1000810197923",
+      "name": "027: Legt euch wieder hin",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/62/f0/b062f073-2ab9-7906-4aa2-38af7eb47898/mza_12236797529593635931.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Naturwissenschaften"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/027-legt-euch-wieder-hin/id1879463911?i=1000810197923"
+    }
+  ]
+}

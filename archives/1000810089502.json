@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "ニッポン放送",
+      "id": "1000810089502",
+      "name": "ep.305 あもしてよの話",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/6c/64/1e6c647a-8394-5d7a-2a29-1d10996afb8c/mza_6357596739059046913.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/ep-305-%E3%81%82%E3%82%82%E3%81%97%E3%81%A6%E3%82%88%E3%81%AE%E8%A9%B1/id1554426222?i=1000810089502"
+    }
+  ]
+}

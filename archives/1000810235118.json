@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 60,
+      "artistName": "May, Philipp",
+      "id": "1000810235118",
+      "name": "KI und Klimawandel - Was kommt 2027?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/fc/a2/8dfca2d6-bddd-0d97-33fd-d52e900a0e65/mza_1478788130200191811.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/ki-und-klimawandel-was-kommt-2027/id1288506235?i=1000810235118"
+    }
+  ]
+}

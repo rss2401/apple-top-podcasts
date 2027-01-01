@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Anne Will",
+      "id": "1000810196491",
+      "name": "Wie geht Glück? Mit Nele Pollatschek",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/16/5a/f1165a4d-65e0-d1e3-7720-60a8faa4f017/mza_151760305741104944.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wie-geht-gl%C3%BCck-mit-nele-pollatschek/id1740744367?i=1000810196491"
+    }
+  ]
+}

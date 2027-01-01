@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "闪光少女斯斯",
+      "id": "1000809767978",
+      "name": "发财的愿力，就是我的超能力！｜财富框架 2027 版",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/50/d8/8d50d887-d37f-d08d-02c7-9dbd88b93e97/mza_1374159848044525715.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "纪实"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%8F%91%E8%B4%A2%E7%9A%84%E6%84%BF%E5%8A%9B-%E5%B0%B1%E6%98%AF%E6%88%91%E7%9A%84%E8%B6%85%E8%83%BD%E5%8A%9B-%E8%B4%A2%E5%AF%8C%E6%A1%86%E6%9E%B6-2027-%E7%89%88/id1581376691?i=1000809767978"
+    }
+  ]
+}

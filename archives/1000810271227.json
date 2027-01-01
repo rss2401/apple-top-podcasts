@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 17,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000810271227",
+      "name": "【青木理/武田砂鉄/タブレット純】2026年12月31日　THE ALFEE　＋ 今日のニュース（アメリカのキューバ攻撃 各国から指摘・批判の声／陸自3尉死亡事件 OB散弾銃発砲／再審制度）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/92/ce/2392ce54-ee6f-e6b1-b7a6-2711a9a02489/mza_12445740333111828668.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E9%9D%92%E6%9C%A8%E7%90%86-%E6%AD%A6%E7%94%B0%E7%A0%82%E9%89%84-%E3%82%BF%E3%83%96%E3%83%AC%E3%83%83%E3%83%88%E7%B4%94-2026%E5%B9%B412%E6%9C%8831%E6%97%A5-the-alfee-%E4%BB%8A%E6%97%A5%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/id265579439?i=1000810271227"
+    }
+  ]
+}

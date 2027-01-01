@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "TBS RADIO",
+      "id": "1000810295689",
+      "name": "Ep.234「新春だけど、2026年末の政界の出来事を振り返ろう」",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "政治"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/ep-234-%E6%96%B0%E6%98%A5%E3%81%A0%E3%81%91%E3%81%A9-2026%E5%B9%B4%E6%9C%AB%E3%81%AE%E6%94%BF%E7%95%8C%E3%81%AE%E5%87%BA%E6%9D%A5%E4%BA%8B%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8D%E3%81%86/id1677468935?i=1000810295689"
+    }
+  ]
+}

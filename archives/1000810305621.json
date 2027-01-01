@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "漫喜利工作室",
+      "id": "1000810305621",
+      "name": "vol:173 2026年最后一晚，咱们聊聊晚会！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/e0/b0/00/e0b000a3-a4ee-2646-f60b-7518dc8dc1df/mza_9004982321386390096.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-173-2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E6%99%9A-%E5%92%B1%E4%BB%AC%E8%81%8A%E8%81%8A%E6%99%9A%E4%BC%9A/id1708188846?i=1000810305621"
+    }
+  ]
+}

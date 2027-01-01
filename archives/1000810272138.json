@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 39,
+      "artistName": "文化放送PodcastQR",
+      "id": "1000810272138",
+      "name": "【塩見なゆ(青木理)】2026年12月31日　「塩見なゆの酒場案内」（酒場案内人 訪れた酒場１万軒以上／WEBメディア「Syupo」開設10年超 記事3000本以上／YouTube【正月営業特集】）",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/ac/4a/d8ac4acb-c72e-687d-5127-18e660ee277b/mza_9653253392229672951.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E5%A1%A9%E8%A6%8B%E3%81%AA%E3%82%86-%E9%9D%92%E6%9C%A8%E7%90%86-2026%E5%B9%B412%E6%9C%8831%E6%97%A5-%E5%A1%A9%E8%A6%8B%E3%81%AA%E3%82%86%E3%81%AE%E9%85%92%E5%A0%B4%E6%A1%88%E5%86%85-%E9%85%92%E5%A0%B4%E6%A1%88%E5%86%85%E4%BA%BA-%E8%A8%AA%E3%82%8C%E3%81%9F%E9%85%92%E5%A0%B4%EF%BC%91%E4%B8%87%E8%BB%92%E4%BB%A5%E4%B8%8A-web%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2/id254179829?i=1000810272138"
+    }
+  ]
+}

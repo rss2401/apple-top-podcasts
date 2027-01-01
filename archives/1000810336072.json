@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 9,
+      "artistName": "J-WAVE",
+      "id": "1000810336072",
+      "name": "お金に余裕ができると、時間を買う。さらに余裕ができると、人は何を求めるのか？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/96/c4/a5/96c4a523-ab20-c493-d865-b8ad46e4990a/mza_14920319999045184249.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%8A%E9%87%91%E3%81%AB%E4%BD%99%E8%A3%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%A8-%E6%99%82%E9%96%93%E3%82%92%E8%B2%B7%E3%81%86-%E3%81%95%E3%82%89%E3%81%AB%E4%BD%99%E8%A3%95%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%A8-%E4%BA%BA%E3%81%AF%E4%BD%95%E3%82%92%E6%B1%82%E3%82%81%E3%82%8B%E3%81%AE%E3%81%8B/id1891021458?i=1000810336072"
+    }
+  ]
+}

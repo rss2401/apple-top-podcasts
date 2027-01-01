@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "ラジオNIKKEI",
+      "id": "1000810176397",
+      "name": "#119　第三次世界大戦は起きるのか？　中国が握る戦争と平和のカギ　秋田浩之さんに聞く",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ビジネスニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/119-%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6%E3%81%AF%E8%B5%B7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8B-%E4%B8%AD%E5%9B%BD%E3%81%8C%E6%8F%A1%E3%82%8B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E3%82%AB%E3%82%AE-%E7%A7%8B%E7%94%B0%E6%B5%A9%E4%B9%8B%E3%81%95%E3%82%93%E3%81%AB%E8%81%9E%E3%81%8F/id1752041501?i=1000810176397"
+    }
+  ]
+}

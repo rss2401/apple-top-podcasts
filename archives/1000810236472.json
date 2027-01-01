@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "The Guardian",
+      "id": "1000810236472",
+      "name": "Is it all going to get worse for Trump? 2027 predictions",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/09/e3/1509e30b-0561-f87e-7528-951e1be7528a/mza_666999267561566286.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/is-it-all-going-to-get-worse-for-trump-2027-predictions/id1610749444?i=1000810236472"
+    }
+  ]
+}

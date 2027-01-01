@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "Blitzlichtgewitter",
+      "id": "1000810348515",
+      "name": "DER PROMIHOF: Blitzlichtgewitter vor Ort! Jennifer Iglesias packt aus: Sind diese Realitystars fake?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/83/5a/9a/835a9a52-2fc5-57f5-22a7-4d79dcb2354d/mza_12065916113131377610.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "TV und Film",
+          "url": "https://itunes.apple.com/de/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/der-promihof-blitzlichtgewitter-vor-ort-jennifer-iglesias/id1625886309?i=1000810348515"
+    }
+  ]
+}

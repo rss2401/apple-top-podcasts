@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 69,
+      "artistName": "Stefan Schulz",
+      "id": "1000810300761",
+      "name": "Einen guten Übergang",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/45/50/a9/4550a94f-0e79-c5d2-8f35-c0dfa171802c/mza_14152584290719539857.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/einen-guten-%C3%BCbergang/id1524016720?i=1000810300761"
+    }
+  ]
+}

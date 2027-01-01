@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "TBS RADIO",
+      "id": "1000810350246",
+      "name": "2027年、何がどう動く？AIはどうなるのか？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/6b/dd/e86bdd16-d87b-c9ad-4e42-a1698147ac11/mza_17997555377437389610.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "ニュース",
+          "url": "https://itunes.apple.com/jp/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2027%E5%B9%B4-%E4%BD%95%E3%81%8C%E3%81%A9%E3%81%86%E5%8B%95%E3%81%8F-ai%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%8B/id1647162435?i=1000810350246"
+    }
+  ]
+}

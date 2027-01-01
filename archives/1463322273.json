@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -87,6 +87,31 @@
       "name": "Encore une histoire",
       "kind": "podcasts",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/67/96/796796b9-fd28-a2bd-f810-5ed4a7787ed6/mza_6512568466030656843.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1305",
+          "name": "Enfants et parents",
+          "url": "https://itunes.apple.com/fr/genre/id1305"
+        },
+        {
+          "genreId": "1483",
+          "name": "Romans et nouvelles",
+          "url": "https://itunes.apple.com/fr/genre/id1483"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/encore-une-histoire/id1463322273"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 91,
+      "artistName": "Encore une histoire",
+      "id": "1463322273",
+      "name": "Encore une histoire",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/d6/4d/39d64d8b-7744-d92e-31f0-43e35c25feec/mza_3287224701880655900.jpeg/100x100bb.png",
       "genres": [
         {
           "genreId": "1305",

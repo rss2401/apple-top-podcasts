@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 12,
+      "artistName": "李静",
+      "id": "1000810141348",
+      "name": "年末茶话会|一年又一年，放下大执念，接住小结果。",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/eb/30/65eb309b-d0d5-52e1-eb98-3ec96cf2c7aa/mza_5880336082697529982.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%B9%B4%E6%9C%AB%E8%8C%B6%E8%AF%9D%E4%BC%9A-%E4%B8%80%E5%B9%B4%E5%8F%88%E4%B8%80%E5%B9%B4-%E6%94%BE%E4%B8%8B%E5%A4%A7%E6%89%A7%E5%BF%B5-%E6%8E%A5%E4%BD%8F%E5%B0%8F%E7%BB%93%E6%9E%9C/id1809736974?i=1000810141348"
+    }
+  ]
+}

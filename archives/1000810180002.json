@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "Holger Klein, Alexandra Tobor",
+      "id": "1000810180002",
+      "name": "Mutter Nikolaus Prompt Injection",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/aa/09/7d/aa097d73-55a5-b55c-e907-d5d19734bf8f/mza_533239283115328203.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/mutter-nikolaus-prompt-injection/id442120605?i=1000810180002"
+    }
+  ]
+}

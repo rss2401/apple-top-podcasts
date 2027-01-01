@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 2,
+      "artistName": "ニッポン放送",
+      "id": "1000810349237",
+      "name": "2027年1月1日（金）コメンテーター： 井形彬、吉富 愛望アビガイル ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/39/0d/ef/390deffa-7bee-4569-5724-183fcfce8ab2/mza_5728218722812153443.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "ニュース",
+          "url": "https://itunes.apple.com/jp/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/2027%E5%B9%B41%E6%9C%881%E6%97%A5-%E9%87%91-%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%86%E3%83%BC%E3%82%BF%E3%83%BC-%E4%BA%95%E5%BD%A2%E5%BD%AC-%E5%90%89%E5%AF%8C-%E6%84%9B%E6%9C%9B%E3%82%A2%E3%83%93%E3%82%AC%E3%82%A4%E3%83%AB/id1366187377?i=1000810349237"
+    }
+  ]
+}

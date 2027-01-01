@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 16,
+      "artistName": "Schweizer Radio und Fernsehen (SRF)",
+      "id": "1000810295487",
+      "name": "Miss Marple (8): Das Geheimnis des sauren Bodens",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/dc/15/0ddc1576-cc3f-7fdb-7a4f-4ada0bd7bf41/mza_12532673148710073680.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1483",
+          "name": "Fiktion",
+          "url": "https://itunes.apple.com/de/genre/id1483"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/miss-marple-8-das-geheimnis-des-sauren-bodens/id1449694591?i=1000810295487"
+    }
+  ]
+}

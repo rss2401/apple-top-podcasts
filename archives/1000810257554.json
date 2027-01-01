@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 61,
+      "artistName": "Jared Bednar, Cale Makar, Clayton Keller",
+      "id": "1000810257554",
+      "name": "A Mammoth of a Story",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/c2/f4/5dc2f429-ec92-9d5b-fd79-4914a7ec8b13/mza_2796253123363471907.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Hockey"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/a-mammoth-of-a-story/id1332150124?i=1000810257554"
+    }
+  ]
+}

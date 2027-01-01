@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "Astrid de Villaines",
+      "id": "1000810245908",
+      "name": "GNL russe : l’Europe peut-elle mettre fin à sa dépendance ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f3/d1/1c/f3d11c27-fa7c-6a5b-053f-73b0d7f52910/mza_9619060172081926713.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Actualités",
+          "url": "https://itunes.apple.com/fr/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/gnl-russe-leurope-peut-elle-mettre-fin-%C3%A0-sa-d%C3%A9pendance/id390165181?i=1000810245908"
+    }
+  ]
+}

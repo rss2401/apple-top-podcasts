@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "Matteo und Sashka",
+      "id": "1000810195712",
+      "name": "Wer 2027 Internetverbot braucht & die größten Flops des Jahres",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/ff/6d/1cff6df5-8637-9b1f-052a-6d65ff678250/mza_10086884520247165860.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wer-2027-internetverbot-braucht-die-gr%C3%B6%C3%9Ften-flops-des/id1853829969?i=1000810195712"
+    }
+  ]
+}

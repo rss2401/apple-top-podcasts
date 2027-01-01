@@ -1,0 +1,41 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "Tucker Carlson Network",
+      "id": "1000810243484",
+      "name": "CONFIRMED: Energy Weapons Targeting Politicians, J6 and Butler Cover-Ups & Trump Burying 9/11 Files",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/8e/d3/4c8ed304-1f34-531c-075d-bda07a31d7f5/mza_11713113133408222288.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/confirmed-energy-weapons-targeting-politicians-j6-and/id1719657632?i=1000810243484"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 8,
+      "artistName": "Tucker Carlson Network",
+      "id": "1000810243484",
+      "name": "CONFIRMED: Energy Weapons Targeting Politicians, J6 and Butler Cover-Ups & Trump Burying 9/11 Files",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/8e/d3/4c8ed304-1f34-531c-075d-bda07a31d7f5/mza_11713113133408222288.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/confirmed-energy-weapons-targeting-politicians-j6-and/id1719657632?i=1000810243484"
+    }
+  ]
+}

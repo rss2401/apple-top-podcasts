@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 94,
+      "artistName": "Ali Rebeihi",
+      "id": "1000810268543",
+      "name": "Pourquoi faisons-nous la fête ?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/20/d4/a220d4e4-0289-a194-3285-c8d5fcd9f432/mza_126781696906501986.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/pourquoi-faisons-nous-la-f%C3%AAte/id1148602643?i=1000810268543"
+    }
+  ]
+}

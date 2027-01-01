@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 80,
+      "artistName": "Exactly Right and iHeartPodcasts",
+      "id": "1000810084853",
+      "name": "Rewind with Karen & Georgia - 131: Live at the Chinateatern in Stockholm",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bd/48/49/bd48494b-f779-a37f-b5b1-1c651bacddcd/mza_13705696501335458978.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/rewind-with-karen-georgia-131-live-at-the-chinateatern/id1074507850?i=1000810084853"
+    }
+  ]
+}

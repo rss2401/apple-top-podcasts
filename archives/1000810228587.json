@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 52,
+      "artistName": "Finanzfluss",
+      "id": "1000810228587",
+      "name": "„2027 wird der Wilde Westen“ – Neujahrsfolge mit Thomas",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/ad/83/15ad83a0-e31d-b663-10aa-8d83b44ac8f8/mza_5923886088233326653.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Geldanlage"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/2027-wird-der-wilde-westen-neujahrsfolge-mit-thomas/id1489037467?i=1000810228587"
+    }
+  ]
+}

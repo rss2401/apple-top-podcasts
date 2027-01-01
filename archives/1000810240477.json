@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "Thérèse Hargot",
+      "id": "1000810240477",
+      "name": "#105 Sébastien s'est fait quitter puis sa femme est revenue...",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ef/07/1b/ef071b23-8175-0351-bb09-1ada9955afba/mza_1288103820786151534.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Relations"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/105-s%C3%A9bastien-sest-fait-quitter-puis-sa-femme-est-revenue/id1608573179?i=1000810240477"
+    }
+  ]
+}

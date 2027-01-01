@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "中国基金报",
+      "id": "1000810350250",
+      "name": "【加更·基金君漫谈】在波动中寻找机遇，盘点2026年A股十大关键词！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/ce/91/60/ce91609b-5514-6b29-83a1-8ea67e71220e/mza_4077787107540337982.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投资"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E5%8A%A0%E6%9B%B4-%E5%9F%BA%E9%87%91%E5%90%9B%E6%BC%AB%E8%B0%88-%E5%9C%A8%E6%B3%A2%E5%8A%A8%E4%B8%AD%E5%AF%BB%E6%89%BE%E6%9C%BA%E9%81%87-%E7%9B%98%E7%82%B92026%E5%B9%B4a%E8%82%A1%E5%8D%81%E5%A4%A7%E5%85%B3%E9%94%AE%E8%AF%8D/id1720079181?i=1000810350250"
+    }
+  ]
+}

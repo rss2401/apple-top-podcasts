@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 100,
+      "artistName": "Tichys Einblick",
+      "id": "1000810348090",
+      "name": "Himmel voller Farben, Köpfe voller Verbote: Der große Feuerwerks-Schwindel - TE Wecker am 01.01.2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/88/93/8b889394-e66e-b136-0499-b65c83bdb9f0/mza_742597568371659048.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/himmel-voller-farben-k%C3%B6pfe-voller-verbote-der-gro%C3%9Fe/id1473344115?i=1000810348090"
+    }
+  ]
+}

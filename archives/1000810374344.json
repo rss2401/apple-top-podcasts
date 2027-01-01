@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 96,
+      "artistName": "Europe 1",
+      "id": "1000810374344",
+      "name": "Bonneval, du roi de France au sultan de l’Empire ottoman",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/fa/28/f1fa28d6-2323-dc49-b325-d68ca993653c/mza_8488344060615498399.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/bonneval-du-roi-de-france-au-sultan-de-lempire-ottoman/id423534806?i=1000810374344"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "「週刊文春」編集部",
+      "id": "1000810342028",
+      "name": "【独占】ドジャース山本由伸が激白「心のダメージはすごく感じた」昨シーズン無念のポストシーズン”を振り返る",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/62/16/d7/6216d741-0a5f-77e0-c0a9-1e1aaea1783c/mza_6774381768906548157.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "エンターテインメントニュース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%8B%AC%E5%8D%A0-%E3%83%89%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B9%E5%B1%B1%E6%9C%AC%E7%94%B1%E4%BC%B8%E3%81%8C%E6%BF%80%E7%99%BD-%E5%BF%83%E3%81%AE%E3%83%80%E3%83%A1%E3%83%BC%E3%82%B8%E3%81%AF%E3%81%99%E3%81%94%E3%81%8F%E6%84%9F%E3%81%98%E3%81%9F-%E6%98%A8%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E7%84%A1%E5%BF%B5%E3%81%AE%E3%83%9D%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3-%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B/id1596679845?i=1000810342028"
+    }
+  ]
+}

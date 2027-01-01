@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 56,
+      "artistName": "Radio Classique",
+      "id": "1000810257103",
+      "name": "La fuite éperdue du Caravage",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f8/71/4e/f8714ea1-5f73-5113-359e-8b6eb4907cbe/mza_6814715693138191484.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-fuite-%C3%A9perdue-du-caravage/id1434297164?i=1000810257103"
+    }
+  ]
+}

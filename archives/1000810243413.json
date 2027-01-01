@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "France Télévisions",
+      "id": "1000810243413",
+      "name": "[Rediffusion] Enfant et au cœur d'une affaire criminelle - L'intégrale -",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/fb/a3/4afba374-37d0-5933-8dcc-b48c35ef248b/mza_14912852460637504230.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rediffusion-enfant-et-au-c%C5%93ur-dune-affaire-criminelle/id1561370616?i=1000810243413"
+    }
+  ]
+}

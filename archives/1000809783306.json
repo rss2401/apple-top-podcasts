@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 21,
+      "artistName": "ラジオ関西",
+      "id": "1000809783306",
+      "name": "#194　まだ来るんかい",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/d3/2a/22d32adf-97b0-f033-5be1-e3c2a0a84868/mza_2181035209269167253.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/194-%E3%81%BE%E3%81%A0%E6%9D%A5%E3%82%8B%E3%82%93%E3%81%8B%E3%81%84/id1681528378?i=1000809783306"
+    }
+  ]
+}

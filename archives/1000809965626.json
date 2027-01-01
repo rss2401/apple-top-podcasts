@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 98,
+      "artistName": "Lorànt Deutsch",
+      "id": "1000809965626",
+      "name": "La baie des Cochons : une opération qui vire en eau de boudin",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/4a/fe/234afe6c-d7db-7685-1235-3b83e85910af/mza_16735171726113864292.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-baie-des-cochons-une-op%C3%A9ration-qui-vire-en-eau-de-boudin/id1583548883?i=1000809965626"
+    }
+  ]
+}

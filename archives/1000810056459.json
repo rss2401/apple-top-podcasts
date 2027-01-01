@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 29,
+      "artistName": "Konbini",
+      "id": "1000810056459",
+      "name": "Cocottee et les foyers de frencherie",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/53/46/4c5346cd-27b3-266e-2cfb-067502f746f3/mza_11881960222871584703.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Comédie : les interviews"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/cocottee-et-les-foyers-de-frencherie/id1644493181?i=1000810056459"
+    }
+  ]
+}

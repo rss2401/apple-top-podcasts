@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 68,
+      "artistName": "Hannes Liebrandt & Niklas Fischer",
+      "id": "1000810348216",
+      "name": "Feeddrop für Tatort Geschichte: Neustart 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/ac/3d/24ac3d88-e164-277e-aee4-17f10c823920/mza_7077908120397772942.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/feeddrop-f%C3%BCr-tatort-geschichte-neustart-2027/id1562218309?i=1000810348216"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 62,
+      "artistName": "ViktoriaSarina",
+      "id": "1000810228678",
+      "name": "77: Das schlimmste Jahr ever & Neid im Reitstall",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/25/88/5725889e-b13a-6ec2-4b47-36f4cb5addd6/mza_15037445024706188693.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/77-das-schlimmste-jahr-ever-neid-im-reitstall/id1819586818?i=1000810228678"
+    }
+  ]
+}

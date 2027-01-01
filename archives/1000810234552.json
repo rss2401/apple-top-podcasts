@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 27,
+      "artistName": "Lea Geisauser, Jana Jürgen",
+      "id": "1000810234552",
+      "name": "Plötzlich offline – die Tote in der Nachbarschaft",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/76/79/95767933-eff3-1550-05cd-d28943b90258/mza_8323766745681108624.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/pl%C3%B6tzlich-offline-die-tote-in-der-nachbarschaft/id1524510741?i=1000810234552"
+    }
+  ]
+}

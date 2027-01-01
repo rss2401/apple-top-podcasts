@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 90,
+      "artistName": "RTL+ / Philipp Fleiter",
+      "id": "1000809307298",
+      "name": "Nebenan Weltweit 12 – 33.000 Opfer",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/06/5d/de065de3-8324-9be0-88bf-0db6abd9ed69/mza_10099915940344458048.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/nebenan-weltweit-12-33-000-opfer/id1449598446?i=1000809307298"
+    }
+  ]
+}

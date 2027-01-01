@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Victor Davis Hanson | The Daily Signal",
+      "id": "1000810263505",
+      "name": "What Happens When America Abandons Its Institutions? | Victor Davis Hanson",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/85/79/81857991-bb40-31ea-5e6f-d6285aa28d18/mza_5993277604201005446.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "News Commentary"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/what-happens-when-america-abandons-its-institutions/id1566731706?i=1000810263505"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 15,
+      "artistName": "Yuru Gengogaku Radio",
+      "id": "1000809939857",
+      "name": "水野が自己責任論に目覚めました。 #491",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bd/7f/38/bd7f3808-ef4c-3d38-0ac1-5a6faf4c0e60/mza_15108345996905644954.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "コース"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E6%B0%B4%E9%87%8E%E3%81%8C%E8%87%AA%E5%B7%B1%E8%B2%AC%E4%BB%BB%E8%AB%96%E3%81%AB%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F-491/id1550243290?i=1000809939857"
+    }
+  ]
+}

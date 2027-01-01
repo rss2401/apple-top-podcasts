@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "ゲキサカ",
+      "id": "1000810335941",
+      "name": "【第46節前半】新春メールスペシャル",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/4e/9b/514e9bed-67d2-c07d-c142-0456137a2149/mza_14394386949433416261.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "サッカー"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%AC46%E7%AF%80%E5%89%8D%E5%8D%8A-%E6%96%B0%E6%98%A5%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB/id1811559398?i=1000810335941"
+    }
+  ]
+}

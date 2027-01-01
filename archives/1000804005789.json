@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 84,
+      "artistName": "Bababam",
+      "id": "1000804005789",
+      "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (3/4) : la pièce manquante du puzzle",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/95/49/f09549a3-4c43-4396-73af-0e196c05fdbe/mza_17225080009525616483.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804005789"
+    }
+  ]
+}

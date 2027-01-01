@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 58,
+      "artistName": "MeatEater",
+      "id": "1000810263662",
+      "name": "Ep. 982: Year In Review",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/ab/b4/f5abb4d9-73d1-ed6b-d791-8124cc2462cb/mza_10969769336236898049.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Wilderness"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ep-982-year-in-review/id960902903?i=1000810263662"
+    }
+  ]
+}

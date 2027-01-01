@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 55,
+      "artistName": "Snap Judgment and PRX",
+      "id": "1000808723076",
+      "name": "The Cannonball Run - Snap Classic",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e4/44/72/e44472ba-8ee2-e688-a5e1-5d454cc05865/mza_13240767584125683811.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Performing Arts"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-cannonball-run-snap-classic/id283657561?i=1000808723076"
+    }
+  ]
+}

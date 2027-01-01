@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "Patrick Bet David",
+      "id": "1000810316648",
+      "name": "Cuba Strike Aftermath, Gucci MILKS High-Value Customers, & AI Predictions for 2027 | PBD #915",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/cf/89/f5cf8993-471d-3190-da84-4292306aca81/mza_11973038894730737639.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1321",
+          "name": "Business",
+          "url": "https://itunes.apple.com/us/genre/id1321"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/cuba-strike-aftermath-gucci-milks-high-value-customers/id1526697745?i=1000810316648"
+    }
+  ]
+}

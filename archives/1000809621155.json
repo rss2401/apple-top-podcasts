@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "DJ BENS",
+      "id": "1000809621155",
+      "name": "DJ BENS MIX JOUR DE L'AN 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/43/35/47/43354793-a604-7715-5e5e-501dad8a5354/mza_6162786154256848136.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/dj-bens-mix-jour-de-lan-2027/id578607792?i=1000809621155"
+    }
+  ]
+}

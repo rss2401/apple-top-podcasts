@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 89,
+      "artistName": "Christine Westermann & Mona Ameziane",
+      "id": "1000809865870",
+      "name": "Rückblick – über ein besonderes Jahr",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/cc/7d/14cc7d94-591c-72cf-d6a0-6738eea20e88/mza_17613409708523705228.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Bücher"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/r%C3%BCckblick-%C3%BCber-ein-besonderes-jahr/id1689613765?i=1000809865870"
+    }
+  ]
+}

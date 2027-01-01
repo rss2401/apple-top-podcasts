@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 92,
+      "artistName": "TBS RADIO",
+      "id": "1000809746777",
+      "name": "#505【本編】Ｍ－１が面白すぎた",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/8c/2a/1d8c2ab2-d5f7-0056-491a-47a60cdc2725/mza_4529205469626092349.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/505-%E6%9C%AC%E7%B7%A8-%EF%BD%8D-%EF%BC%91%E3%81%8C%E9%9D%A2%E7%99%BD%E3%81%99%E3%81%8E%E3%81%9F/id1651795950?i=1000809746777"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 29,
+      "artistName": "Unverfroren: Fröhlich mit Kleis",
+      "id": "1000810302804",
+      "name": "Christmasnachbereitung, chronische Silvesterabneigung und Chancen auf ein berauschendes 2027",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b3/0f/c6/b30fc6fd-599d-8ebd-bc60-d1e713138104/mza_9777031510046383987.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Beziehungen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/christmasnachbereitung-chronische-silvesterabneigung/id1793986635?i=1000810302804"
+    }
+  ]
+}

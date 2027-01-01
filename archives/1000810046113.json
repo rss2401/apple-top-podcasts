@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 5,
+      "artistName": "The Joe Budden Network",
+      "id": "1000810046113",
+      "name": "Episode 993 | \"No Place I Rather Be\"",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/eb/81/09eb813d-a064-bdd5-9efa-0e8db5db88ef/mza_8884836876091808640.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/episode-993-no-place-i-rather-be/id1535809341?i=1000810046113"
+    }
+  ]
+}

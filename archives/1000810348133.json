@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 43,
+      "artistName": "Jule Gölsdorf und Karolin Kandler",
+      "id": "1000810348133",
+      "name": "True Crime Briefing 52: Der Mann auf der Brücke - die Delphi-Morde und das gekippte Urteil",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/93/a0/9393a0db-7130-eb20-6921-1e693bbcfb89/mza_13310234164292515857.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/true-crime-briefing-52-der-mann-auf-der-br%C3%BCcke-die/id1797770448?i=1000810348133"
+    }
+  ]
+}

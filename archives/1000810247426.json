@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 87,
+      "artistName": "Patrick Cohen",
+      "id": "1000810247426",
+      "name": "La présidentielle à 100 jours du choix",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/3f/bb/d23fbbc2-94b4-f4a1-126a-7d066a74a4c8/mza_6491901906626180639.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politique"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/la-pr%C3%A9sidentielle-%C3%A0-100-jours-du-choix/id306757988?i=1000810247426"
+    }
+  ]
+}

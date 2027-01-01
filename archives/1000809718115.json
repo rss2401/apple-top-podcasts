@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "小Lin说",
+      "id": "1000809718115",
+      "name": "一口气了解2026全球经济",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/d8/2b/64d82b8b-f9e8-0e3c-07e2-0afc7834dfc8/mza_1171248707106844720.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%80%E5%8F%A3%E6%B0%94%E4%BA%86%E8%A7%A32026%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E/id1752639453?i=1000809718115"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 22,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000810331514",
+      "name": "\"RÉVEILLON 80\" - Jean-Alphonse Richard raconte sa jeunesse avec Tanguy Pastureau",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/83/69/6a8369f3-16f3-704e-3c8b-09236006473d/mza_10764608396443622282.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/r%C3%A9veillon-80-jean-alphonse-richard-raconte-sa-jeunesse/id389542173?i=1000810331514"
+    }
+  ]
+}

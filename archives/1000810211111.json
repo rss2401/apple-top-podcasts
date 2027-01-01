@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 82,
+      "artistName": "Caroline Dublanche",
+      "id": "1000810211111",
+      "name": "Rupture : L'ex-compagne de Louis l'a quitté pour un collègue à lui",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/83/11/38/83113889-ae45-ead9-46f1-6d9d39797fc3/mza_5878326790300785941.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Journaux personnels"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/rupture-lex-compagne-de-louis-la-quitt%C3%A9-pour/id1434411118?i=1000810211111"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 99,
+      "artistName": "Bärbel Schäfer, Silke Zapatka",
+      "id": "1000810267109",
+      "name": "088 - Jahresrückblick 2026: Dolly Parton, Epstein-Files und Partymaus trifft Silvestermuffel",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/e6/75/0ee675d9-460e-3d5a-6f19-c61cb0b1597e/mza_3894021254854478064.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Beziehungen"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/088-jahresr%C3%BCckblick-2026-dolly-parton-epstein-files/id1812858118?i=1000810267109"
+    }
+  ]
+}

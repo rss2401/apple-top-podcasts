@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 53,
+      "artistName": "Barstool Sports",
+      "id": "1000810165327",
+      "name": "Anthony Davis to the Warriors Is Perfect w/ Anthony Slater, Plus CFB Quarterfinal Picks w/ Booger McFarland",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/6e/46/ac6e4654-d8dc-ae6e-e4c6-7636bcf4898f/mza_17415378073775063938.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/anthony-davis-to-the-warriors-is-perfect-w-anthony/id1845980031?i=1000810165327"
+    }
+  ]
+}

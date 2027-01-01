@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 10,
+      "artistName": "Paul Ronzheimer",
+      "id": "1000810369551",
+      "name": "2027: Stolpern wir in einen großen Krieg? Mit Peter Neumann",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/96/55/2296558e-ecbc-c9be-6a26-8727f583ec14/mza_10967998130742594073.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/2027-stolpern-wir-in-einen-gro%C3%9Fen-krieg-mit-peter-neumann/id1700432142?i=1000810369551"
+    }
+  ]
+}

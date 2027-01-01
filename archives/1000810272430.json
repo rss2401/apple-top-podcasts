@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 18,
+      "artistName": "Gunnar Lott; Christian Schmidt; Fabian Käufer; Christian Beuster",
+      "id": "1000810272430",
+      "name": "Stay Forever: Das Quiz - Runde 17",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/05/ee/a705ee6b-b1cc-9533-329a-c8887bc2ecd5/mza_8920531105830709258.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Videospiele"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/stay-forever-das-quiz-runde-17/id461077931?i=1000810272430"
+    }
+  ]
+}

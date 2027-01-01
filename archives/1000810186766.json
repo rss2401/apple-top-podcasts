@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 1,
+      "artistName": "The Ringer",
+      "id": "1000810186766",
+      "name": "The Steph/AD Show, Fake NBA Trades, NFL Scuttlebutt, and Holiday Half-Baked Ideas With J. Kyle Mann, Tom Pelissero, and Kevin Wildes",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sports",
+          "url": "https://itunes.apple.com/us/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/the-steph-ad-show-fake-nba-trades-nfl-scuttlebutt/id1043699613?i=1000810186766"
+    }
+  ]
+}

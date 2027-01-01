@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 37,
+      "artistName": "ZDF - ZDFheute live",
+      "id": "1000810261122",
+      "name": "Putin rüstet in Kaliningrad auf: Gefahr für die NATO?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/3a/80/fd3a809a-5ccb-5b9c-7dab-6b52b9d5fc0c/mza_17093080742205129676.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/putin-r%C3%BCstet-in-kaliningrad-auf-gefahr-f%C3%BCr-die-nato/id1731859214?i=1000810261122"
+    }
+  ]
+}

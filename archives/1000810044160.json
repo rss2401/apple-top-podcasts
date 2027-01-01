@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 45,
+      "artistName": "张春酷酷酷",
+      "id": "1000810044160",
+      "name": "052丨一年又一年，深入进行有效许愿",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/28/2c/f7282cd9-fa6d-172b-3c01-860d7eaf3dc9/mza_12430243671612889021.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/052%E4%B8%A8%E4%B8%80%E5%B9%B4%E5%8F%88%E4%B8%80%E5%B9%B4-%E6%B7%B1%E5%85%A5%E8%BF%9B%E8%A1%8C%E6%9C%89%E6%95%88%E8%AE%B8%E6%84%BF/id1652672960?i=1000810044160"
+    }
+  ]
+}

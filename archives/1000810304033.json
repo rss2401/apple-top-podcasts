@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 86,
+      "artistName": "IrohaniMoney",
+      "id": "1000810304033",
+      "name": "ひつじ年の相場は「辛抱」？ 2027年の注目イベントと投資テーマを解説！",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9c/79/a1/9c79a1a8-e389-d17e-3750-d46b0f799fa1/mza_12644644825789743711.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "投資"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E3%81%B2%E3%81%A4%E3%81%98%E5%B9%B4%E3%81%AE%E7%9B%B8%E5%A0%B4%E3%81%AF-%E8%BE%9B%E6%8A%B1-2027%E5%B9%B4%E3%81%AE%E6%B3%A8%E7%9B%AE%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A8%E6%8A%95%E8%B3%87%E3%83%86%E3%83%BC%E3%83%9E%E3%82%92%E8%A7%A3%E8%AA%AC/id1553871965?i=1000810304033"
+    }
+  ]
+}

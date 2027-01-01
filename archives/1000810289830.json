@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 14,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000810289830",
+      "name": "L'INTÉGRALE - Phil Spector : coup de feu mortel au manoir",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/fb/e7/befbe7df-95dc-1591-1ebd-ceb22a8c7ee3/mza_1936418894326734871.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-phil-spector-coup-de-feu-mortel-au-manoir/id389542173?i=1000810289830"
+    }
+  ]
+}

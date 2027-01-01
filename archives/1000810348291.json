@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 30,
+      "artistName": "ARD",
+      "id": "1000810348291",
+      "name": "Bundesversammlung, Aigner und die Suche nach politischen Gegnern",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/95/06/d79506d8-1df4-0a44-ec3a-89b79b0c784b/mza_8672927144411241367.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/bundesversammlung-aigner-und-die-suche-nach-politischen/id1789540357?i=1000810348291"
+    }
+  ]
+}

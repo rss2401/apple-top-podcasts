@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 93,
+      "artistName": "Matze Hielscher & Mit Vergnügen",
+      "id": "1000809574123",
+      "name": "Astrologin Kirsten Hanser – Was erwartet dein Sternzeichen 2027?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/30/c4/d030c487-8fad-1b82-57bf-c7d72d95b40a/mza_10459763192715086953.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/astrologin-kirsten-hanser-was-erwartet-dein-sternzeichen/id1168045239?i=1000809574123"
+    }
+  ]
+}

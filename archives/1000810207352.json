@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "学研の図鑑LIVE編集部",
+      "id": "1000810207352",
+      "name": "#86 今年も結構いい年だったね",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/da/e7/03/dae703ef-2927-cb36-fd8c-ddae660dbf47/mza_12580482451346232895.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "ブック"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/86-%E4%BB%8A%E5%B9%B4%E3%82%82%E7%B5%90%E6%A7%8B%E3%81%84%E3%81%84%E5%B9%B4%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AD/id1813814072?i=1000810207352"
+    }
+  ]
+}

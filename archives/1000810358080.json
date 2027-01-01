@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 16,
+      "artistName": "Jean-Alphonse Richard",
+      "id": "1000810358080",
+      "name": "Alfred Cavanna : complot au châlet",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6d/ab/53/6dab535a-6f1f-2bd9-428e-f4ca37efb1a0/mza_14502083284836799052.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/alfred-cavanna-complot-au-ch%C3%A2let/id1593842944?i=1000810358080"
+    }
+  ]
+}

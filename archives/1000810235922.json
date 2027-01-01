@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 79,
+      "artistName": "Kevin Ryan & H. Foley",
+      "id": "1000810235922",
+      "name": "Wildwood in the 90's! w/ Kevin Ryan & H. Foley",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/c9/0c/93c90ccf-9dfb-f19a-caa1-ef4369a482de/mza_9056668377903699815.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/wildwood-in-the-90s-w-kevin-ryan-h-foley/id1499140700?i=1000810235922"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "Le Monde",
+      "id": "1000810222213",
+      "name": "Cuba : tout comprendre à l’attaque américaine",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/aa/be/3caabec1-7f81-fadb-1418-bccde7b7dfd6/mza_7066772367454975571.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Actus du jour"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/cuba-tout-comprendre-%C3%A0-lattaque-am%C3%A9ricaine/id1704984604?i=1000810222213"
+    }
+  ]
+}

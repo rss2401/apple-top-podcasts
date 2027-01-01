@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "KODANSHA",
+      "id": "1000810008782",
+      "name": "#351 半世紀も生きてくると「実家」「帰省」の概念、変わるよね？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/f2/38/94f238ad-1176-6455-dbf2-fcbce5f5850f/mza_7316750902356857247.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "趣味"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/351-%E5%8D%8A%E4%B8%96%E7%B4%80%E3%82%82%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%8F%E3%82%8B%E3%81%A8-%E5%AE%9F%E5%AE%B6-%E5%B8%B0%E7%9C%81-%E3%81%AE%E6%A6%82%E5%BF%B5-%E5%A4%89%E3%82%8F%E3%82%8B%E3%82%88%E3%81%AD/id1689327807?i=1000810008782"
+    }
+  ]
+}

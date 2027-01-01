@@ -1,5 +1,5 @@
 {
-  "resultCount": 7,
+  "resultCount": 9,
   "results": [
     {
       "month": "202607",
@@ -127,6 +127,46 @@
       "mediaType": "podcasts",
       "feed": "top-subscriber-podcasts",
       "rank": 27,
+      "artistName": "Persephonica",
+      "id": "1706536336",
+      "name": "Political Currency",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/14/f0/9314f072-744e-2974-6410-b777eaeaac4a/mza_8301395751693881753.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/political-currency/id1706536336"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 40,
+      "artistName": "Persephonica",
+      "id": "1706536336",
+      "name": "Political Currency",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/14/f0/9314f072-744e-2974-6410-b777eaeaac4a/mza_8301395751693881753.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "News",
+          "url": "https://itunes.apple.com/gb/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/political-currency/id1706536336"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 14,
       "artistName": "Persephonica",
       "id": "1706536336",
       "name": "Political Currency",

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 91,
+      "artistName": "TBS GLOWDIA",
+      "id": "1000810296548",
+      "name": "＃１２２　健康とテレビ",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/9d/fb/8b9dfb42-d1e1-8d08-df0f-0906b4e50241/mza_10989832089765833765.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "コメディ",
+          "url": "https://itunes.apple.com/jp/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%EF%BC%91%EF%BC%92%EF%BC%92-%E5%81%A5%E5%BA%B7%E3%81%A8%E3%83%86%E3%83%AC%E3%83%93/id1767284934?i=1000810296548"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Karsten Arndt",
+      "id": "1000810251509",
+      "name": "In der Eifel brennt noch Licht – mit Christian Menzel und Timo Kluck",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e6/11/d5/e611d592-130f-4152-6ccd-9f40851cbeb6/mza_2100927365081951727.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Rund ums Auto"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/in-der-eifel-brennt-noch-licht-mit-christian-menzel/id1464504079?i=1000810251509"
+    }
+  ]
+}

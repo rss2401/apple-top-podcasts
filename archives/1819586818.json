@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 84,
+      "artistName": "ViktoriaSarina",
+      "id": "1819586818",
+      "name": "Ohne Punkt und Pony",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/25/88/5725889e-b13a-6ec2-4b47-36f4cb5addd6/mza_15037445024706188693.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Gesellschaft und Kultur",
+          "url": "https://itunes.apple.com/de/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/ohne-punkt-und-pony/id1819586818"
+    }
+  ]
+}

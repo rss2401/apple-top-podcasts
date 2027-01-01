@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 26,
+      "artistName": "Fabrice Drouelle",
+      "id": "1000810124622",
+      "name": "Le « Grand smog » de 1952 : Londres asphyxiée",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/07/c9/6e07c9af-c6a6-d4f6-4373-b8bdecda8c4b/mza_9860290451302174117.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Documentaire"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/le-grand-smog-de-1952-londres-asphyxi%C3%A9e/id912451024?i=1000810124622"
+    }
+  ]
+}

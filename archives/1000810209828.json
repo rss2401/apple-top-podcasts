@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 54,
+      "artistName": "André Dussollier, Isabelle Choquet",
+      "id": "1000810209828",
+      "name": "L'INTÉGRALE - Abba : de l'Eurovision au divorce",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/3f/44/ac3f449f-b560-d616-078a-9450b6942c7f/mza_14144791937580123143.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-abba-de-leurovision-au-divorce/id1834670628?i=1000810209828"
+    }
+  ]
+}

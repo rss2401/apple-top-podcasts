@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 72,
+      "artistName": "Florian Schroeder, Kevin Kühnert, Pool Artists",
+      "id": "1000810228602",
+      "name": "Wanderer, Wale, Warenhäuser: Der Rückblick auf 2026",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6c/dd/bb/6cddbb09-8a01-b90a-6374-95fe4085d33b/mza_13007301167141572902.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politik"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/wanderer-wale-warenh%C3%A4user-der-r%C3%BCckblick-auf-2026/id6831165042?i=1000810228602"
+    }
+  ]
+}

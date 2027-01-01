@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 66,
+      "artistName": "TaiTan/玉置周啓",
+      "id": "1000810222101",
+      "name": "人生なのかコンテンツなのか(2026最後)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/9d/13/8a/9d138a2f-7ba2-dbed-bd45-4a0b06665f60/mza_15850007183202355769.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1310",
+          "name": "音楽",
+          "url": "https://itunes.apple.com/jp/genre/id1310"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/%E4%BA%BA%E7%94%9F%E3%81%AA%E3%81%AE%E3%81%8B%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AA%E3%81%AE%E3%81%8B-2026%E6%9C%80%E5%BE%8C/id1512077804?i=1000810222101"
+    }
+  ]
+}

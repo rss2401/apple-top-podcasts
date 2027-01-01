@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 83,
+      "artistName": "三联中读",
+      "id": "1000810269844",
+      "name": "EP301独家｜饶晓志、陈建斌：八年过去，无名之辈还想「做大做强」吗？",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/7e/25/f2/7e25f263-c5ee-1903-31b2-5bb8c40d6c01/mza_681849188773486194.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1502",
+          "name": "休闲",
+          "url": "https://itunes.apple.com/cn/genre/id1502"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/ep301%E7%8B%AC%E5%AE%B6-%E9%A5%B6%E6%99%93%E5%BF%97-%E9%99%88%E5%BB%BA%E6%96%8C-%E5%85%AB%E5%B9%B4%E8%BF%87%E5%8E%BB-%E6%97%A0%E5%90%8D%E4%B9%8B%E8%BE%88%E8%BF%98%E6%83%B3-%E5%81%9A%E5%A4%A7%E5%81%9A%E5%BC%BA-%E5%90%97/id1605725063?i=1000810269844"
+    }
+  ]
+}

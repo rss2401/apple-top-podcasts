@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 49,
+      "artistName": "Rick Zabel und Jan Ullrich",
+      "id": "1000810199131",
+      "name": "Grischa Niermann im Gespräch | So gewinnt man die Tour de France & Paris-Roubaix",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/da/7a/02da7ac0-ded5-5823-6cb8-9d10ae4bdda1/mza_2469792657719642608.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1545",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/de/genre/id1545"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/grischa-niermann-im-gespr%C3%A4ch-so-gewinnt-man-die-tour/id1481478043?i=1000810199131"
+    }
+  ]
+}

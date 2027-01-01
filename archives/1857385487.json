@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 86,
+      "artistName": "NDR",
+      "id": "1857385487",
+      "name": "Barmbek Bump – Prange vs. Rohde",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/85/c5/0e85c515-53c6-5142-be86-b4fe0da6b54b/mza_17227998891957622211.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/barmbek-bump-prange-vs-rohde/id1857385487"
+    }
+  ]
+}

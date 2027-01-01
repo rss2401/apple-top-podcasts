@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 67,
+      "artistName": "Barstool Sports",
+      "id": "1000810271903",
+      "name": "Luis J Gomez | Son of a Boy Dad #467",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/82/88/df828894-86b2-309d-3bf5-8a3fd0bf7d8f/mza_1684717036094600523.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Improv"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/luis-j-gomez-son-of-a-boy-dad-467/id1571779250?i=1000810271903"
+    }
+  ]
+}

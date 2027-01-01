@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 24,
+      "artistName": "BILD",
+      "id": "1000810206131",
+      "name": "Fall Rebecca Reusch : Neue Zeugin, neue Hoffnung?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/0f/a4/0f0fa4ac-b821-c726-5edc-7df07b12ca70/mza_1214832272716321769.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/fall-rebecca-reusch-neue-zeugin-neue-hoffnung/id1595575049?i=1000810206131"
+    }
+  ]
+}

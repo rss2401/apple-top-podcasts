@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 28,
+      "artistName": "Europe 1",
+      "id": "1000810299007",
+      "name": "Hondelatte raconte : L'année 1997 [4/5]",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/7f/4d/5c7f4d2d-2863-155d-a325-271753e5ca6f/mza_9712346668776611716.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Criminologie",
+          "url": "https://itunes.apple.com/fr/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/hondelatte-raconte-lann%C3%A9e-1997-4-5/id1146402624?i=1000810299007"
+    }
+  ]
+}

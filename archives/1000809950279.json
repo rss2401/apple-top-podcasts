@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 75,
+      "artistName": "寇爱哲",
+      "id": "1000809950279",
+      "name": "E922.为了让孩子留在身边，我攒了八年积分",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/ed/fc/adedfc3a-7367-b825-b9ae-79d06d62ad35/mza_13840642747485826910.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会与文化",
+          "url": "https://itunes.apple.com/cn/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/e922-%E4%B8%BA%E4%BA%86%E8%AE%A9%E5%AD%A9%E5%AD%90%E7%95%99%E5%9C%A8%E8%BA%AB%E8%BE%B9-%E6%88%91%E6%94%92%E4%BA%86%E5%85%AB%E5%B9%B4%E7%A7%AF%E5%88%86/id1256399960?i=1000809950279"
+    }
+  ]
+}

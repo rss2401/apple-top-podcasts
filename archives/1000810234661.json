@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 78,
+      "artistName": "Écran Large",
+      "id": "1000810234661",
+      "name": "TOP 2026 : les 10 meilleurs films de l'année (Partie 2/2)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/c5/7a/22c57a89-5179-fcdc-9b9e-ff566c6503b8/mza_7019009244066625700.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1309",
+          "name": "Télévision et cinéma",
+          "url": "https://itunes.apple.com/fr/genre/id1309"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/top-2026-les-10-meilleurs-films-de-lann%C3%A9e-partie-2-2/id1670838046?i=1000810234661"
+    }
+  ]
+}

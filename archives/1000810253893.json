@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 19,
+      "artistName": "Exactly Right and iHeartPodcasts",
+      "id": "1000810253893",
+      "name": "565 - Best of 2026 (Part II)",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/2c/37/fe2c374e-c43c-e2f0-7dc3-cb3c06245bcf/mza_4538685575750450229.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/565-best-of-2026-part-ii/id1074507850?i=1000810253893"
+    }
+  ]
+}

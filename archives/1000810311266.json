@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "Elliot Smith, Clive Palmer, Tim Stillman, Paul Cassidy",
+      "id": "1000810311266",
+      "name": "Arsenal End 2026 at the Top of the Table",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/26/d1/c826d172-cbe8-a0a4-ec29-9d8be2ca1465/mza_268114483940059750.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Football"
+        }
+      ],
+      "url": "https://podcasts.apple.com/gb/podcast/arsenal-end-2026-at-the-top-of-the-table/id946748561?i=1000810311266"
+    }
+  ]
+}

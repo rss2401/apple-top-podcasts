@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 50,
+      "artistName": "TBS RADIO",
+      "id": "1000810252918",
+      "name": "#92 こんな娘を許してよ… 付き添い・佐倉しのぶ　",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3b/d1/5d/3bd15d9d-4463-5fbe-39bc-fd994e942564/mza_16200080071624177408.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "社会／文化",
+          "url": "https://itunes.apple.com/jp/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/jp/podcast/92-%E3%81%93%E3%82%93%E3%81%AA%E5%A8%98%E3%82%92%E8%A8%B1%E3%81%97%E3%81%A6%E3%82%88-%E4%BB%98%E3%81%8D%E6%B7%BB%E3%81%84-%E4%BD%90%E5%80%89%E3%81%97%E3%81%AE%E3%81%B6/id1805148541?i=1000810252918"
+    }
+  ]
+}

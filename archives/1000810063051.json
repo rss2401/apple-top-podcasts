@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 51,
+      "artistName": "Jonathan Langlois",
+      "id": "1000810063051",
+      "name": "☕️ L’équilibre vie pro / vie perso est-il un mythe ? Avec Adèle Van Reeth",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/18/74/c618749b-cc7c-0d5b-cb1e-7068961bd932/mza_4773204393606695028.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1324",
+          "name": "Culture et société",
+          "url": "https://itunes.apple.com/fr/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/l%C3%A9quilibre-vie-pro-vie-perso-est-il-un-mythe-avec/id1677352708?i=1000810063051"
+    }
+  ]
+}

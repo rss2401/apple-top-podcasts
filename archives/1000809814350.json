@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 34,
+      "artistName": "Joachim Telgenbüscher, Nils Minkmar",
+      "id": "1000809814350",
+      "name": "Kaiser Commodus - Ein Herrscher im Größenwahn (Wiederholung)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/34/79/ac3479ae-585f-20d1-5c23-29abb1fbb2c7/mza_12057031147547430037.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1487",
+          "name": "Geschichte",
+          "url": "https://itunes.apple.com/de/genre/id1487"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/kaiser-commodus-ein-herrscher-im-gr%C3%B6%C3%9Fenwahn-wiederholung/id1733559978?i=1000809814350"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 13,
+      "artistName": "Julia Thomas, Elias Emken",
+      "id": "1000810297963",
+      "name": "Folge 393 – Hubble-Spannung",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/c6/7e/96/c67e969b-11f7-1a32-2e2b-f3d64b1a199a/mza_12101753842865619931.png/100x100bb.png",
+      "genres": [
+        {
+          "name": "Naturwissenschaften"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/folge-393-hubble-spannung/id290235606?i=1000810297963"
+    }
+  ]
+}

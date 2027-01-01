@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -33,6 +33,32 @@
       "mediaType": "podcasts",
       "feed": "top-podcasts",
       "rank": 52,
+      "artistName": "Morgan Absher",
+      "id": "1553199104",
+      "name": "Two Hot Takes",
+      "kind": "podcasts",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/af/bc/6dafbc6a-0e0c-923d-545c-119a9899012a/mza_445966818589895211.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/us/genre/id1303"
+        },
+        {
+          "genreId": "1324",
+          "name": "Society & Culture",
+          "url": "https://itunes.apple.com/us/genre/id1324"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/two-hot-takes/id1553199104"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcasts",
+      "rank": 48,
       "artistName": "Morgan Absher",
       "id": "1553199104",
       "name": "Two Hot Takes",

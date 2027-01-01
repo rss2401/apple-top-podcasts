@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 38,
+      "artistName": "The Atlantic",
+      "id": "1000810273368",
+      "name": "What Does Trump Want From Cuba?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cd/12/a8/cd12a8be-f89c-d291-9f34-4ce9082c50c8/mza_14847336885199065047.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Politics"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/what-does-trump-want-from-cuba/id1258635512?i=1000810273368"
+    }
+  ]
+}

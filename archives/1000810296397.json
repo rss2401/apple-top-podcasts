@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 88,
+      "artistName": "Constantin Groß, Patrick Jost",
+      "id": "1000810296397",
+      "name": "Nachtgeflüster #181 | Unheimliche Erlebnisse der Community",
+      "kind": "podcast-episodes",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/3f/e8/e03fe8f5-1a9c-85e0-62ab-f6ac06b3caee/mza_3159190800836970073.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "Wahre Kriminalfälle",
+          "url": "https://itunes.apple.com/de/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/nachtgefl%C3%BCster-181-unheimliche-erlebnisse-der-community/id1665746658?i=1000810296397"
+    }
+  ]
+}

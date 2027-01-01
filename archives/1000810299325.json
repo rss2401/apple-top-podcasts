@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 74,
+      "artistName": "宇宙模特公司",
+      "id": "1000810299325",
+      "name": "VOL 247 - 想要大睡的当下，也是曾经无限期盼的未来",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/09/d5/47/09d54716-6a3e-2052-6d8f-e1a0d3865a50/mza_10408430091291723448.jpeg/100x100bb.png",
+      "genres": [
+        {
+          "name": "即兴表演"
+        }
+      ],
+      "url": "https://podcasts.apple.com/cn/podcast/vol-247-%E6%83%B3%E8%A6%81%E5%A4%A7%E7%9D%A1%E7%9A%84%E5%BD%93%E4%B8%8B-%E4%B9%9F%E6%98%AF%E6%9B%BE%E7%BB%8F%E6%97%A0%E9%99%90%E6%9C%9F%E7%9B%BC%E7%9A%84%E6%9C%AA%E6%9D%A5/id1580036852?i=1000810299325"
+    }
+  ]
+}

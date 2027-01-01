@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 95,
+      "artistName": "Philipp Westermeyer - OMR",
+      "id": "1000810047388",
+      "name": "Milliardenumsatz mit Aufbackbrötchen: Harry-Brot-Chef Thomas Blohm (#971)",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/18/91/37/18913749-0374-76d2-2390-73d5e0dac692/mza_14397596680653451854.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Marketing"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/milliardenumsatz-mit-aufbackbr%C3%B6tchen-harry-brot-chef/id1056312052?i=1000810047388"
+    }
+  ]
+}

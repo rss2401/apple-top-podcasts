@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 27,
+      "artistName": "Philippe Caverivière",
+      "id": "1000810248756",
+      "name": "Best-of : spécial Miss France",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/67/e4/3a67e4ad-dc5c-5a5b-e2a8-f69c485056a6/mza_6868543664432464131.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1303",
+          "name": "Humour",
+          "url": "https://itunes.apple.com/fr/genre/id1303"
+        }
+      ],
+      "url": "https://podcasts.apple.com/fr/podcast/best-of-sp%C3%A9cial-miss-france/id1477882043?i=1000810248756"
+    }
+  ]
+}

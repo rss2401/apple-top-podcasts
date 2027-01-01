@@ -1,0 +1,23 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 70,
+      "artistName": "NPR",
+      "id": "1000810344108",
+      "name": "AI was one of the biggest news topics of 2026. What can we expect in 2027?",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/db/97/5bdb9775-d744-8afc-ee11-5505c05d412a/mza_6609464297855461633.jpg/100x100bb.png",
+      "genres": [
+        {
+          "name": "Daily News"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/ai-was-one-of-the-biggest-news-topics-of-2026-what/id1503226625?i=1000810344108"
+    }
+  ]
+}

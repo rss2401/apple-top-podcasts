@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "podcasts",
+      "feed": "top-podcast-episodes",
+      "rank": 59,
+      "artistName": "Jule Lobo, Sascha Lobo",
+      "id": "1000810216866",
+      "name": "Kann man Harry Potter noch schauen? Zwischen Nostalgie, Haltung und Verantwortung",
+      "kind": "podcast-episodes",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/7f/b3/377fb32b-30c5-fde8-7526-042b8247fe2f/mza_1194529434793089342.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1489",
+          "name": "Nachrichten",
+          "url": "https://itunes.apple.com/de/genre/id1489"
+        }
+      ],
+      "url": "https://podcasts.apple.com/de/podcast/kann-man-harry-potter-noch-schauen-zwischen-nostalgie/id1608020940?i=1000810216866"
+    }
+  ]
+}
