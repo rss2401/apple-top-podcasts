@@ -1,0 +1,1476 @@
+{
+  "feed": {
+    "title": "Angesagte Folgen",
+    "id": "https://rss.marketingtools.apple.com/api/v2/de/podcasts/top/100/podcast-episodes.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/de/podcasts/top/100/podcast-episodes.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "de",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 11:26:47 +0000",
+    "results": [
+      {
+        "artistName": "Paul Ronzheimer",
+        "id": "1000810222348",
+        "name": "Deutschlands Unterwelt brodelt. Mit Thomas Heise",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8d/18/38/8d18382b-b882-0be5-14d5-d013d15ae2f8/mza_5803350356731816557.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/deutschlands-unterwelt-brodelt-mit-thomas-heise/id1700432142?i=1000810222348"
+      },
+      {
+        "artistName": "ZDF, Markus Lanz & Richard David Precht",
+        "id": "1000810353679",
+        "name": "#278 (Wintergespräch mit dem Astronauten Alexander Gerst)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/6b/e0/776be00d-6661-737d-a7dd-f5662c5fa110/mza_18360247097984895676.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/278-wintergespr%C3%A4ch-mit-dem-astronauten-alexander-gerst/id1582828457?i=1000810353679"
+      },
+      {
+        "artistName": "Jacqueline Belle, Dr. Alexander Stevens",
+        "id": "1000810347688",
+        "name": "#64 Die fast vergessene Blutspur",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c1/8d/51/c18d5121-ec02-ce49-38da-a1e6a3f8e74a/mza_6303159756357238405.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/64-die-fast-vergessene-blutspur/id1837481313?i=1000810347688"
+      },
+      {
+        "artistName": "Ben Berndt",
+        "id": "1000810146139",
+        "name": "#370 - 2027: Ich weiß, was passieren wird (Hellseherin)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d3/9c/1e/d39c1e5f-63e2-aaee-c8eb-3640d1546f95/mza_4982678091695804334.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Selbstverwirklichung"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/370-2027-ich-wei%C3%9F-was-passieren-wird-hellseherin/id1623077169?i=1000810146139"
+      },
+      {
+        "artistName": "Felix Lobrecht & Tommi Schmitt",
+        "id": "1000810027918",
+        "name": "#377 VORFREUDE",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/08/95/2b0895af-8e4e-7c5c-2e5e-aa34c5d84d4b/mza_14935254412836159024.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/377-vorfreude/id1292709842?i=1000810027918"
+      },
+      {
+        "artistName": "Micky Beisenherz & Studio Bummens",
+        "id": "1000810229209",
+        "name": "What the PhuQuoc? (Traumschiff Spezial mit Jakob Lundt)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/85/71/988571d5-dcd4-7064-cb9d-dd3cfd10aa5c/mza_2508937546802048575.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Nachrichten des Tages"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/what-the-phuquoc-traumschiff-spezial-mit-jakob-lundt/id1505993848?i=1000810229209"
+      },
+      {
+        "artistName": "ARD",
+        "id": "1000810197652",
+        "name": "Die unheimliche Nacht und Der falsche Mann. Krimi-Podcast mit Bastian Pastewka",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/51/76/9e/51769e14-9b12-cc71-5ff9-f1a59c4ec092/mza_14042245128536257609.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1483",
+            "name": "Fiktion",
+            "url": "https://itunes.apple.com/de/genre/id1483"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-unheimliche-nacht-und-der-falsche-mann-krimi-podcast/id1519501827?i=1000810197652"
+      },
+      {
+        "artistName": "Matze Hielscher & Mit Vergnügen",
+        "id": "1000810137658",
+        "name": "Eure Lieblingsfolge 2026 – Verhandlungsexperte Matthias Schranner – Was ist die Kunst des Verhandelns?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/de/9b/c6de9b74-d03c-92e2-910f-e06edd80a6ca/mza_8440273950696171226.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/eure-lieblingsfolge-2026-verhandlungsexperte-matthias/id1168045239?i=1000810137658"
+      },
+      {
+        "artistName": "Richard Hemmer und Daniel Meßner",
+        "id": "1000810076594",
+        "name": "GAG588: Die Katastrophe am Tay",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/92/c0/a492c0c3-c723-5391-ac2e-797f76d3b9bd/mza_2064188240608300321.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/gag588-die-katastrophe-am-tay/id1044844618?i=1000810076594"
+      },
+      {
+        "artistName": "Paul Ronzheimer",
+        "id": "1000810369551",
+        "name": "2027: Stolpern wir in einen großen Krieg? Mit Peter Neumann",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/22/96/55/2296558e-ecbc-c9be-6a26-8727f583ec14/mza_10967998130742594073.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/2027-stolpern-wir-in-einen-gro%C3%9Fen-krieg-mit-peter-neumann/id1700432142?i=1000810369551"
+      },
+      {
+        "artistName": "Micky Beisenherz, Oliver Polak & Acast Creative Studios Germany",
+        "id": "1000810348531",
+        "name": "Möllerverbotsdebatte",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/37/3f/0c373f19-e4b8-3cd2-8fb9-709b4ca21021/mza_9634210233651716633.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/m%C3%B6llerverbotsdebatte/id1613702339?i=1000810348531"
+      },
+      {
+        "artistName": "DIE ZEIT",
+        "id": "1000809965745",
+        "name": "Leichte Beute",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/22/24/be2224ef-7d33-ad2a-a466-0cad62b4dcd3/mza_1379870103000080830.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/leichte-beute/id1374777077?i=1000809965745"
+      },
+      {
+        "artistName": "Julia Thomas, Elias Emken",
+        "id": "1000810297963",
+        "name": "Folge 393 – Hubble-Spannung",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/c6/7e/96/c67e969b-11f7-1a32-2e2b-f3d64b1a199a/mza_12101753842865619931.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Naturwissenschaften"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/folge-393-hubble-spannung/id290235606?i=1000810297963"
+      },
+      {
+        "artistName": "Thomas Pfaff",
+        "id": "1000810234845",
+        "name": "Wie war das Leben vor 200 Jahren? Die Welt im Jahr 1826",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/50/62/fb506202-f13f-8998-d250-52addfe3c695/mza_12374648018820027190.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/wie-war-das-leben-vor-200-jahren-die-welt-im-jahr-1826/id206817194?i=1000810234845"
+      },
+      {
+        "artistName": "Biesler, Jörg",
+        "id": "1000810279474",
+        "name": "KI-Skeptiker und Maschinenstürmer - Warum Menschen sich gegen Technik wehren",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/46/fc/4d/46fc4d8f-7b7d-a32f-e2dc-4b43c36b32e6/mza_16680955813129244163.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/ki-skeptiker-und-maschinenst%C3%BCrmer-warum-menschen-sich/id1673952611?i=1000810279474"
+      },
+      {
+        "artistName": "Schweizer Radio und Fernsehen (SRF)",
+        "id": "1000810295487",
+        "name": "Miss Marple (8): Das Geheimnis des sauren Bodens",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/dc/15/0ddc1576-cc3f-7fdb-7a4f-4ada0bd7bf41/mza_12532673148710073680.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1483",
+            "name": "Fiktion",
+            "url": "https://itunes.apple.com/de/genre/id1483"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/miss-marple-8-das-geheimnis-des-sauren-bodens/id1449694591?i=1000810295487"
+      },
+      {
+        "artistName": "Julep Studios True Crime",
+        "id": "1000810224211",
+        "name": "#18 Die Dachluke öffnet sich jede Nacht von allein - Der Spuk lässt Jackie nicht los",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/80/02/df800250-020b-c7d8-0cb7-74aba6ef77c4/mza_15621174411144400320.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/18-die-dachluke-%C3%B6ffnet-sich-jede-nacht-von-allein-der/id1512453641?i=1000810224211"
+      },
+      {
+        "artistName": "Gunnar Lott; Christian Schmidt; Fabian Käufer; Christian Beuster",
+        "id": "1000810272430",
+        "name": "Stay Forever: Das Quiz - Runde 17",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/05/ee/a705ee6b-b1cc-9533-329a-c8887bc2ecd5/mza_8920531105830709258.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Videospiele"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/stay-forever-das-quiz-runde-17/id461077931?i=1000810272430"
+      },
+      {
+        "artistName": "Anne Will",
+        "id": "1000810196491",
+        "name": "Wie geht Glück? Mit Nele Pollatschek",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f1/16/5a/f1165a4d-65e0-d1e3-7720-60a8faa4f017/mza_151760305741104944.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/wie-geht-gl%C3%BCck-mit-nele-pollatschek/id1740744367?i=1000810196491"
+      },
+      {
+        "artistName": "Lottie & Studio Bummens",
+        "id": "1000810240321",
+        "name": "Über Recherche-Geheimnisse, das beste Team, Podcastpläne & Rosenkohl… (Silvester Q&A Special)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/97/b3/01/97b30174-1e39-640c-a30a-4b529c668431/mza_14145830276899952355.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/%C3%BCber-recherche-geheimnisse-das-beste-team-podcastpl%C3%A4ne/id1775202581?i=1000810240321"
+      },
+      {
+        "artistName": "Brose, Maximilian; Metz, Moritz",
+        "id": "1000810284258",
+        "name": "Kritik und Hack: KI auf dem 40. Chaos Communication Congress",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/f4/4f/36f44fb1-ae39-c5c7-9662-020e8193b729/mza_7815842258554622700.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kritik-und-hack-ki-auf-dem-40-chaos-communication-congress/id1697851853?i=1000810284258"
+      },
+      {
+        "artistName": "Melanie Amann",
+        "id": "1000810232625",
+        "name": "Verbreiten Sie linke Propaganda über die Öffentlich-Rechtlichen, Georg Restle?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/43/2a/92/432a923a-19cf-acb5-a4bc-1c8d8210396e/mza_6426171711475134370.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/verbreiten-sie-linke-propaganda-%C3%BCber-die-%C3%B6ffentlich/id1896584907?i=1000810232625"
+      },
+      {
+        "artistName": "DIE ZEIT",
+        "id": "1000810273757",
+        "name": "Trump erwägt neue Angriffe auf den Iran",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/4c/15/4f4c153d-b67a-4382-de92-07b5833d5f62/mza_9588800763383016553.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Nachrichten",
+            "url": "https://itunes.apple.com/de/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/trump-erw%C3%A4gt-neue-angriffe-auf-den-iran/id1279335230?i=1000810273757"
+      },
+      {
+        "artistName": "BILD",
+        "id": "1000810206131",
+        "name": "Fall Rebecca Reusch : Neue Zeugin, neue Hoffnung?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/0f/a4/0f0fa4ac-b821-c726-5edc-7df07b12ca70/mza_1214832272716321769.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/fall-rebecca-reusch-neue-zeugin-neue-hoffnung/id1595575049?i=1000810206131"
+      },
+      {
+        "artistName": "True Crime mit Chris Warnat & Steven Gätjen",
+        "id": "1000810197486",
+        "name": "Kim Kardashian - Todesangst im Luxushotel",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5a/0f/84/5a0f84fb-717c-8a30-d4d6-5c04c51fdde3/mza_3668773744574410982.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kim-kardashian-todesangst-im-luxushotel/id1883524673?i=1000810197486"
+      },
+      {
+        "artistName": "Paluten, Denno & Malte",
+        "id": "1000810077489",
+        "name": "Die weihnachtliche Darmspülung",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/82/ee/a482ee84-c6a0-4b8c-4797-0f8ca634bcdb/mza_5558125487627952627.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-weihnachtliche-darmsp%C3%BClung/id1744015941?i=1000810077489"
+      },
+      {
+        "artistName": "Lea Geisauser, Jana Jürgen",
+        "id": "1000810234552",
+        "name": "Plötzlich offline – die Tote in der Nachbarschaft",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/76/79/95767933-eff3-1550-05cd-d28943b90258/mza_8323766745681108624.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/pl%C3%B6tzlich-offline-die-tote-in-der-nachbarschaft/id1524510741?i=1000810234552"
+      },
+      {
+        "artistName": "Anna-Maria und Anis Ferchichi, RTL+",
+        "id": "1000810347292",
+        "name": "Die Illusion einer Großfamilie",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2e/bf/06/2ebf067a-f624-44e7-14ec-8f581f03f389/mza_2773418661461468632.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Beziehungen"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-illusion-einer-gro%C3%9Ffamilie/id1663815410?i=1000810347292"
+      },
+      {
+        "artistName": "Unverfroren: Fröhlich mit Kleis",
+        "id": "1000810302804",
+        "name": "Christmasnachbereitung, chronische Silvesterabneigung und Chancen auf ein berauschendes 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b3/0f/c6/b30fc6fd-599d-8ebd-bc60-d1e713138104/mza_9777031510046383987.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Beziehungen"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/christmasnachbereitung-chronische-silvesterabneigung/id1793986635?i=1000810302804"
+      },
+      {
+        "artistName": "ARD",
+        "id": "1000810348291",
+        "name": "Bundesversammlung, Aigner und die Suche nach politischen Gegnern",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/95/06/d79506d8-1df4-0a44-ec3a-89b79b0c784b/mza_8672927144411241367.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/bundesversammlung-aigner-und-die-suche-nach-politischen/id1789540357?i=1000810348291"
+      },
+      {
+        "artistName": "Veronika Bräse",
+        "id": "1000663662722",
+        "name": "Placeboeffekt - Wie wirksam er wirklich ist",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/00/8c/ab/008cabc3-96c2-3351-7c1b-e327943c45ce/mza_1423417446465150472.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/placeboeffekt-wie-wirksam-er-wirklich-ist/id257719552?i=1000663662722"
+      },
+      {
+        "artistName": "Gardé, Dominicus, Zaal",
+        "id": "1000810348079",
+        "name": "Eisprinzessin",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Impro-Comedy"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/eisprinzessin/id1351207963?i=1000810348079"
+      },
+      {
+        "artistName": "Atze Schröder & Leon Windscheid",
+        "id": "1000809857819",
+        "name": "12 Gedanken - der JAHRESRÜCKBLICK 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/70/51/f0/7051f09b-8603-6ec6-d8c6-a730ffe0a86f/mza_6214141754460206720.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/12-gedanken-der-jahresr%C3%BCckblick-2026/id1478101145?i=1000809857819"
+      },
+      {
+        "artistName": "Joachim Telgenbüscher, Nils Minkmar",
+        "id": "1000809814350",
+        "name": "Kaiser Commodus - Ein Herrscher im Größenwahn (Wiederholung)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/34/79/ac3479ae-585f-20d1-5c23-29abb1fbb2c7/mza_12057031147547430037.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kaiser-commodus-ein-herrscher-im-gr%C3%B6%C3%9Fenwahn-wiederholung/id1733559978?i=1000809814350"
+      },
+      {
+        "artistName": "SWR",
+        "id": "1000743161547",
+        "name": "Feuerwerk – Zwischen Spektakel und Böllerverbot",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0b/e3/03/0be30374-147f-4132-0a09-ca1b2d76ccc5/mza_9045923029090268081.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/feuerwerk-zwischen-spektakel-und-b%C3%B6llerverbot/id104913043?i=1000743161547"
+      },
+      {
+        "artistName": "RTL+ / laserluca, selfiesandra",
+        "id": "1000810323470",
+        "name": "Special: Weihnachten!",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b8/82/40/b8824029-a8a1-5567-4695-9bd0c83b0600/mza_12210765279405321713.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/special-weihnachten/id1475075289?i=1000810323470"
+      },
+      {
+        "artistName": "ZDF - ZDFheute live",
+        "id": "1000810261122",
+        "name": "Putin rüstet in Kaliningrad auf: Gefahr für die NATO?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fd/3a/80/fd3a809a-5ccb-5b9c-7dab-6b52b9d5fc0c/mza_17093080742205129676.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/putin-r%C3%BCstet-in-kaliningrad-auf-gefahr-f%C3%BCr-die-nato/id1731859214?i=1000810261122"
+      },
+      {
+        "artistName": "RTL+ / Bastian Bielendorfer, Özcan Cosar",
+        "id": "1000810028820",
+        "name": "#373 Santa Maxi King",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/53/49/de/5349de6b-8db9-42a4-84b5-373791a06f7e/mza_713619628319448829.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Stand-Up-Comedy"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/373-santa-maxi-king/id1653958627?i=1000810028820"
+      },
+      {
+        "artistName": "Achim Bogdahn",
+        "id": "1000810297021",
+        "name": "Heike Cleve, Inselpolizistin: Lieber schwimmen als Disco",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/17/9a/ac179afa-7913-9d2d-1ad9-91cce7bc2dfb/mza_18330429271478312663.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Tagebücher"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/heike-cleve-inselpolizistin-lieber-schwimmen-als-disco/id275135319?i=1000810297021"
+      },
+      {
+        "artistName": "Dominik Kalus",
+        "id": "1000810239470",
+        "name": "Die Zukunft vorhersagen? Wie man bessere Prognosen treffen kann",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/e1/f1/02/e1f1026c-73ab-fce8-7d88-caf94e30ba80/mza_16406768264366407060.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-zukunft-vorhersagen-wie-man-bessere-prognosen-treffen/id259863713?i=1000810239470"
+      },
+      {
+        "artistName": "WELT",
+        "id": "1000810358889",
+        "name": "Wie gesund bin ich wirklich?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/11/c7/f211c78e-ce17-b932-f0cc-057406c6d678/mza_3408934083880677254.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/wie-gesund-bin-ich-wirklich/id1637836095?i=1000810358889"
+      },
+      {
+        "artistName": "Schønlein Media",
+        "id": "1000810145983",
+        "name": "Kleopatra VII.",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/85/59/4d8559d4-4d89-bec3-30fc-4344f6df35b8/mza_7539035431015831400.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kleopatra-vii/id1795899553?i=1000810145983"
+      },
+      {
+        "artistName": "Jule Gölsdorf und Karolin Kandler",
+        "id": "1000810348133",
+        "name": "True Crime Briefing 52: Der Mann auf der Brücke - die Delphi-Morde und das gekippte Urteil",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/93/93/a0/9393a0db-7130-eb20-6921-1e693bbcfb89/mza_13310234164292515857.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/true-crime-briefing-52-der-mann-auf-der-br%C3%BCcke-die/id1797770448?i=1000810348133"
+      },
+      {
+        "artistName": "Klaas Heufer-Umlauf, Thomas Schmitt, Jakob Lundt & Studio Bummens",
+        "id": "1000809307040",
+        "name": "Die Weihnachtsgans gibt Pfötchen",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/33/68/db/3368dbfd-8fb2-7d4e-f842-5821ebb6b6aa/mza_9517713184253614948.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-weihnachtsgans-gibt-pf%C3%B6tchen/id1488376434?i=1000809307040"
+      },
+      {
+        "artistName": "Adrian Franke & Christoph Kröger / RTL +",
+        "id": "1000810199438",
+        "name": "NFL WEEK 17 PREVIEW",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b8/0b/e7/b80be708-72a0-6d19-472b-596defb62a13/mza_12568157574222275722.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "American Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/nfl-week-17-preview/id1373513615?i=1000810199438"
+      },
+      {
+        "artistName": "Robert Hofmann, David Hain",
+        "id": "1000810278294",
+        "name": "FIN - #293",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b8/68/0e/b8680ee0-e190-625f-c49d-e5ec3a1ab5ed/mza_14219104284183571722.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Filmrezensionen"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/fin-293/id1550591470?i=1000810278294"
+      },
+      {
+        "artistName": "Mark Oliver Lehmann, Tim Heinke, Colin Gäbel",
+        "id": "1000810129197",
+        "name": "Ruhe bitte, wir drehen! | Prominent Verwandt #08",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/3e/09/d0/3e09d0bc-121d-484d-255f-94ecb79fd767/mza_2238101421370514749.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "TV-Rezensionen"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/ruhe-bitte-wir-drehen-prominent-verwandt-08/id1530979759?i=1000810129197"
+      },
+      {
+        "artistName": "Ehrenwort",
+        "id": "1000810106337",
+        "name": "Skandale des Jahres 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/d7/f6/dbd7f6f4-6b7a-4bdc-c7ce-d03347f14227/mza_15683628705819853998.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/skandale-des-jahres-2026/id1579165362?i=1000810106337"
+      },
+      {
+        "artistName": "Rick Zabel und Jan Ullrich",
+        "id": "1000810199131",
+        "name": "Grischa Niermann im Gespräch | So gewinnt man die Tour de France & Paris-Roubaix",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/da/7a/02da7ac0-ded5-5823-6cb8-9d10ae4bdda1/mza_2469792657719642608.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1545",
+            "name": "Sport",
+            "url": "https://itunes.apple.com/de/genre/id1545"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/grischa-niermann-im-gespr%C3%A4ch-so-gewinnt-man-die-tour/id1481478043?i=1000810199131"
+      },
+      {
+        "artistName": "Marinic, Jagoda",
+        "id": "1000810349088",
+        "name": "Giovanni di Lorenzo – Den Rechten nicht die Themen überlassen",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/e4/b0/4fe4b095-739c-4fbb-fa77-405993be86c2/mza_9861802987472967041.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/giovanni-di-lorenzo-den-rechten-nicht-die-themen-%C3%BCberlassen/id1565825200?i=1000810349088"
+      },
+      {
+        "artistName": "Array",
+        "id": "1000810309823",
+        "name": "Weg zum Erfolg - Geduld, die lernbare Superkraft",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/7e/a3/5d7ea312-df7b-272e-a9e8-3681a27ab231/mza_17856136290425808668.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1304",
+            "name": "Bildung",
+            "url": "https://itunes.apple.com/de/genre/id1304"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/weg-zum-erfolg-geduld-die-lernbare-superkraft/id828868503?i=1000810309823"
+      },
+      {
+        "artistName": "Finanzfluss",
+        "id": "1000810228587",
+        "name": "„2027 wird der Wilde Westen“ – Neujahrsfolge mit Thomas",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/15/ad/83/15ad83a0-e31d-b663-10aa-8d83b44ac8f8/mza_5923886088233326653.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Geldanlage"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/2027-wird-der-wilde-westen-neujahrsfolge-mit-thomas/id1489037467?i=1000810228587"
+      },
+      {
+        "artistName": "Elena Gruschka & Lars Tönsfeuerborn",
+        "id": "1000810347552",
+        "name": "Jenny Pop - Verliebt in Pedro Pascal! Und: Love is Blind, Ayto, Promi Büßen und Vibes - find your fire.",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/74/5b/f9/745bf93a-5d79-ce0d-0288-734fc5bd05ae/mza_17449263005659715784.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/jenny-pop-verliebt-in-pedro-pascal-und-love-is-blind/id1214550333?i=1000810347552"
+      },
+      {
+        "artistName": "The Pioneer",
+        "id": "1000810216868",
+        "name": "Die 20 Köpfe des Jahres 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b9/34/af/b934af80-78b2-0ce5-dcea-5c56e46326f4/mza_5474662132698424789.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Nachrichten des Tages"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-20-k%C3%B6pfe-des-jahres-2026/id1428670057?i=1000810216868"
+      },
+      {
+        "artistName": "Andreas Fröhlich & Kai Schwind",
+        "id": "1000810030340",
+        "name": "Der Bobcast und das Ende des Jahres",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/df/01/34df0160-6112-3f28-2afb-d28bf53c446d/mza_5146221908036985631.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1305",
+            "name": "Kinder und Familie",
+            "url": "https://itunes.apple.com/de/genre/id1305"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/der-bobcast-und-das-ende-des-jahres/id1611155640?i=1000810030340"
+      },
+      {
+        "artistName": "Tanina Rottmann & Peter Gellner",
+        "id": "1000810198507",
+        "name": "Tatort Krankenhaus - der Holzsplitter",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/c2/0e/68c20ed1-fcc9-82f8-a292-ef59590f749c/mza_3417164512852754729.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Medizin"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/tatort-krankenhaus-der-holzsplitter/id1734632250?i=1000810198507"
+      },
+      {
+        "artistName": "David Neuhäuser, Felix Melching",
+        "id": "1000810234986",
+        "name": "Folge 180 - Liberia",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/1c/c1/751cc13c-25ae-947a-94bd-6cab0898ef5b/mza_1276711881479361230.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/folge-180-liberia/id1526985154?i=1000810234986"
+      },
+      {
+        "artistName": "tagesschau",
+        "id": "1000810325793",
+        "name": "tagesschau 20:00 Uhr, 31.12.2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/df/07/ecdf075b-c158-adb3-b9d8-dc33a5518b01/mza_17864003101634814089.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Nachrichten des Tages"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/tagesschau-20-00-uhr-31-12-2026/id78518945?i=1000810325793"
+      },
+      {
+        "artistName": "Jule Lobo, Sascha Lobo",
+        "id": "1000810216866",
+        "name": "Kann man Harry Potter noch schauen? Zwischen Nostalgie, Haltung und Verantwortung",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/7f/b3/377fb32b-30c5-fde8-7526-042b8247fe2f/mza_1194529434793089342.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Nachrichten",
+            "url": "https://itunes.apple.com/de/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kann-man-harry-potter-noch-schauen-zwischen-nostalgie/id1608020940?i=1000810216866"
+      },
+      {
+        "artistName": "May, Philipp",
+        "id": "1000810235118",
+        "name": "KI und Klimawandel - Was kommt 2027?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/fc/a2/8dfca2d6-bddd-0d97-33fd-d52e900a0e65/mza_1478788130200191811.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Nachrichten",
+            "url": "https://itunes.apple.com/de/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/ki-und-klimawandel-was-kommt-2027/id1288506235?i=1000810235118"
+      },
+      {
+        "artistName": "WELT",
+        "id": "1000810227457",
+        "name": "Die Börsen-Hunde für 2027 und eine Schutz-Option für Euer Depot",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/ec/2a/abec2afb-88a0-3984-cd7b-d3f0ee700abe/mza_6539265140099686086.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Geldanlage"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-b%C3%B6rsen-hunde-f%C3%BCr-2027-und-eine-schutz-option-f%C3%BCr/id1549709271?i=1000810227457"
+      },
+      {
+        "artistName": "ViktoriaSarina",
+        "id": "1000810228678",
+        "name": "77: Das schlimmste Jahr ever & Neid im Reitstall",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/57/25/88/5725889e-b13a-6ec2-4b47-36f4cb5addd6/mza_15037445024706188693.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/77-das-schlimmste-jahr-ever-neid-im-reitstall/id1819586818?i=1000810228678"
+      },
+      {
+        "artistName": "Philipp Glöckler, Philipp Klöckner",
+        "id": "1000810028818",
+        "name": "Jahresrückblick 2026: Unsere Predictions und Portfolios #627",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/96/12/e1/9612e1f9-9bc2-a1d2-8b29-36d414b0f85e/mza_14362010053483303385.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Marketing"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/jahresr%C3%BCckblick-2026-unsere-predictions-und-portfolios/id1519234952?i=1000810028818"
+      },
+      {
+        "artistName": "Katharina Adick & Martin Rütter",
+        "id": "1000810197923",
+        "name": "027: Legt euch wieder hin",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/62/f0/b062f073-2ab9-7906-4aa2-38af7eb47898/mza_12236797529593635931.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Naturwissenschaften"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/027-legt-euch-wieder-hin/id1879463911?i=1000810197923"
+      },
+      {
+        "artistName": "Tilo Jung",
+        "id": "1000810025420",
+        "name": "#873 - Hans Jessen über sein Leben & seine journalistische Karriere (Teil 2)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a4/85/f9/a485f959-2830-aaf6-2ae3-b852999b6363/mza_555782440306166436.png/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/873-hans-jessen-%C3%BCber-sein-leben-seine-journalistische/id860471185?i=1000810025420"
+      },
+      {
+        "artistName": "Katharina Mahrenholtz und Daniel Kaiser",
+        "id": "1000810062687",
+        "name": "(180) Pailletten oder Pyjama? Unser Bücher-Jahresrückblick 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/88/6b/23886b76-5977-46ba-8c4d-36c39491378e/mza_11125337552719849217.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Bücher"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/180-pailletten-oder-pyjama-unser-b%C3%BCcher-jahresr%C3%BCckblick/id1517396087?i=1000810062687"
+      },
+      {
+        "artistName": "Heike Borufka, Basti Red",
+        "id": "1000810131513",
+        "name": "Verurteilt! Rosenkrieg um Diamanten",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/23/4c/b8/234cb808-48e7-5022-d607-1249746ca53e/mza_247042108632800419.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/verurteilt-rosenkrieg-um-diamanten/id1464901906?i=1000810131513"
+      },
+      {
+        "artistName": "Hannes Liebrandt & Niklas Fischer",
+        "id": "1000810348216",
+        "name": "Feeddrop für Tatort Geschichte: Neustart 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/24/ac/3d/24ac3d88-e164-277e-aee4-17f10c823920/mza_7077908120397772942.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/feeddrop-f%C3%BCr-tatort-geschichte-neustart-2027/id1562218309?i=1000810348216"
+      },
+      {
+        "artistName": "Stefan Schulz",
+        "id": "1000810300761",
+        "name": "Einen guten Übergang",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/45/50/a9/4550a94f-0e79-c5d2-8f35-c0dfa171802c/mza_14152584290719539857.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/einen-guten-%C3%BCbergang/id1524016720?i=1000810300761"
+      },
+      {
+        "artistName": "Karsten Arndt",
+        "id": "1000810251509",
+        "name": "In der Eifel brennt noch Licht – mit Christian Menzel und Timo Kluck",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e6/11/d5/e611d592-130f-4152-6ccd-9f40851cbeb6/mza_2100927365081951727.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Rund ums Auto"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/in-der-eifel-brennt-noch-licht-mit-christian-menzel/id1464504079?i=1000810251509"
+      },
+      {
+        "artistName": "Frankfurter Allgemeine Zeitung",
+        "id": "1000810296283",
+        "name": "Best of 2026: Was regt euch denn so auf, Gen Z?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/3a/21/29/3a212949-44e7-8fd1-491e-cc70493ba660/mza_11304425459709583868.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Nachrichten des Tages"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/best-of-2026-was-regt-euch-denn-so-auf-gen-z/id1494882653?i=1000810296283"
+      },
+      {
+        "artistName": "Florian Schroeder, Kevin Kühnert, Pool Artists",
+        "id": "1000810228602",
+        "name": "Wanderer, Wale, Warenhäuser: Der Rückblick auf 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6c/dd/bb/6cddbb09-8a01-b90a-6374-95fe4085d33b/mza_13007301167141572902.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/wanderer-wale-warenh%C3%A4user-der-r%C3%BCckblick-auf-2026/id6831165042?i=1000810228602"
+      },
+      {
+        "artistName": "Alex",
+        "id": "1000810195567",
+        "name": "#265 Bonusfolge: Der Feind im eigenen Haus X Puppies And Crime #02",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/da/52/59/da52598a-9feb-c1a7-3131-390afaa4b4d0/mza_4506016896837347881.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/265-bonusfolge-der-feind-im-eigenen-haus-x-puppies/id1440757388?i=1000810195567"
+      },
+      {
+        "artistName": "Gottwald",
+        "id": "1000810210714",
+        "name": "Silvester-Tipp: Todesschüsse von Brackwede",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f2/f9/7e/f2f97e8d-ecfd-d00c-daab-4086d7032fb2/mza_11146113855441136472.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/silvester-tipp-todessch%C3%BCsse-von-brackwede/id1652695876?i=1000810210714"
+      },
+      {
+        "artistName": "Paul Ronzheimer",
+        "id": "1000810052303",
+        "name": "Inside Kuba: Trumps Plan für den Regime-Wechsel. Mit Katrin Hansing",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e8/d9/4f/e8d94f18-1276-927b-7b13-828908991abd/mza_2364764982707169076.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/inside-kuba-trumps-plan-f%C3%BCr-den-regime-wechsel-mit/id1700432142?i=1000810052303"
+      },
+      {
+        "artistName": "stern / Steffen Gassel, Moritz Gathmann, Christian Mölling",
+        "id": "1000810196972",
+        "name": "Das Jahr der US-Interventionen: \"Trump hat die eigene Militärmacht 2026 massiv überschätzt\"",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/e7/4c/8ae74cee-e3d2-b5a7-23cf-baa48f82475b/mza_160316165315674559.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Nachrichten",
+            "url": "https://itunes.apple.com/de/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/das-jahr-der-us-interventionen-trump-hat-die-eigene/id1613173261?i=1000810196972"
+      },
+      {
+        "artistName": "Dipl. Psych. Franca Cerutti",
+        "id": "1000810121003",
+        "name": "\"Vom Fischer und seiner Frau\": Psychologie im Märchen",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/5e/dc/ab5edc7b-9908-f503-3faa-7b1eb1ccf491/mza_13209121520196133806.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Mentale Gesundheit"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/vom-fischer-und-seiner-frau-psychologie-im-m%C3%A4rchen/id1332049198?i=1000810121003"
+      },
+      {
+        "artistName": "Nukular Netzwerk",
+        "id": "1000810207805",
+        "name": "Episode 282: Jahresrückblick 2006 Teil 2 (Games + Top 100)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4e/2d/98/4e2d98a4-f463-9638-7b14-4ef6754d0d11/mza_18317598926728598640.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1502",
+            "name": "Freizeit",
+            "url": "https://itunes.apple.com/de/genre/id1502"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/episode-282-jahresr%C3%BCckblick-2006-teil-2-games-top-100/id902428743?i=1000810207805"
+      },
+      {
+        "artistName": "Atze Schröder",
+        "id": "1000810348518",
+        "name": "Es tut mir leid!",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/fb/a0/e0fba019-3d07-9fd0-d1ea-8ee9a79ed99e/mza_10783077677770051128.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/es-tut-mir-leid/id1454152434?i=1000810348518"
+      },
+      {
+        "artistName": "Spotify & Bill und Tom Kaulitz",
+        "id": "1000808951730",
+        "name": "Glückwunsch zur Schönheits-OP",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e4/8e/f4/e48ef47b-1b45-8c90-52d9-b7c8a969e8e0/mza_6955658718956005231.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/gl%C3%BCckwunsch-zur-sch%C3%B6nheits-op/id1694338196?i=1000808951730"
+      },
+      {
+        "artistName": "Wikipedia & Schønlein Media",
+        "id": "1000810147718",
+        "name": "Feuerwerk",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8a/ef/b1/8aefb1f2-51f8-042e-9d8c-9aada2c47f61/mza_5126803854106158702.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1304",
+            "name": "Bildung",
+            "url": "https://itunes.apple.com/de/genre/id1304"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/feuerwerk/id1484969338?i=1000810147718"
+      },
+      {
+        "artistName": "Schønlein Media",
+        "id": "1000810146413",
+        "name": "Teilung des Mongolischen Reiches",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/7c/74/e5/7c74e56d-6e7f-631b-6571-f5f6e70b7e9d/mza_12865023742038149639.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Geschichte",
+            "url": "https://itunes.apple.com/de/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/teilung-des-mongolischen-reiches/id1617596175?i=1000810146413"
+      },
+      {
+        "artistName": "Edeltalk",
+        "id": "1000809633340",
+        "name": "CrispyRob über Kontrollverlust, YouTube-Comeback und Beyblade-Turniere (#435)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/87/0b/03/870b0353-a4aa-cc7a-74a6-dce345041ed9/mza_12112644348909612386.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/crispyrob-%C3%BCber-kontrollverlust-youtube-comeback-und/id1444619566?i=1000809633340"
+      },
+      {
+        "artistName": "Lea Herfurtner, Michael Graf, Heiko Klinge",
+        "id": "1000810249382",
+        "name": "Die Quittung nach dem Milliarden-Boom | Unser Gaming-Jahresrückblick",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/7d/85/df/7d85df5c-cbc3-cba2-ce17-b7c5b432a3fe/mza_8436980124588704132.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Videospiele"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/die-quittung-nach-dem-milliarden-boom-unser-gaming/id1207844441?i=1000810249382"
+      },
+      {
+        "artistName": "ZDF, Markus Lanz & Richard David Precht",
+        "id": "1000809312977",
+        "name": "#277 (Wintergespräch mit der Philosophin Svenja Flaßpöhler)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/6b/e0/776be00d-6661-737d-a7dd-f5662c5fa110/mza_18360247097984895676.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/277-wintergespr%C3%A4ch-mit-der-philosophin-svenja-fla%C3%9Fp%C3%B6hler/id1582828457?i=1000809312977"
+      },
+      {
+        "artistName": "WELT",
+        "id": "1000810211183",
+        "name": "Kein Handy, kein Laptop – Was bringt Dopamin-Fasten wirklich? (Wiederholung)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/a2/2a/68a22a01-be59-6685-2853-b10d6e103e43/mza_9458542464565831962.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1533",
+            "name": "Wissenschaft",
+            "url": "https://itunes.apple.com/de/genre/id1533"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/kein-handy-kein-laptop-was-bringt-dopamin-fasten-wirklich/id1637836095?i=1000810211183"
+      },
+      {
+        "artistName": "General a.D. Erhard Bühler",
+        "id": "1000809993817",
+        "name": "#397 Angriff auf Kuba: Hat Trump jedes Maß verloren?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/ef/0d/92ef0df3-ad3a-7c0f-f90c-b3fd8833cca7/mza_8683252781173884483.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politik"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/397-angriff-auf-kuba-hat-trump-jedes-ma%C3%9F-verloren/id1613697151?i=1000809993817"
+      },
+      {
+        "artistName": "Constantin Groß, Patrick Jost",
+        "id": "1000810296397",
+        "name": "Nachtgeflüster #181 | Unheimliche Erlebnisse der Community",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/3f/e8/e03fe8f5-1a9c-85e0-62ab-f6ac06b3caee/mza_3159190800836970073.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/nachtgefl%C3%BCster-181-unheimliche-erlebnisse-der-community/id1665746658?i=1000810296397"
+      },
+      {
+        "artistName": "Christine Westermann & Mona Ameziane",
+        "id": "1000809865870",
+        "name": "Rückblick – über ein besonderes Jahr",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/cc/7d/14cc7d94-591c-72cf-d6a0-6738eea20e88/mza_17613409708523705228.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Bücher"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/r%C3%BCckblick-%C3%BCber-ein-besonderes-jahr/id1689613765?i=1000809865870"
+      },
+      {
+        "artistName": "RTL+ / Philipp Fleiter",
+        "id": "1000809307298",
+        "name": "Nebenan Weltweit 12 – 33.000 Opfer",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/de/06/5d/de065de3-8324-9be0-88bf-0db6abd9ed69/mza_10099915940344458048.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/nebenan-weltweit-12-33-000-opfer/id1449598446?i=1000809307298"
+      },
+      {
+        "artistName": "Blitzlichtgewitter",
+        "id": "1000810348515",
+        "name": "DER PROMIHOF: Blitzlichtgewitter vor Ort! Jennifer Iglesias packt aus: Sind diese Realitystars fake?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/83/5a/9a/835a9a52-2fc5-57f5-22a7-4d79dcb2354d/mza_12065916113131377610.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1309",
+            "name": "TV und Film",
+            "url": "https://itunes.apple.com/de/genre/id1309"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/der-promihof-blitzlichtgewitter-vor-ort-jennifer-iglesias/id1625886309?i=1000810348515"
+      },
+      {
+        "artistName": "Holger Klein, Alexandra Tobor",
+        "id": "1000810180002",
+        "name": "Mutter Nikolaus Prompt Injection",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/aa/09/7d/aa097d73-55a5-b55c-e907-d5d19734bf8f/mza_533239283115328203.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/mutter-nikolaus-prompt-injection/id442120605?i=1000810180002"
+      },
+      {
+        "artistName": "Matze Hielscher & Mit Vergnügen",
+        "id": "1000809574123",
+        "name": "Astrologin Kirsten Hanser – Was erwartet dein Sternzeichen 2027?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/30/c4/d030c487-8fad-1b82-57bf-c7d72d95b40a/mza_10459763192715086953.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Gesellschaft und Kultur",
+            "url": "https://itunes.apple.com/de/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/astrologin-kirsten-hanser-was-erwartet-dein-sternzeichen/id1168045239?i=1000809574123"
+      },
+      {
+        "artistName": "BosePark",
+        "id": "1000810198024",
+        "name": "Der maskierte Mondscheinmörder - Phantom Killer von Texarkana - Teil 1",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/7f/7d/f07f7d16-1496-84cc-4834-724e38980e95/mza_3169847640473610166.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Wahre Kriminalfälle",
+            "url": "https://itunes.apple.com/de/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/der-maskierte-mondscheinm%C3%B6rder-phantom-killer-von-texarkana/id1752960886?i=1000810198024"
+      },
+      {
+        "artistName": "Philipp Westermeyer - OMR",
+        "id": "1000810047388",
+        "name": "Milliardenumsatz mit Aufbackbrötchen: Harry-Brot-Chef Thomas Blohm (#971)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/18/91/37/18913749-0374-76d2-2390-73d5e0dac692/mza_14397596680653451854.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Marketing"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/milliardenumsatz-mit-aufbackbr%C3%B6tchen-harry-brot-chef/id1056312052?i=1000810047388"
+      },
+      {
+        "artistName": "Laura Larsson & Simon Dömer",
+        "id": "1000810028816",
+        "name": "Winterblues",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/69/de/b4/69deb4d4-1ca3-4e22-214f-3a11dd7472a5/mza_1846768956241048309.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/winterblues/id1589803295?i=1000810028816"
+      },
+      {
+        "artistName": "DER SPIEGEL",
+        "id": "1000810028069",
+        "name": "Reset für 2027: Gut klarkommen",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/47/2a/52/472a523d-439d-f31d-bfbb-899803a6130e/mza_4999225432614845663.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Mentale Gesundheit"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/reset-f%C3%BCr-2027-gut-klarkommen/id1481626042?i=1000810028069"
+      },
+      {
+        "artistName": "Matteo und Sashka",
+        "id": "1000810195712",
+        "name": "Wer 2027 Internetverbot braucht & die größten Flops des Jahres",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/ff/6d/1cff6df5-8637-9b1f-052a-6d65ff678250/mza_10086884520247165860.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Comedy",
+            "url": "https://itunes.apple.com/de/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/wer-2027-internetverbot-braucht-die-gr%C3%B6%C3%9Ften-flops-des/id1853829969?i=1000810195712"
+      },
+      {
+        "artistName": "Bärbel Schäfer, Silke Zapatka",
+        "id": "1000810267109",
+        "name": "088 - Jahresrückblick 2026: Dolly Parton, Epstein-Files und Partymaus trifft Silvestermuffel",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/e6/75/0ee675d9-460e-3d5a-6f19-c61cb0b1597e/mza_3894021254854478064.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Beziehungen"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/088-jahresr%C3%BCckblick-2026-dolly-parton-epstein-files/id1812858118?i=1000810267109"
+      },
+      {
+        "artistName": "Tichys Einblick",
+        "id": "1000810348090",
+        "name": "Himmel voller Farben, Köpfe voller Verbote: Der große Feuerwerks-Schwindel - TE Wecker am 01.01.2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8b/88/93/8b889394-e66e-b136-0499-b65c83bdb9f0/mza_742597568371659048.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Nachrichten",
+            "url": "https://itunes.apple.com/de/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/de/podcast/himmel-voller-farben-k%C3%B6pfe-voller-verbote-der-gro%C3%9Fe/id1473344115?i=1000810348090"
+      }
+    ]
+  }
+}

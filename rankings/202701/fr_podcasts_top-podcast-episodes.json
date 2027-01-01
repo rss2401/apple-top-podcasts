@@ -1,0 +1,1475 @@
+{
+  "feed": {
+    "title": "Épisodes populaires",
+    "id": "https://rss.marketingtools.apple.com/api/v2/fr/podcasts/top/100/podcast-episodes.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/fr/podcasts/top/100/podcast-episodes.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "fr",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 11:26:47 +0000",
+    "results": [
+      {
+        "artistName": "Laurent Ruquier",
+        "id": "1000810310623",
+        "name": "L'INTÉGRALE - Les meilleures histoires drôles des Grosses Têtes",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/bd/97/fbbd9792-f48a-8911-075d-e120c189c6a0/mza_7263777788192676946.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-les-meilleures-histoires-dr%C3%B4les-des-grosses/id369369012?i=1000810310623"
+      },
+      {
+        "artistName": "Fabrice Drouelle",
+        "id": "1000810290986",
+        "name": "Martin Gray, le témoin",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/eb/52/d6/eb52d66c-8648-dc9b-2224-b331444f510f/mza_268587441747578781.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Documentaire"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/martin-gray-le-t%C3%A9moin/id912451024?i=1000810290986"
+      },
+      {
+        "artistName": "Laurent Ruquier",
+        "id": "1000810144854",
+        "name": "L'INTÉGRALE - Le Best of du mercredi 30 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/80/2f/37802f07-2a8b-28c4-1b48-a4b68688bd60/mza_15336345478564533442.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-du-mercredi-30-d%C3%A9cembre-2026/id369369012?i=1000810144854"
+      },
+      {
+        "artistName": "Guillaume Pley",
+        "id": "1000810097153",
+        "name": "BRUNO LE MAIRE, L’ANCIEN MINISTRE DE L’ÉCONOMIE, BALANCE TOUT : S*XE, MANIGANCES ET TRAHISONS…",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/10/ea/43/10ea4307-7b3e-5b9e-ad01-7005caf69a5f/mza_5735938819504065342.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/bruno-le-maire-lancien-ministre-de-l%C3%A9conomie-balance/id1691740320?i=1000810097153"
+      },
+      {
+        "artistName": "France Télévisions",
+        "id": "1000810318565",
+        "name": "Impôts, banques, élections… La France frappée par les cyberattaques - L'intégrale -",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/eb/30/1d/eb301d88-3742-9fd0-ca1e-5cd84351af15/mza_6082180358875460281.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/imp%C3%B4ts-banques-%C3%A9lections-la-france-frapp%C3%A9e-par-les/id1438726711?i=1000810318565"
+      },
+      {
+        "artistName": "Slate.fr Podcasts",
+        "id": "1000810221422",
+        "name": "Une affaire de femmes",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/34/1f/3a341fd1-41ac-401b-2721-50e2245be56d/mza_7797341130086209673.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/une-affaire-de-femmes/id1567870398?i=1000810221422"
+      },
+      {
+        "artistName": "Jacques Pradel - TF1",
+        "id": "1000724673404",
+        "name": "L’affaire des sœurs Wallemacq : Double meurtre au pied du sapin",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c0/35/6c/c0356c50-2cfe-7003-cf37-802e2c3153d7/mza_7700008697478933172.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-des-s%C5%93urs-wallemacq-double-meurtre-au-pied/id1509742508?i=1000724673404"
+      },
+      {
+        "artistName": "Lorànt Deutsch",
+        "id": "1000810294007",
+        "name": "Marie-Antoine Carême : roi des chefs et chef des rois",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/26/ca/1e26cabb-261f-a88d-652d-0705f36e3923/mza_3195889580354522836.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/marie-antoine-car%C3%AAme-roi-des-chefs-et-chef-des-rois/id1583548883?i=1000810294007"
+      },
+      {
+        "artistName": "France Culture",
+        "id": "1000810348571",
+        "name": "[DÉCOUVERTE 🔎] Guillaume le Conquérant, une histoire de la violence au Moyen Âge | 1/5 · L’héritage des vikings",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/12/19/c812197b-02e8-4f25-8322-f0e03a8e8d4a/mza_9809900823850443782.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/d%C3%A9couverte-guillaume-le-conqu%C3%A9rant-une-histoire-de/id390164336?i=1000810348571"
+      },
+      {
+        "artistName": "France Télévisions",
+        "id": "1000810243413",
+        "name": "[Rediffusion] Enfant et au cœur d'une affaire criminelle - L'intégrale -",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/fb/a3/4afba374-37d0-5933-8dcc-b48c35ef248b/mza_14912852460637504230.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/rediffusion-enfant-et-au-c%C5%93ur-dune-affaire-criminelle/id1561370616?i=1000810243413"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810338253",
+        "name": "L'intégrale de L'After Foot du jeudi 31 décembre 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/62/36/1b6236c8-db2b-0fa7-8530-b1691607962a/mza_8114194240759444394.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-de-lafter-foot-du-jeudi-31-d%C3%A9cembre-2026/id140644703?i=1000810338253"
+      },
+      {
+        "artistName": "Stéphanie Duncan",
+        "id": "1000810286499",
+        "name": "La Commune de Paris : page maudite ou page glorieuse de l'Histoire ? (L'intégrale)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/7a/66/247a6681-882d-a6ef-4b53-6ffb935ba1e5/mza_15631715236844147376.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-commune-de-paris-page-maudite-ou-page-glorieuse/id1035249857?i=1000810286499"
+      },
+      {
+        "artistName": "Le Parisien",
+        "id": "1000810305084",
+        "name": "Présidentielle : quel avenir judiciaire pour Marine Le Pen ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/95/3b/59953b81-b6a3-3842-027f-01fcbf84b681/mza_15067786509893548104.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actus du jour"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/pr%C3%A9sidentielle-quel-avenir-judiciaire-pour-marine-le-pen/id1460276302?i=1000810305084"
+      },
+      {
+        "artistName": "Jean-Alphonse Richard",
+        "id": "1000810289830",
+        "name": "L'INTÉGRALE - Phil Spector : coup de feu mortel au manoir",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/fb/e7/befbe7df-95dc-1591-1ebd-ceb22a8c7ee3/mza_1936418894326734871.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-phil-spector-coup-de-feu-mortel-au-manoir/id389542173?i=1000810289830"
+      },
+      {
+        "artistName": "Sonia Kronlund",
+        "id": "1000810287156",
+        "name": "Entartages, l’humour comme \"arme de destruction massive\"",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/07/c2/c5/07c2c58f-7afb-eaa5-df93-7f06371a8318/mza_8186126405134833214.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/entartages-lhumour-comme-arme-de-destruction-massive/id160879442?i=1000810287156"
+      },
+      {
+        "artistName": "Jean-Alphonse Richard",
+        "id": "1000810358080",
+        "name": "Alfred Cavanna : complot au châlet",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6d/ab/53/6dab535a-6f1f-2bd9-428e-f4ca37efb1a0/mza_14502083284836799052.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/alfred-cavanna-complot-au-ch%C3%A2let/id1593842944?i=1000810358080"
+      },
+      {
+        "artistName": "Radio Classique",
+        "id": "1000810289260",
+        "name": "Vatel, le cuisinier qui s’est donné la mort pour n’avoir pas pu satisfaire Louis XIV",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/57/96/c557969b-dee8-338f-22ba-a7f7aa9e4268/mza_18411919017459470866.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/vatel-le-cuisinier-qui-sest-donn%C3%A9-la-mort-pour-navoir/id1434297164?i=1000810289260"
+      },
+      {
+        "artistName": "André Dussollier, Isabelle Choquet",
+        "id": "1000810357696",
+        "name": "L'INTÉGRALE - Frank Sinatra, crooner en eaux troubles",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/c7/4e/85c74e09-4834-b9fc-558e-a23789700652/mza_10681579500812434222.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-frank-sinatra-crooner-en-eaux-troubles/id1834670628?i=1000810357696"
+      },
+      {
+        "artistName": "Jean-Marie Goix",
+        "id": "1000810357556",
+        "name": "Affaire Frédéric Péchier : médecin héroïque ou docteur empoisonneur ? (2/2)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/67/0e/4e/670e4e54-951b-4e00-3a66-6eba399fd505/mza_10094311368988162418.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/affaire-fr%C3%A9d%C3%A9ric-p%C3%A9chier-m%C3%A9decin-h%C3%A9ro%C3%AFque-ou-docteur/id1710726263?i=1000810357556"
+      },
+      {
+        "artistName": "Tales From the Click",
+        "id": "1000810071184",
+        "name": "Podliesse : le restau seul et le dentifrice avec Mehdi Maizi",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/19/f7/7a/19f77a66-20ec-33bc-169e-4076375c1c3e/mza_17819312022790960420.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Dans les coulisses"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/podliesse-le-restau-seul-et-le-dentifrice-avec-mehdi-maizi/id1483918693?i=1000810071184"
+      },
+      {
+        "artistName": "Jean-Marie Goix",
+        "id": "1000810040548",
+        "name": "Affaire Frédéric Péchier : médecin héroïque ou docteur empoisonneur ? (1/2)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/97/bd/a097bdd7-1251-a633-e116-0e317985e700/mza_5842189632808363684.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/affaire-fr%C3%A9d%C3%A9ric-p%C3%A9chier-m%C3%A9decin-h%C3%A9ro%C3%AFque-ou-docteur/id1710726263?i=1000810040548"
+      },
+      {
+        "artistName": "Jean-Alphonse Richard",
+        "id": "1000810331514",
+        "name": "\"RÉVEILLON 80\" - Jean-Alphonse Richard raconte sa jeunesse avec Tanguy Pastureau",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6a/83/69/6a8369f3-16f3-704e-3c8b-09236006473d/mza_10764608396443622282.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/r%C3%A9veillon-80-jean-alphonse-richard-raconte-sa-jeunesse/id389542173?i=1000810331514"
+      },
+      {
+        "artistName": "DJ FLORUM",
+        "id": "1000809477583",
+        "name": "NEW YEAR MIX 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c2/5b/0c/c25b0c40-6c9a-e36a-3970-bcca73a840c3/mza_3512792983861222502.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1310",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id1310"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/new-year-mix-2027/id602111158?i=1000809477583"
+      },
+      {
+        "artistName": "DJ BENS",
+        "id": "1000809621155",
+        "name": "DJ BENS MIX JOUR DE L'AN 2027",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/43/35/47/43354793-a604-7715-5e5e-501dad8a5354/mza_6162786154256848136.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1310",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id1310"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/dj-bens-mix-jour-de-lan-2027/id578607792?i=1000809621155"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810274051",
+        "name": "L'intégrale des Grandes Gueules du jeudi 31 décembre 2026 avec Abel Boyi, Emmanuel de Villiers et Bruno Poncet - 09h/12h",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/66/d1/8a/66d18a76-4e87-5620-d50d-c5bf4d4827a8/mza_13674138521761709188.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actus du jour"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-des-grandes-gueules-du-jeudi-31-d%C3%A9cembre/id82354094?i=1000810274051"
+      },
+      {
+        "artistName": "Fabrice Drouelle",
+        "id": "1000810124622",
+        "name": "Le « Grand smog » de 1952 : Londres asphyxiée",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/07/c9/6e07c9af-c6a6-d4f6-4373-b8bdecda8c4b/mza_9860290451302174117.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Documentaire"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-grand-smog-de-1952-londres-asphyxi%C3%A9e/id912451024?i=1000810124622"
+      },
+      {
+        "artistName": "Philippe Caverivière",
+        "id": "1000810248756",
+        "name": "Best-of : spécial Miss France",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/67/e4/3a67e4ad-dc5c-5a5b-e2a8-f69c485056a6/mza_6868543664432464131.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Humour",
+            "url": "https://itunes.apple.com/fr/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/best-of-sp%C3%A9cial-miss-france/id1477882043?i=1000810248756"
+      },
+      {
+        "artistName": "Europe 1",
+        "id": "1000810299007",
+        "name": "Hondelatte raconte : L'année 1997 [4/5]",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/7f/4d/5c7f4d2d-2863-155d-a325-271753e5ca6f/mza_9712346668776611716.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/hondelatte-raconte-lann%C3%A9e-1997-4-5/id1146402624?i=1000810299007"
+      },
+      {
+        "artistName": "Konbini",
+        "id": "1000810056459",
+        "name": "Cocottee et les foyers de frencherie",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/53/46/4c5346cd-27b3-266e-2cfb-067502f746f3/mza_11881960222871584703.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comédie : les interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/cocottee-et-les-foyers-de-frencherie/id1644493181?i=1000810056459"
+      },
+      {
+        "artistName": "Jacques Pradel",
+        "id": "1000810357635",
+        "name": "L'affaire Anne-Sophie Girollet",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/17/7f/a3/177fa34c-442b-ddd3-9eef-17cc9836d45d/mza_9175665190677311923.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-anne-sophie-girollet/id1616146073?i=1000810357635"
+      },
+      {
+        "artistName": "Europe 1 Archives",
+        "id": "1000810228104",
+        "name": "LES RÉCITS EXTRAORDINAIRES - Un incendie au Tyrol",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0f/0b/eb/0f0beb0d-d114-13e9-a67b-90ab3a411f98/mza_1714216989675488098.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/les-r%C3%A9cits-extraordinaires-un-incendie-au-tyrol/id1581950528?i=1000810228104"
+      },
+      {
+        "artistName": "Europe1",
+        "id": "1000810228630",
+        "name": "Marc Antoine, l'homme qui défia Rome - Rediffusion",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/26/13/0d/26130db9-826b-740e-25b0-f90cbc0d034a/mza_5882606674237931957.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/marc-antoine-lhomme-qui-d%C3%A9fia-rome-rediffusion/id423534806?i=1000810228630"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810185339",
+        "name": "L'intégrale de L'After Foot du mercredi 30 décembre 2026",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/62/36/1b6236c8-db2b-0fa7-8530-b1691607962a/mza_8114194240759444394.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-de-lafter-foot-du-mercredi-30-d%C3%A9cembre-2026/id140644703?i=1000810185339"
+      },
+      {
+        "artistName": "Le Monde",
+        "id": "1000810222213",
+        "name": "Cuba : tout comprendre à l’attaque américaine",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3c/aa/be/3caabec1-7f81-fadb-1418-bccde7b7dfd6/mza_7066772367454975571.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actus du jour"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/cuba-tout-comprendre-%C3%A0-lattaque-am%C3%A9ricaine/id1704984604?i=1000810222213"
+      },
+      {
+        "artistName": "Maëwenn Le Coroller-Richard",
+        "id": "1000810210831",
+        "name": "Elle a tué et démembré sa collègue par \"jalousie\" : avocat général, il raconte le procès de la \"dépeceuse du canal\" pour un meurtre \"d'une extrême cruauté\"",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/61/2b/02612b53-571c-c9a3-9b2a-8433477160e3/mza_6636322709078576327.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/elle-a-tu%C3%A9-et-d%C3%A9membr%C3%A9-sa-coll%C3%A8gue-par-jalousie/id1465111348?i=1000810210831"
+      },
+      {
+        "artistName": "Lorànt Deutsch",
+        "id": "1000810126853",
+        "name": "La Grande Muraille de Chine : les mystères du dragon de pierre",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a2/46/8f/a2468f8a-7013-7823-5d9c-31c3161a0ffa/mza_9760530493150274285.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-grande-muraille-de-chine-les-myst%C3%A8res-du-dragon-de-pierre/id1583548883?i=1000810126853"
+      },
+      {
+        "artistName": "Vincent Parizot",
+        "id": "1000810210094",
+        "name": "Reinhard Heydrich, \"boucher de Prague\" et cerveau de la Solution finale",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/46/5f/57/465f578d-074d-0e9f-9bb9-1d6b4e5fd0da/mza_2845849978311482881.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/reinhard-heydrich-boucher-de-prague-et-cerveau-de/id1765145100?i=1000810210094"
+      },
+      {
+        "artistName": "Hugo Décrypte",
+        "id": "1000810320543",
+        "name": "Vous avez loupé ces 7 actualités en 2026. (31/12)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/22/b0/c822b08a-059a-29d1-b161-dd99a07aab50/mza_6456604112673584263.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/vous-avez-loup%C3%A9-ces-7-actualit%C3%A9s-en-2026-31-12/id1552365367?i=1000810320543"
+      },
+      {
+        "artistName": "France Télévisions",
+        "id": "1000810330738",
+        "name": "Impôts, banques, élections… La France frappée par les cyberattaques - Vos questions sms -",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fc/a4/26/fca42617-991f-ba0f-47b7-af9baa40aaae/mza_12731049941472125456.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/imp%C3%B4ts-banques-%C3%A9lections-la-france-frapp%C3%A9e-par-les/id1438726711?i=1000810330738"
+      },
+      {
+        "artistName": "Storiavoce",
+        "id": "1000810254737",
+        "name": "Marie-Louise d'Autriche, au-delà de la légende, avec Charles-Éloi Vial",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/71/35/8f71352c-6495-cf96-3ee9-5aedd1483d94/mza_16864532296456374620.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/marie-louise-dautriche-au-del%C3%A0-de-la-l%C3%A9gende-avec/id1370632727?i=1000810254737"
+      },
+      {
+        "artistName": "Laurent Ruquier",
+        "id": "1000809985120",
+        "name": "L'INTÉGRALE - Le Best of du mardi 29 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/f5/2d/47f52da0-8fd1-cb06-4a64-bcebab656c49/mza_18139179273704102173.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-du-mardi-29-d%C3%A9cembre-2026/id369369012?i=1000809985120"
+      },
+      {
+        "artistName": "Europe 1",
+        "id": "1000810373802",
+        "name": "Le magot des Raspini - Le récit (1/2)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0a/10/16/0a101643-8b79-e1b0-5d4e-cd8e4f31e6be/mza_5336926835007642629.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-magot-des-raspini-le-r%C3%A9cit-1-2/id1146402624?i=1000810373802"
+      },
+      {
+        "artistName": "Nora Hamzawi",
+        "id": "1000810217053",
+        "name": "Episode spécial fêtes avec Jérémy Ferrari et Tristan Lopin 2/2",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/75/be/5d75be32-60f9-97c2-30f8-51164e06d344/mza_14770211033331005652.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comédie : les interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/episode-sp%C3%A9cial-f%C3%AAtes-avec-j%C3%A9r%C3%A9my-ferrari-et-tristan/id1877628982?i=1000810217053"
+      },
+      {
+        "artistName": "Philippe Bouvard",
+        "id": "1000810210783",
+        "name": "L'intégrale du 11 novembre 1996",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5a/18/79/5a187965-0553-b8e8-25be-d9ebe3c1bc67/mza_16000641159695035738.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Humour",
+            "url": "https://itunes.apple.com/fr/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-du-11-novembre-1996/id1653946628?i=1000810210783"
+      },
+      {
+        "artistName": "Guillaume Pley",
+        "id": "1000809933792",
+        "name": "ON EST ALLÉS À CRANS-MONTANA : 3 GRANDS BRÛLÉS RACONTENT L’ENFER (CORPS EMPI­LÉS, PEAU QUI PEND…)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7a/9e/70/7a9e701a-8751-5d36-6c0b-8d793123ab76/mza_3244725495733800704.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/on-est-all%C3%A9s-%C3%A0-crans-montana-3-grands-br%C3%BBl%C3%A9s-racontent/id1691740320?i=1000809933792"
+      },
+      {
+        "artistName": "Bababam",
+        "id": "1000804006637",
+        "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (4/4) : avouer l’inavouable ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/8f/53/b08f5335-275e-9ec2-d420-a8fc0d2f5026/mza_11602165080319898247.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804006637"
+      },
+      {
+        "artistName": "INA",
+        "id": "1000810008532",
+        "name": "[Joyeux Noël...] - Fallait-il que je t'aime",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/f9/ba/e8f9bac0-b7b3-5023-fe06-6eb0121895ac/mza_3425694712773000921.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Drame"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/joyeux-no%C3%ABl-fallait-il-que-je-taime/id1672297528?i=1000810008532"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810311376",
+        "name": "L'intégrale du Super Moscato Show du jeudi 31 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/25/a2/2e/25a22e80-8706-3db0-a7c8-e2fa664560e7/mza_12270623128386519526.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-du-super-moscato-show-du-jeudi-31-d%C3%A9cembre-2026/id267165284?i=1000810311376"
+      },
+      {
+        "artistName": "Jean-Alphonse Richard",
+        "id": "1000810209958",
+        "name": "Lisa Nowak : mission sans retour pour l'astronaute",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c2/c7/d4/c2c7d47b-252f-ac8a-e80b-5a515aa0c3f6/mza_14037341752219511851.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lisa-nowak-mission-sans-retour-pour-lastronaute/id1593842944?i=1000810209958"
+      },
+      {
+        "artistName": "Caroline Dublanche",
+        "id": "1000810357632",
+        "name": "Rupture : Marie regrette encore sa rupture 10 ans après",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1f/2a/00/1f2a0080-3962-5650-1e75-e8c458d10bba/mza_9716360635539146456.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Journaux personnels"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/rupture-marie-regrette-encore-sa-rupture-10-ans-apr%C3%A8s/id1434411118?i=1000810357632"
+      },
+      {
+        "artistName": "Jonathan Langlois",
+        "id": "1000810063051",
+        "name": "☕️ L’équilibre vie pro / vie perso est-il un mythe ? Avec Adèle Van Reeth",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c6/18/74/c618749b-cc7c-0d5b-cb1e-7068961bd932/mza_4773204393606695028.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/l%C3%A9quilibre-vie-pro-vie-perso-est-il-un-mythe-avec/id1677352708?i=1000810063051"
+      },
+      {
+        "artistName": "CNEWS",
+        "id": "1000810333695",
+        "name": "L'Heure des Pros 2 (Émission du 31/12/2026)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/72/8a/16/728a1686-c2ce-ae82-1662-29b59580ca63/mza_5362854422171243293.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politique"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lheure-des-pros-2-%C3%A9mission-du-31-12-2026/id1624924422?i=1000810333695"
+      },
+      {
+        "artistName": "France Télévisions",
+        "id": "1000810156848",
+        "name": "Missile russe en Europe : les étonnantes excuses de Poutine... - L'intégrale -",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/2e/e2/412ee2d3-fba1-052c-e252-5b8742f197d1/mza_15646036765411754100.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/missile-russe-en-europe-les-%C3%A9tonnantes-excuses-de/id1438726711?i=1000810156848"
+      },
+      {
+        "artistName": "André Dussollier, Isabelle Choquet",
+        "id": "1000810209828",
+        "name": "L'INTÉGRALE - Abba : de l'Eurovision au divorce",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ac/3f/44/ac3f449f-b560-d616-078a-9450b6942c7f/mza_14144791937580123143.png/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-abba-de-leurovision-au-divorce/id1834670628?i=1000810209828"
+      },
+      {
+        "artistName": "Laurent Ruquier",
+        "id": "1000810359811",
+        "name": "LE MEILLEUR DE BOUVARD - Une nonagénaire qui ne perd pas le Nord... La blague d'Amanda Lear",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/e9/00/f5e90096-e3b7-8f3a-3604-2da2e77905c6/mza_10265300383648531176.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-meilleur-de-bouvard-une-nonag%C3%A9naire-qui-ne-perd/id369369012?i=1000810359811"
+      },
+      {
+        "artistName": "Radio Classique",
+        "id": "1000810257103",
+        "name": "La fuite éperdue du Caravage",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f8/71/4e/f8714ea1-5f73-5113-359e-8b6eb4907cbe/mza_6814715693138191484.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-fuite-%C3%A9perdue-du-caravage/id1434297164?i=1000810257103"
+      },
+      {
+        "artistName": "Anne Soetemondt",
+        "id": "1000810251600",
+        "name": "Mais où est passé Mohammed ben Salmane ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e5/6b/2f/e56b2f36-6493-93e1-202e-e5d8ee71f566/mza_16885210652460416712.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/mais-o%C3%B9-est-pass%C3%A9-mohammed-ben-salmane/id115156820?i=1000810251600"
+      },
+      {
+        "artistName": "Initial Studio / France Télévisions",
+        "id": "1000810211073",
+        "name": "Vos épisodes préférés - Anne de Bretagne, deux fois reine (3/3)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/3a/11/613a116d-d013-6f1d-97aa-8737fde2e65d/mza_679663832358408913.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/vos-%C3%A9pisodes-pr%C3%A9f%C3%A9r%C3%A9s-anne-de-bretagne-deux-fois-reine-3-3/id1724311426?i=1000810211073"
+      },
+      {
+        "artistName": "Winamax",
+        "id": "1000810291931",
+        "name": "WFC -  LDC, CAN, Europe : les prédictions 2027 du WFC",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/cf/cd/fd/cfcdfdd1-0f1f-ce55-b4de-35b4b8371f43/mza_15510037799317435524.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/wfc-ldc-can-europe-les-pr%C3%A9dictions-2027-du-wfc/id1531278198?i=1000810291931"
+      },
+      {
+        "artistName": "Sara Kemacha",
+        "id": "1000810358040",
+        "name": "Œil qui pleure, gorge en feu... Quand un syndrome rarissime passe sous les radars",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/99/a5/3699a531-f7f7-1d3c-f453-efeafc4f9981/mza_8092399703246980047.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Médecine"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/%C5%93il-qui-pleure-gorge-en-feu-quand-un-syndrome/id1543149275?i=1000810358040"
+      },
+      {
+        "artistName": "Tanguy Pastureau",
+        "id": "1000810335611",
+        "name": "\"Réveillon 80\" : Tanguy Pastureau et ses invités finissent l'année 2026 sur RTL",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/3c/d4/543cd41b-6ef8-9d5c-7ee9-0711a55832d8/mza_15303775569072470204.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Humour",
+            "url": "https://itunes.apple.com/fr/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/r%C3%A9veillon-80-tanguy-pastureau-et-ses-invit%C3%A9s-finissent/id6804624781?i=1000810335611"
+      },
+      {
+        "artistName": "Laurent Gerra",
+        "id": "1000810290107",
+        "name": "IL Y A 10 ANS - La chronique du 31 décembre 2016",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/74/43/d3/7443d3a9-6c5e-ef19-d66f-a792465d96dc/mza_16239674486600873939.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/il-y-a-10-ans-la-chronique-du-31-d%C3%A9cembre-2016/id290152576?i=1000810290107"
+      },
+      {
+        "artistName": "Leslye Granaud",
+        "id": "1000810259395",
+        "name": "Ils et elles ont arrêté de chercher l'amour. Voici ce qui s'est passé",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ce/1e/72/ce1e7224-2b2e-d492-1118-3ad70d34f383/mza_14248792193860555283.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Relations"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/ils-et-elles-ont-arr%C3%AAt%C3%A9-de-chercher-lamour-voici-ce/id1705375570?i=1000810259395"
+      },
+      {
+        "artistName": "Initial Studio / France Télévisions",
+        "id": "1000810209928",
+        "name": "Vos épisodes préférés - Anne de Bretagne, deux fois reine (1/3)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/3a/11/613a116d-d013-6f1d-97aa-8737fde2e65d/mza_679663832358408913.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/vos-%C3%A9pisodes-pr%C3%A9f%C3%A9r%C3%A9s-anne-de-bretagne-deux-fois-reine-1-3/id1724311426?i=1000810209928"
+      },
+      {
+        "artistName": "Cogiteur Stories",
+        "id": "1000810229666",
+        "name": "Quand le jardinier se révèle être un cannibale",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/da/68/7d/da687d4b-278b-db83-b507-09135a1b2b70/mza_5698654768861886896.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/quand-le-jardinier-se-r%C3%A9v%C3%A8le-%C3%AAtre-un-cannibale/id1729152476?i=1000810229666"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810356384",
+        "name": "Le Best-of des nuits du Cazarre enchaîné du jeudi 31 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/65/c3/8865c37c-9bcc-d6c9-e2da-784da508ed7a/mza_715012060069032228.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-best-of-des-nuits-du-cazarre-encha%C3%AEn%C3%A9-du-jeudi-31/id1482611627?i=1000810356384"
+      },
+      {
+        "artistName": "Benjamin Brillaud",
+        "id": "1000810272822",
+        "name": "Les ambitieuses conquêtes islamiques - NOTA BENE",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9d/c3/58/9dc35859-a297-cd95-4cd3-0f3c5d87c64b/mza_14136099889031166422.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/les-ambitieuses-conqu%C3%AAtes-islamiques-nota-bene/id1573434643?i=1000810272822"
+      },
+      {
+        "artistName": "Fabrice Midal",
+        "id": "1000810242740",
+        "name": "Oubliez les résolutions : 9 vœux pour une année heureuse et formidable - avec Fabrice Midal - Dialogue #301",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1d/20/72/1d2072b8-a64e-0795-cb7d-cb1ecf7e3da2/mza_13683109561606312888.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Développement personnel"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/oubliez-les-r%C3%A9solutions-9-v%C5%93ux-pour-une-ann%C3%A9e-heureuse/id1542543989?i=1000810242740"
+      },
+      {
+        "artistName": "Thinkerview",
+        "id": "1000810124908",
+        "name": "Edgar-Yves Jr : Je vous #%&*  dessus ?",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/b4/00/fd/b400fdfa-6253-875e-f58d-715d994e9c4d/mza_17830958679990196098.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/edgar-yves-jr-je-vous-dessus/id1196519121?i=1000810124908"
+      },
+      {
+        "artistName": "Philippe Caverivière",
+        "id": "1000810243673",
+        "name": "Best-of : spécial vie de star de Philippe Caverivière",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/b7/93/8ab7930b-79a2-c606-df14-5d1e1175db5c/mza_1944616932373562596.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1303",
+            "name": "Humour",
+            "url": "https://itunes.apple.com/fr/genre/id1303"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/best-of-sp%C3%A9cial-vie-de-star-de-philippe-caverivi%C3%A8re/id1477882043?i=1000810243673"
+      },
+      {
+        "artistName": "Benoît Collombat, Cellule investigation de Radio France",
+        "id": "1000810229670",
+        "name": "Soupçons de management brutal à l'UNESCO / Comment l'aviation compte aggraver son bilan carbone",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b5/cd/e7/b5cde7e5-2ea7-73ca-c0b8-d99ed9e7c2e5/mza_2453432929797971904.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/soup%C3%A7ons-de-management-brutal-%C3%A0-lunesco-comment/id914113485?i=1000810229670"
+      },
+      {
+        "artistName": "Choses à Savoir",
+        "id": "1000810266024",
+        "name": "Quelle est la différence entre un bus et un car ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/31/55/a8/3155a807-e878-0453-86f7-1842cd32a186/mza_12348316116145026782.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1304",
+            "name": "Éducation",
+            "url": "https://itunes.apple.com/fr/genre/id1304"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/quelle-est-la-diff%C3%A9rence-entre-un-bus-et-un-car/id1048372492?i=1000810266024"
+      },
+      {
+        "artistName": "/influx",
+        "id": "1000810145867",
+        "name": "Coloscopie avec le Père Noël",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5e/3c/f0/5e3cf0c6-6d6d-3d74-3bac-3ed985f38da0/mza_13175699330363061391.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comédie : les interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/coloscopie-avec-le-p%C3%A8re-no%C3%ABl/id1752843346?i=1000810145867"
+      },
+      {
+        "artistName": "Louie Media",
+        "id": "1000810028189",
+        "name": "Amoureuse de l’amour",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7a/d4/f0/7ad4f0af-1d47-cb80-4ac1-78740780d1f4/mza_1989414946329178212.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Documentaire"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/amoureuse-de-lamour/id1534412600?i=1000810028189"
+      },
+      {
+        "artistName": "France Télévisions",
+        "id": "1000810228950",
+        "name": "[Rediffusion] Intelligence Artificielle : faut-il croire à l’IApocalypse ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/b4/f7/c9b4f7f4-49c1-d064-5951-917212ceca7f/mza_6121735809895966224.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/rediffusion-intelligence-artificielle-faut-il-croire/id1591633548?i=1000810228950"
+      },
+      {
+        "artistName": "Guillaume Pley",
+        "id": "1000809601129",
+        "name": "CAMERAS CACHÉES : STARS PIÉGÉES, ADULTÈRES EN DIRECT, SCANDALES ÉTOUFFÉS… ELLES BALANCENT TOUT !",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/1c/67/d41c67f7-9c74-08ba-c8b2-2c76a6f146ce/mza_6773695997992305505.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/cameras-cach%C3%A9es-stars-pi%C3%A9g%C3%A9es-adult%C3%A8res-en-direct-scandales/id1691740320?i=1000809601129"
+      },
+      {
+        "artistName": "Initial Studio / France Télévisions",
+        "id": "1000810210978",
+        "name": "Vos épisodes préférés - Anne de Bretagne, deux fois reine (2/3)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/3a/11/613a116d-d013-6f1d-97aa-8737fde2e65d/mza_679663832358408913.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/vos-%C3%A9pisodes-pr%C3%A9f%C3%A9r%C3%A9s-anne-de-bretagne-deux-fois-reine-2-3/id1724311426?i=1000810210978"
+      },
+      {
+        "artistName": "Écran Large",
+        "id": "1000810234661",
+        "name": "TOP 2026 : les 10 meilleurs films de l'année (Partie 2/2)",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/c5/7a/22c57a89-5179-fcdc-9b9e-ff566c6503b8/mza_7019009244066625700.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1309",
+            "name": "Télévision et cinéma",
+            "url": "https://itunes.apple.com/fr/genre/id1309"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/top-2026-les-10-meilleurs-films-de-lann%C3%A9e-partie-2-2/id1670838046?i=1000810234661"
+      },
+      {
+        "artistName": "Les Echos",
+        "id": "1000810300850",
+        "name": "« La France à Macron » (4/5) - Tibo Inshape ou la politique à l'ère des réseaux sociaux",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a6/47/3a/a6473a7e-7491-ec3c-e36c-9261c7458f7c/mza_13520862772263775290.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actus du jour"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-france-%C3%A0-macron-4-5-tibo-inshape-ou-la-politique/id1460685072?i=1000810300850"
+      },
+      {
+        "artistName": "Astrid de Villaines",
+        "id": "1000810245908",
+        "name": "GNL russe : l’Europe peut-elle mettre fin à sa dépendance ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f3/d1/1c/f3d11c27-fa7c-6a5b-053f-73b0d7f52910/mza_9619060172081926713.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1489",
+            "name": "Actualités",
+            "url": "https://itunes.apple.com/fr/genre/id1489"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/gnl-russe-leurope-peut-elle-mettre-fin-%C3%A0-sa-d%C3%A9pendance/id390165181?i=1000810245908"
+      },
+      {
+        "artistName": "Jean-Alphonse Richard",
+        "id": "1000810122683",
+        "name": "L'INTÉGRALE - Marcel Petiot : le docteur Satan",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ab/d7/8d/abd78d1a-7139-a00d-260b-f2e6a2bf268c/mza_11834049147519694921.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-marcel-petiot-le-docteur-satan/id389542173?i=1000810122683"
+      },
+      {
+        "artistName": "Caroline Dublanche",
+        "id": "1000810211111",
+        "name": "Rupture : L'ex-compagne de Louis l'a quitté pour un collègue à lui",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/83/11/38/83113889-ae45-ead9-46f1-6d9d39797fc3/mza_5878326790300785941.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Journaux personnels"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/rupture-lex-compagne-de-louis-la-quitt%C3%A9-pour/id1434411118?i=1000810211111"
+      },
+      {
+        "artistName": "BFM",
+        "id": "1000810209338",
+        "name": "Le Best-of des nuits du Cazarre enchaîné du mercredi 30 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/65/c3/8865c37c-9bcc-d6c9-e2da-784da508ed7a/mza_715012060069032228.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-best-of-des-nuits-du-cazarre-encha%C3%AEn%C3%A9-du-mercredi/id1482611627?i=1000810209338"
+      },
+      {
+        "artistName": "Bababam",
+        "id": "1000804005789",
+        "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (3/4) : la pièce manquante du puzzle",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/95/49/f09549a3-4c43-4396-73af-0e196c05fdbe/mza_17225080009525616483.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804005789"
+      },
+      {
+        "artistName": "Bababam",
+        "id": "1000804005654",
+        "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (2/4) : l’impensable découverte",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a0/2e/38/a02e38f0-fbd1-eb92-c5de-45ed94a98a09/mza_3841279711980817602.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804005654"
+      },
+      {
+        "artistName": "Thérèse Hargot",
+        "id": "1000810240477",
+        "name": "#105 Sébastien s'est fait quitter puis sa femme est revenue...",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ef/07/1b/ef071b23-8175-0351-bb09-1ada9955afba/mza_1288103820786151534.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Relations"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/105-s%C3%A9bastien-sest-fait-quitter-puis-sa-femme-est-revenue/id1608573179?i=1000810240477"
+      },
+      {
+        "artistName": "Patrick Cohen",
+        "id": "1000810247426",
+        "name": "La présidentielle à 100 jours du choix",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d2/3f/bb/d23fbbc2-94b4-f4a1-126a-7d066a74a4c8/mza_6491901906626180639.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Politique"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-pr%C3%A9sidentielle-%C3%A0-100-jours-du-choix/id306757988?i=1000810247426"
+      },
+      {
+        "artistName": "Radio Classique",
+        "id": "1000810122656",
+        "name": "Le prince impérial, fils de Napoléon III et Eugénie, enfant choyé puis malmené par l'histoire",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/87/90/97/8790979f-0e94-4daf-9795-b9dcca0c575c/mza_9214942121276263556.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/le-prince-imp%C3%A9rial-fils-de-napol%C3%A9on-iii-et-eug%C3%A9nie/id1434297164?i=1000810122656"
+      },
+      {
+        "artistName": "Paloma & Lady P",
+        "id": "1000810234159",
+        "name": "Paloma & Lady P reçoivent ... TORCHON ! et BON REVEILLON !",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/7b/f4/b17bf4cc-3c23-23b0-caaf-685a4999ed46/mza_16478018518705053615.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Comédie : les interviews"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/paloma-lady-p-re%C3%A7oivent-torchon-et-bon-reveillon/id1690075550?i=1000810234159"
+      },
+      {
+        "artistName": "carine galli, elton mokolo, maxime chanot",
+        "id": "1000810347119",
+        "name": "Neuer/LLoris, qui a eu la meilleure carrière internationale ? 31/12",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/62/36/1b6236c8-db2b-0fa7-8530-b1691607962a/mza_8114194240759444394.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Football"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/neuer-lloris-qui-a-eu-la-meilleure-carri%C3%A8re/id140644703?i=1000810347119"
+      },
+      {
+        "artistName": "Micode",
+        "id": "1000810234668",
+        "name": "La trouvaille d'un électronicien dans une montre connectée — Deus Ex Silicium (rediff)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/40/08/42400898-a18b-8bb9-b07f-2297edd922a2/mza_15379669508393302067.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1318",
+            "name": "Technologies",
+            "url": "https://itunes.apple.com/fr/genre/id1318"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-trouvaille-dun-%C3%A9lectronicien-dans-une-montre-connect%C3%A9e/id1556250107?i=1000810234668"
+      },
+      {
+        "artistName": "Bababam",
+        "id": "1000804004826",
+        "name": "L’affaire Marie Varnerot, une jeune fille sans histoires (1/4) : un appel qui fait basculer le destin",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/03/6c/9f036cff-66db-a7be-5949-b827b536f02a/mza_10312917169995733543.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-marie-varnerot-une-jeune-fille-sans-histoires/id1546899313?i=1000804004826"
+      },
+      {
+        "artistName": "Laurent Ruquier",
+        "id": "1000809812645",
+        "name": "L'INTÉGRALE - Le Best of du lundi 28 décembre 2026",
+        "kind": "podcast-episodes",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8a/e4/36/8ae436c2-4500-4aa6-c224-c15df80c30f4/mza_5870154843379716036.jpg/100x100bb.png",
+        "genres": [
+          {
+            "name": "Actualité du divertissement"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/lint%C3%A9grale-le-best-of-du-lundi-28-d%C3%A9cembre-2026/id369369012?i=1000809812645"
+      },
+      {
+        "artistName": "Ali Rebeihi",
+        "id": "1000810268543",
+        "name": "Pourquoi faisons-nous la fête ?",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/20/d4/a220d4e4-0289-a194-3285-c8d5fcd9f432/mza_126781696906501986.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/pourquoi-faisons-nous-la-f%C3%AAte/id1148602643?i=1000810268543"
+      },
+      {
+        "artistName": "Initial Studio / France Télévisions",
+        "id": "1000809869139",
+        "name": "L'affaire Georges Pouille : La vérité, 22 ans après (1/2)",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/ce/b3/8cceb31d-71f3-b384-64ce-0828d6d7f06b/mza_12599759783996059810.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/laffaire-georges-pouille-la-v%C3%A9rit%C3%A9-22-ans-apr%C3%A8s-1-2/id1735942643?i=1000809869139"
+      },
+      {
+        "artistName": "Europe 1",
+        "id": "1000810374344",
+        "name": "Bonneval, du roi de France au sultan de l’Empire ottoman",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/fa/28/f1fa28d6-2323-dc49-b325-d68ca993653c/mza_8488344060615498399.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/bonneval-du-roi-de-france-au-sultan-de-lempire-ottoman/id423534806?i=1000810374344"
+      },
+      {
+        "artistName": "Dominique Seux",
+        "id": "1000810247444",
+        "name": "Un pack de sujets à polémiques pour le 31 !",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/e0/ee/2be0ee99-d504-c0da-1723-1420d6ad1656/mza_7511847087267668954.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1321",
+            "name": "Affaires",
+            "url": "https://itunes.apple.com/fr/genre/id1321"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/un-pack-de-sujets-%C3%A0-pol%C3%A9miques-pour-le-31/id115147336?i=1000810247444"
+      },
+      {
+        "artistName": "Lorànt Deutsch",
+        "id": "1000809965626",
+        "name": "La baie des Cochons : une opération qui vire en eau de boudin",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/23/4a/fe/234afe6c-d7db-7685-1235-3b83e85910af/mza_16735171726113864292.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1487",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id1487"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/la-baie-des-cochons-une-op%C3%A9ration-qui-vire-en-eau-de-boudin/id1583548883?i=1000809965626"
+      },
+      {
+        "artistName": "Christophe Hondelatte",
+        "id": "1000810061322",
+        "name": "Série Spéciale US - Moulin / Blachère : bombinette et camping-car - Episode 1",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/00/2f/b4002f1a-48f7-defe-ac53-883994abeb05/mza_1365085901059294329.jpeg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1488",
+            "name": "Criminologie",
+            "url": "https://itunes.apple.com/fr/genre/id1488"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/s%C3%A9rie-sp%C3%A9ciale-us-moulin-blach%C3%A8re-bombinette-et-camping/id1866982143?i=1000810061322"
+      },
+      {
+        "artistName": "Julie Gacon, Mélanie Chalandon",
+        "id": "1000810273091",
+        "name": "Géopolitique gastronomique du réveillon : Chocolat suisse, un patriotisme en tablettes",
+        "kind": "podcast-episodes",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/4a/38/1c4a3866-7321-29cd-a580-bcae212daf43/mza_9459827509479377261.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "1324",
+            "name": "Culture et société",
+            "url": "https://itunes.apple.com/fr/genre/id1324"
+          }
+        ],
+        "url": "https://podcasts.apple.com/fr/podcast/g%C3%A9opolitique-gastronomique-du-r%C3%A9veillon-chocolat-suisse/id417736577?i=1000810273091"
+      }
+    ]
+  }
+}
