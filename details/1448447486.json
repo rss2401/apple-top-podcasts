@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1448447486,
+      "trackId": 1448447486,
+      "artistName": "三好坏男孩",
+      "collectionName": "三好坏男孩",
+      "trackName": "三好坏男孩",
+      "collectionCensoredName": "三好坏男孩",
+      "trackCensoredName": "三好坏男孩",
+      "collectionViewUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%89%E5%A5%BD%E5%9D%8F%E7%94%B7%E5%AD%A9/id1448447486?uo=4",
+      "feedUrl": "https://s1.proxy.wavpub.com/sanhaoradio.xml",
+      "trackViewUrl": "https://podcasts.apple.com/cn/podcast/%E4%B8%89%E5%A5%BD%E5%9D%8F%E7%94%B7%E5%AD%A9/id1448447486?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4d/9a/56/4d9a564d-b446-9cbc-3754-8beb94e192c1/mza_9526442514678537825.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4d/9a/56/4d9a564d-b446-9cbc-3754-8beb94e192c1/mza_9526442514678537825.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4d/9a/56/4d9a564d-b446-9cbc-3754-8beb94e192c1/mza_9526442514678537825.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-24T03:24:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 556,
+      "trackTimeMillis": 7826,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "即兴表演",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts114/v4/4d/9a/56/4d9a564d-b446-9cbc-3754-8beb94e192c1/mza_9526442514678537825.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1495",
+        "26",
+        "1303",
+        "1324",
+        "1302"
+      ],
+      "genres": [
+        "即兴表演",
+        "播客",
+        "喜剧",
+        "社会与文化",
+        "个人日记"
+      ]
+    }
+  ]
+}

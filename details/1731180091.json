@@ -20,11 +20,11 @@
       "collectionPrice": 0,
       "trackPrice": 0,
       "collectionHdPrice": 0,
-      "releaseDate": "2026-12-10T06:00:00Z",
+      "releaseDate": "2026-12-17T06:00:00Z",
       "collectionExplicitness": "notExplicit",
       "trackExplicitness": "explicit",
-      "trackCount": 102,
-      "trackTimeMillis": 3730,
+      "trackCount": 103,
+      "trackTimeMillis": 3927,
       "country": "GBR",
       "currency": "GBP",
       "primaryGenreName": "Society & Culture",
@@ -32,11 +32,15 @@
       "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/43/05/ab4305cd-5a37-a91a-5d77-6ddc34e404c5/mza_12314098621722452322.jpg/600x600bb.jpg",
       "genreIds": [
         "1324",
-        "26"
+        "26",
+        "1303",
+        "1496"
       ],
       "genres": [
         "Society & Culture",
-        "Podcasts"
+        "Podcasts",
+        "Comedy",
+        "Comedy Interviews"
       ]
     }
   ]

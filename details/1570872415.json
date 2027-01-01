@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1570872415,
+      "trackId": 1570872415,
+      "artistName": "The Free Press",
+      "collectionName": "Honestly with Bari Weiss",
+      "trackName": "Honestly with Bari Weiss",
+      "collectionCensoredName": "Honestly with Bari Weiss",
+      "trackCensoredName": "Honestly with Bari Weiss",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/honestly-with-bari-weiss/id1570872415?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/RSV2347142881",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/honestly-with-bari-weiss/id1570872415?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/b9/57/80b95791-d8df-472a-a989-4057ed1b61b2/mza_13638634069244681091.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/b9/57/80b95791-d8df-472a-a989-4057ed1b61b2/mza_13638634069244681091.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/b9/57/80b95791-d8df-472a-a989-4057ed1b61b2/mza_13638634069244681091.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-31T10:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackCount": 364,
+      "trackTimeMillis": 3446,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Society & Culture",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/b9/57/80b95791-d8df-472a-a989-4057ed1b61b2/mza_13638634069244681091.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1324",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "Society & Culture",
+        "Podcasts",
+        "News"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1611155640,
+      "trackId": 1611155640,
+      "artistName": "Die drei ???",
+      "collectionName": "Haschimitenfürst – Der Bobcast",
+      "trackName": "Haschimitenfürst – Der Bobcast",
+      "collectionCensoredName": "Haschimitenfürst – Der Bobcast",
+      "trackCensoredName": "Haschimitenfürst – Der Bobcast",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/haschimitenf%C3%BCrst-der-bobcast/id1611155640?uo=4",
+      "feedUrl": "https://cdn.julephosting.de/podcasts/1120-haschimitenfurst-der-bobcast/feed.rss",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/haschimitenf%C3%BCrst-der-bobcast/id1611155640?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/df/01/34df0160-6112-3f28-2afb-d28bf53c446d/mza_5146221908036985631.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/df/01/34df0160-6112-3f28-2afb-d28bf53c446d/mza_5146221908036985631.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/df/01/34df0160-6112-3f28-2afb-d28bf53c446d/mza_5146221908036985631.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-21T08:03:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 91,
+      "trackTimeMillis": 3802,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Kinder und Familie",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/df/01/34df0160-6112-3f28-2afb-d28bf53c446d/mza_5146221908036985631.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1305",
+        "26",
+        "1483"
+      ],
+      "genres": [
+        "Kinder und Familie",
+        "Podcasts",
+        "Fiktion"
+      ]
+    }
+  ]
+}

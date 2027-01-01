@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1497155313,
+      "trackId": 1497155313,
+      "artistName": "Minuit",
+      "collectionName": "SHERLOCK HOLMES • Les enquêtes",
+      "trackName": "SHERLOCK HOLMES • Les enquêtes",
+      "collectionCensoredName": "SHERLOCK HOLMES • Les enquêtes",
+      "trackCensoredName": "SHERLOCK HOLMES • Les enquêtes",
+      "collectionViewUrl": "https://podcasts.apple.com/fr/podcast/sherlock-holmes-les-enqu%C3%AAtes/id1497155313?uo=4",
+      "feedUrl": "https://feeds.audiomeans.fr/feed/048f0637-0bc5-4bee-ac40-d96ef22b2778.xml",
+      "trackViewUrl": "https://podcasts.apple.com/fr/podcast/sherlock-holmes-les-enqu%C3%AAtes/id1497155313?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/77/0b/6e770b57-3d48-29a4-8091-7a8314cbb6d0/mza_5492643571614975679.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/77/0b/6e770b57-3d48-29a4-8091-7a8314cbb6d0/mza_5492643571614975679.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/77/0b/6e770b57-3d48-29a4-8091-7a8314cbb6d0/mza_5492643571614975679.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2027-01-01T07:30:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 279,
+      "trackTimeMillis": 1157,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Romans et nouvelles",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/77/0b/6e770b57-3d48-29a4-8091-7a8314cbb6d0/mza_5492643571614975679.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1483",
+        "26",
+        "1488"
+      ],
+      "genres": [
+        "Romans et nouvelles",
+        "Podcasts",
+        "Criminologie"
+      ]
+    }
+  ]
+}

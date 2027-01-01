@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1752041501,
+      "trackId": 1752041501,
+      "artistName": "ラジオNIKKEI",
+      "collectionName": "NIKKEIで深読み 中国経済の真相",
+      "trackName": "NIKKEIで深読み 中国経済の真相",
+      "collectionCensoredName": "NIKKEIで深読み 中国経済の真相",
+      "trackCensoredName": "NIKKEIで深読み 中国経済の真相",
+      "collectionViewUrl": "https://podcasts.apple.com/jp/podcast/nikkei%E3%81%A7%E6%B7%B1%E8%AA%AD%E3%81%BF-%E4%B8%AD%E5%9B%BD%E7%B5%8C%E6%B8%88%E3%81%AE%E7%9C%9F%E7%9B%B8/id1752041501?uo=4",
+      "feedUrl": "https://www.radionikkei.jp/podcast/cn_shinsou/rss.xml",
+      "trackViewUrl": "https://podcasts.apple.com/jp/podcast/nikkei%E3%81%A7%E6%B7%B1%E8%AA%AD%E3%81%BF-%E4%B8%AD%E5%9B%BD%E7%B5%8C%E6%B8%88%E3%81%AE%E7%9C%9F%E7%9B%B8/id1752041501?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-30T20:30:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackCount": 165,
+      "trackTimeMillis": 3126,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "ビジネスニュース",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/ff/c2/e1ffc244-6055-f6c0-805a-8847daed8fb0/mza_4810246036600002812.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1490",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "ビジネスニュース",
+        "ポッドキャスト",
+        "ニュース"
+      ]
+    }
+  ]
+}

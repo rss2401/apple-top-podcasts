@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1526697745,
+      "trackId": 1526697745,
+      "artistName": "Patrick Bet David",
+      "collectionName": "PBD Podcast",
+      "trackName": "PBD Podcast",
+      "collectionCensoredName": "PBD Podcast",
+      "trackCensoredName": "PBD Podcast",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/pbd-podcast/id1526697745?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/pbdpodcast",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/pbd-podcast/id1526697745?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-30T02:30:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 747,
+      "trackTimeMillis": 5928,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Business",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/7e/74/ad7e7422-47fe-fe86-e2d1-eaba6323650a/mza_10077304312086458683.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1321",
+        "26"
+      ],
+      "genres": [
+        "Business",
+        "Podcasts"
+      ]
+    }
+  ]
+}

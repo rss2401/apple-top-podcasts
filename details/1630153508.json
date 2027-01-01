@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1630153508,
+      "trackId": 1630153508,
+      "artistName": "Global",
+      "collectionName": "The Wittering Whitehalls",
+      "trackName": "The Wittering Whitehalls",
+      "collectionCensoredName": "The Wittering Whitehalls",
+      "trackCensoredName": "The Wittering Whitehalls",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/the-wittering-whitehalls/id1630153508?uo=4",
+      "feedUrl": "https://feeds.captivate.fm/the-wittering-whitehalls/",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/the-wittering-whitehalls/id1630153508?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d4/dd/04/d4dd04c4-3259-cb64-cd3b-dc703d87cc66/mza_15977644958115149791.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d4/dd/04/d4dd04c4-3259-cb64-cd3b-dc703d87cc66/mza_15977644958115149791.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d4/dd/04/d4dd04c4-3259-cb64-cd3b-dc703d87cc66/mza_15977644958115149791.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-31T16:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 375,
+      "trackTimeMillis": 1253,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Comedy",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/d4/dd/04/d4dd04c4-3259-cb64-cd3b-dc703d87cc66/mza_15977644958115149791.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1303",
+        "26",
+        "1324"
+      ],
+      "genres": [
+        "Comedy",
+        "Podcasts",
+        "Society & Culture"
+      ]
+    }
+  ]
+}

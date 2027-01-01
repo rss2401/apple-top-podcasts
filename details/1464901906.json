@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1464901906,
+      "trackId": 1464901906,
+      "artistName": "Hessischer Rundfunk",
+      "collectionName": "Verurteilt! Der Gerichtspodcast",
+      "trackName": "Verurteilt! Der Gerichtspodcast",
+      "collectionCensoredName": "Verurteilt! Der Gerichtspodcast",
+      "trackCensoredName": "Verurteilt! Der Gerichtspodcast",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/verurteilt-der-gerichtspodcast/id1464901906?uo=4",
+      "feedUrl": "https://podcast.hr.de/verurteilt/podcast.xml",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/verurteilt-der-gerichtspodcast/id1464901906?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/73/0a/1d730a1f-7c4e-8114-06ae-9f0dc283f0cb/mza_4277362665515920301.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/73/0a/1d730a1f-7c4e-8114-06ae-9f0dc283f0cb/mza_4277362665515920301.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/73/0a/1d730a1f-7c4e-8114-06ae-9f0dc283f0cb/mza_4277362665515920301.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-16T14:50:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 177,
+      "trackTimeMillis": 4693,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Wahre Kriminalfälle",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1d/73/0a/1d730a1f-7c4e-8114-06ae-9f0dc283f0cb/mza_4277362665515920301.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1488",
+        "26"
+      ],
+      "genres": [
+        "Wahre Kriminalfälle",
+        "Podcasts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1351207963,
+      "trackId": 1351207963,
+      "artistName": "Gardé, Dominicus, Zaal",
+      "collectionName": "Podcast ohne richtigen Namen",
+      "trackName": "Podcast ohne richtigen Namen",
+      "collectionCensoredName": "Podcast ohne richtigen Namen",
+      "trackCensoredName": "Podcast ohne richtigen Namen",
+      "collectionViewUrl": "https://podcasts.apple.com/de/podcast/podcast-ohne-richtigen-namen/id1351207963?uo=4",
+      "feedUrl": "https://feeds.acast.com/public/shows/660bbcb57c973e001624fdb8",
+      "trackViewUrl": "https://podcasts.apple.com/de/podcast/podcast-ohne-richtigen-namen/id1351207963?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-24T23:01:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 391,
+      "trackTimeMillis": 5836,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Impro-Comedy",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d0/dc/25/d0dc2583-1b2c-483d-5f8b-296d19aee955/mza_17081489722036708248.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1495",
+        "26",
+        "1303",
+        "1502",
+        "1509"
+      ],
+      "genres": [
+        "Impro-Comedy",
+        "Podcasts",
+        "Comedy",
+        "Freizeit",
+        "Videospiele"
+      ]
+    }
+  ]
+}

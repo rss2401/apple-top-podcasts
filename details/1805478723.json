@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1805478723,
+      "trackId": 1805478723,
+      "artistName": "The Ringer",
+      "collectionName": "The Zach Lowe Show",
+      "trackName": "The Zach Lowe Show",
+      "collectionCensoredName": "The Zach Lowe Show",
+      "trackCensoredName": "The Zach Lowe Show",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/the-zach-lowe-show/id1805478723?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/zach-lowe",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-zach-lowe-show/id1805478723?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/ba/2c/28ba2c9c-7d05-45b9-ec13-3fe78f89580c/mza_7715730846311633765.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/ba/2c/28ba2c9c-7d05-45b9-ec13-3fe78f89580c/mza_7715730846311633765.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/ba/2c/28ba2c9c-7d05-45b9-ec13-3fe78f89580c/mza_7715730846311633765.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-31T19:41:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackCount": 184,
+      "trackTimeMillis": 5870,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Basketball",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/ba/2c/28ba2c9c-7d05-45b9-ec13-3fe78f89580c/mza_7715730846311633765.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1548",
+        "26",
+        "1545"
+      ],
+      "genres": [
+        "Basketball",
+        "Podcasts",
+        "Sports"
+      ]
+    }
+  ]
+}

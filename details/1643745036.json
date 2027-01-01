@@ -1,0 +1,45 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1643745036,
+      "trackId": 1643745036,
+      "artistName": "Wondery",
+      "collectionName": "New Heights with Jason & Travis Kelce",
+      "trackName": "New Heights with Jason & Travis Kelce",
+      "collectionCensoredName": "New Heights with Jason & Travis Kelce",
+      "trackCensoredName": "New Heights with Jason & Travis Kelce",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/new-heights-with-jason-travis-kelce/id1643745036?uo=4",
+      "feedUrl": "https://rss.art19.com/new-heights",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/new-heights-with-jason-travis-kelce/id1643745036?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/ee/9f/c5ee9f55-395f-8be0-968d-4c3ffeffdc66/mza_13324745702138532894.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/ee/9f/c5ee9f55-395f-8be0-968d-4c3ffeffdc66/mza_13324745702138532894.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/ee/9f/c5ee9f55-395f-8be0-968d-4c3ffeffdc66/mza_13324745702138532894.jpeg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-23T11:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackCount": 236,
+      "trackTimeMillis": 5141,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Sports",
+      "contentAdvisoryRating": "Explicit",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/ee/9f/c5ee9f55-395f-8be0-968d-4c3ffeffdc66/mza_13324745702138532894.jpeg/600x600bb.jpg",
+      "genreIds": [
+        "1545",
+        "26",
+        "1303"
+      ],
+      "genres": [
+        "Sports",
+        "Podcasts",
+        "Comedy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1610749444,
+      "trackId": 1610749444,
+      "artistName": "The Guardian",
+      "collectionName": "Politics Weekly America",
+      "trackName": "Politics Weekly America",
+      "collectionCensoredName": "Politics Weekly America",
+      "trackCensoredName": "Politics Weekly America",
+      "collectionViewUrl": "https://podcasts.apple.com/gb/podcast/politics-weekly-america/id1610749444?uo=4",
+      "feedUrl": "https://www.theguardian.com/politics/series/politics-weekly-america/podcast.xml",
+      "trackViewUrl": "https://podcasts.apple.com/gb/podcast/politics-weekly-america/id1610749444?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/c4/84/55c48490-8b5d-3284-0514-66be9afe6d53/mza_220110452743730685.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/c4/84/55c48490-8b5d-3284-0514-66be9afe6d53/mza_220110452743730685.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/c4/84/55c48490-8b5d-3284-0514-66be9afe6d53/mza_220110452743730685.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-31T05:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackCount": 288,
+      "trackTimeMillis": 1819,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Politics",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/55/c4/84/55c48490-8b5d-3284-0514-66be9afe6d53/mza_220110452743730685.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1527",
+        "26",
+        "1489"
+      ],
+      "genres": [
+        "Politics",
+        "Podcasts",
+        "News"
+      ]
+    }
+  ]
+}

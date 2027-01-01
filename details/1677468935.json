@@ -1,0 +1,47 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1677468935,
+      "trackId": 1677468935,
+      "artistName": "TBS RADIO",
+      "collectionName": "セイジドウラク",
+      "trackName": "セイジドウラク",
+      "collectionCensoredName": "セイジドウラク",
+      "trackCensoredName": "セイジドウラク",
+      "collectionViewUrl": "https://podcasts.apple.com/jp/podcast/%E3%82%BB%E3%82%A4%E3%82%B8%E3%83%89%E3%82%A6%E3%83%A9%E3%82%AF/id1677468935?uo=4",
+      "feedUrl": "https://feeds.megaphone.fm/TBS8285300689",
+      "trackViewUrl": "https://podcasts.apple.com/jp/podcast/%E3%82%BB%E3%82%A4%E3%82%B8%E3%83%89%E3%82%A6%E3%83%A9%E3%82%AF/id1677468935?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 260,
+      "trackTimeMillis": 1630,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "政治",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a6/08/85/a6088516-2d4b-8131-5832-7e65e50bc327/mza_617173989251740418.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1527",
+        "26",
+        "1489",
+        "1530"
+      ],
+      "genres": [
+        "政治",
+        "ポッドキャスト",
+        "ニュース",
+        "ニュース解説"
+      ]
+    }
+  ]
+}

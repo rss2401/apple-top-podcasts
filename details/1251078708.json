@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "podcast",
+      "collectionId": 1251078708,
+      "trackId": 1251078708,
+      "artistName": "iHeartPodcasts and Sports Talk 790 (WKRD-AM)",
+      "collectionName": "KSR",
+      "trackName": "KSR",
+      "collectionCensoredName": "KSR",
+      "trackCensoredName": "KSR",
+      "collectionViewUrl": "https://podcasts.apple.com/us/podcast/ksr/id1251078708?uo=4",
+      "feedUrl": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/b3a0ce7b-2fe2-4963-a010-b15e0117d538/3d810e26-96da-41aa-886a-b15e0117d55e/podcast.rss",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/ksr/id1251078708?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/100x100bb.jpg",
+      "collectionPrice": 0,
+      "trackPrice": 0,
+      "collectionHdPrice": 0,
+      "releaseDate": "2026-12-31T16:40:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackCount": 1735,
+      "trackTimeMillis": 2180,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Sports",
+      "contentAdvisoryRating": "Clean",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7b/0b/45/7b0b45b1-6440-cdd2-32f2-9edd4270c879/mza_12693939459960533834.jpg/600x600bb.jpg",
+      "genreIds": [
+        "1545",
+        "26"
+      ],
+      "genres": [
+        "Sports",
+        "Podcasts"
+      ]
+    }
+  ]
+}
